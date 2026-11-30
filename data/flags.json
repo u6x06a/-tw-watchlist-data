@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:38:34+08:00",
+ "generated_at": "2026-11-30T17:13:25+08:00",
  "data_date": "2026-11-30",
  "expected_latest": "2026-11-30",
  "data_stale": false,
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 365
+  "stocks_flagged": 367
  },
  "flags": [
   {
@@ -78,7 +78,8 @@
    "data_date": "2026-11-30",
    "market_filtered": true,
    "flags": [
-    "break_ma10"
+    "break_ma10",
+    "foreign_trust_opposite_at_high"
    ]
   },
   {
@@ -146,6 +147,18 @@
     "good_news_priced_in"
    ],
    "revenue_ym": "2026-10"
+  },
+  {
+   "code": "1476",
+   "name": "儒鴻",
+   "industry": "紡織纖維",
+   "industry_rank": 9.0,
+   "rs_rank": 95.5,
+   "data_date": "2026-11-30",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
   },
   {
    "code": "1560",
@@ -916,6 +929,18 @@
    "revenue_ym": "2026-10"
   },
   {
+   "code": "2412",
+   "name": "中華電",
+   "industry": "通信網路業",
+   "industry_rank": 31.0,
+   "rs_rank": 96.7,
+   "data_date": "2026-11-30",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ]
+  },
+  {
    "code": "2426",
    "name": "鼎元",
    "industry": "光電業",
@@ -1280,6 +1305,7 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost",
+    "trust_abandon",
     "good_news_priced_in"
    ],
    "revenue_ym": "2026-10"
@@ -1513,6 +1539,7 @@
    "data_date": "2026-11-30",
    "market_filtered": true,
    "flags": [
+    "trust_abandon",
     "good_news_priced_in"
    ],
    "revenue_ym": "2026-10"
@@ -4522,6 +4549,7 @@
    "data_date": "2026-11-30",
    "market_filtered": true,
    "flags": [
+    "trust_abandon",
     "good_news_priced_in"
    ],
    "revenue_ym": "2026-10"
