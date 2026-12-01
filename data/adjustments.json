@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T06:25:52+08:00",
- "data_date": "2026-11-30",
+ "generated_at": "2026-12-01T15:37:06+08:00",
+ "data_date": "2026-12-01",
  "price_basis": "台股：還原分割/減資/除權息（往前乘係數）；GLOBAL：yfinance 原值",
- "events_status": "fetch failed (Blocked), cache",
+ "events_status": "fetched",
  "events_by_reason": {
-  "除權息（息）": 1445,
-  "除權息（除息）": 1349,
+  "除權息（息）": 1447,
+  "除權息（除息）": 1351,
   "除權息（權息）": 58,
   "除權息（除權息）": 44,
   "減資（彌補虧損）": 35,
@@ -150,13 +150,13 @@
  "ref_events_coverage": {
   "TWSE": [
    "2025-08-14",
-   "2026-11-30",
-   314
+   "2026-12-01",
+   315
   ],
   "TPEX": [
    "2025-08-14",
-   "2026-11-30",
-   314
+   "2026-12-01",
+   315
   ]
  },
  "manual_events": [
@@ -171,6 +171,13 @@
  "bad_rows_excluded": [],
  "event_prev_close_mismatch": [
   {
+   "code": "00986B",
+   "date": "2026-12-01",
+   "event_prev_close": 9.7,
+   "csv_prev_close": 9.73,
+   "source": "exDailyQ"
+  },
+  {
    "code": "1259",
    "date": "2026-06-25",
    "event_prev_close": 57.6,
@@ -179,7 +186,7 @@
   }
  ],
  "tpex_no_trade_ref_diff_skipped": {
-  "count": 1687,
+  "count": 1692,
   "note": "櫃買無成交日後的漲跌基準差異，非公司事件，未還原",
   "examples": [
    {
@@ -418,5 +425,5 @@
   ]
  },
  "output_scope": "tracked",
- "rows": 8487
+ "rows": 8511
 }

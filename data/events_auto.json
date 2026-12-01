@@ -9867,6 +9867,19 @@
   "ref_basis": "dividend_only"
  },
  {
+  "code": "00939",
+  "date": "2026-12-01",
+  "prev_close": 22.18,
+  "ref": 22.03,
+  "factor": 0.9932371505861137,
+  "kind": "息",
+  "market": "TWSE",
+  "category": "exright",
+  "source": "TWT49U",
+  "ref_full": 22.03,
+  "ref_basis": "dividend_only"
+ },
+ {
   "code": "00940",
   "date": "2025-10-08",
   "prev_close": 9.54,
@@ -16263,6 +16276,19 @@
   "ref_basis": "dividend_only"
  },
  {
+  "code": "00984D",
+  "date": "2026-12-01",
+  "prev_close": 9.66,
+  "ref": 9.57,
+  "factor": 0.9906832298136646,
+  "kind": "息",
+  "market": "TWSE",
+  "category": "exright",
+  "source": "TWT49U",
+  "ref_full": 9.57,
+  "ref_basis": "dividend_only"
+ },
+ {
   "code": "00985A",
   "date": "2026-10-19",
   "prev_close": 23.14,
@@ -16650,6 +16676,19 @@
   "category": "exright",
   "source": "exDailyQ",
   "ref_full": 9.59,
+  "ref_basis": "dividend_only"
+ },
+ {
+  "code": "00986B",
+  "date": "2026-12-01",
+  "prev_close": 9.7,
+  "ref": 9.68,
+  "factor": 0.9979381443298969,
+  "kind": "除息",
+  "market": "TPEX",
+  "category": "exright",
+  "source": "exDailyQ",
+  "ref_full": 9.68,
   "ref_basis": "dividend_only"
  },
  {
@@ -24537,19 +24576,6 @@
  },
  {
   "code": "3021",
-  "date": "2025-09-26",
-  "prev_close": 18.45,
-  "ref": 18.14,
-  "factor": 0.9831978319783199,
-  "kind": "息",
-  "market": "TWSE",
-  "category": "exright",
-  "source": "TWT49U",
-  "ref_full": 18.14,
-  "ref_basis": "dividend_only"
- },
- {
-  "code": "3021",
   "date": "2026-04-16",
   "prev_close": 16.9,
   "ref": 16.3,
@@ -28450,19 +28476,6 @@
  },
  {
   "code": "4441",
-  "date": "2025-09-26",
-  "prev_close": 276.0,
-  "ref": 266.85,
-  "factor": 0.9668478260869566,
-  "kind": "息",
-  "market": "TWSE",
-  "category": "exright",
-  "source": "TWT49U",
-  "ref_full": 266.85,
-  "ref_basis": "dividend_only"
- },
- {
-  "code": "4441",
   "date": "2026-08-20",
   "prev_close": 196.5,
   "ref": 185.7,
@@ -29246,6 +29259,19 @@
   "category": "exright",
   "source": "exDailyQ",
   "ref_full": 37.4,
+  "ref_basis": "dividend_only"
+ },
+ {
+  "code": "4735",
+  "date": "2026-12-01",
+  "prev_close": 34.35,
+  "ref": 33.85,
+  "factor": 0.9854439592430859,
+  "kind": "除息",
+  "market": "TPEX",
+  "category": "exright",
+  "source": "exDailyQ",
+  "ref_full": 33.85,
   "ref_basis": "dividend_only"
  },
  {
@@ -37216,19 +37242,6 @@
   "category": "exright",
   "source": "TWT49U",
   "ref_full": 2181.01,
-  "ref_basis": "dividend_only"
- },
- {
-  "code": "7631",
-  "date": "2025-09-26",
-  "prev_close": 144.0,
-  "ref": 143.35,
-  "factor": 0.9954861111111111,
-  "kind": "息",
-  "market": "TWSE",
-  "category": "exright",
-  "source": "TWT49U",
-  "ref_full": 143.35,
   "ref_basis": "dividend_only"
  },
  {
