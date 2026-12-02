@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T17:01:15+08:00",
+ "updated_at": "2026-12-02T12:17:28+08:00",
  "sources": {
   "2408": "bulk-TWSE",
   "3017": "bulk-TWSE",
@@ -25,24 +25,24 @@
  "errors": {},
  "bulk": {
   "dates_requested": 9,
-  "dates_with_data": 2,
-  "rows": 4709,
+  "dates_with_data": 1,
+  "rows": 2357,
   "errors": {},
   "by_date": {
-   "2026-11-30": {
-    "TWSE": "ok:1360",
-    "TPEX": "ok:992"
-   },
    "2026-12-01": {
     "TWSE": "ok:1361",
     "TPEX": "ok:996"
+   },
+   "2026-12-02": {
+    "TWSE": "no_data",
+    "TPEX": "no_data"
    }
   }
  },
  "ref_events": {
   "status": "ok",
-  "rows_checked": 4709,
-  "events": 29
+  "rows_checked": 2357,
+  "events": 14
  },
  "global_status": {
   "005930.KS": "ok",
@@ -58,11 +58,17 @@
   "NVDA": "ok"
  },
  "partial_bars": {
+  "005930.KS": [
+   "2026-12-02"
+  ],
+  "000660.KS": [
+   "2026-12-02"
+  ],
   "TWDKRW=X": [
-   "2026-12-01"
+   "2026-12-02"
   ],
   "USDTWD=X": [
-   "2026-12-01"
+   "2026-12-02"
   ]
  },
  "fallback_rows": 0,
@@ -89,21 +95,20 @@
   "3711": "2026-12-01",
   "6196": "2026-12-01",
   "6223": "2026-12-01",
-  "GOOG": "2026-11-30",
-  "MS": "2026-11-30",
-  "NVDA": "2026-11-30",
-  "QQQM": "2026-11-30",
-  "SOXX": "2026-11-30",
-  "SPCX": "2026-11-30",
-  "TWDKRW=X": "2026-12-01",
-  "USDTWD=X": "2026-12-01",
-  "VOO": "2026-11-30"
+  "GOOG": "2026-12-01",
+  "MS": "2026-12-01",
+  "NVDA": "2026-12-01",
+  "QQQM": "2026-12-01",
+  "SOXX": "2026-12-01",
+  "SPCX": "2026-12-01",
+  "TWDKRW=X": "2026-12-02",
+  "USDTWD=X": "2026-12-02",
+  "VOO": "2026-12-01"
  },
  "tw_latest_date": "2026-12-01",
  "tw_codes_on_latest_date": 2357,
  "calendar": {
   "TWSE": {
-   "2026-11-12": "ok",
    "2026-11-13": "ok",
    "2026-11-16": "ok",
    "2026-11-17": "ok",
@@ -116,10 +121,10 @@
    "2026-11-26": "ok",
    "2026-11-27": "ok",
    "2026-11-30": "ok",
-   "2026-12-01": "ok"
+   "2026-12-01": "ok",
+   "2026-12-02": "pending"
   },
   "NYSE": {
-   "2026-11-11": "ok",
    "2026-11-12": "ok",
    "2026-11-13": "ok",
    "2026-11-16": "ok",
@@ -133,7 +138,8 @@
    "2026-11-26": "closed",
    "2026-11-27": "ok",
    "2026-11-30": "ok",
-   "2026-12-01": "not_yet_open"
+   "2026-12-01": "ok",
+   "2026-12-02": "not_yet_open"
   },
   "available": true,
   "note": "closed=休市；pending=交易日但資料尚未公布；missing=過去交易日卻沒資料；in_session=盤中（K棒未收盤，已排除）"
@@ -142,105 +148,41 @@
   "fetch_prices": {
    "status": "ok",
    "exit_code": 0,
-   "started_at": "2026-12-01T17:01:13+08:00",
-   "finished_at": "2026-12-01T17:03:55+08:00",
-   "seconds": 162.3,
+   "started_at": "2026-12-02T12:17:26+08:00",
+   "finished_at": "2026-12-02T12:18:44+08:00",
+   "seconds": 78.4,
    "output_data_date": "2026-12-01"
   },
   "market_status": {
    "status": "ok",
    "exit_code": 0,
-   "started_at": "2026-12-01T17:03:55+08:00",
-   "finished_at": "2026-12-01T17:03:57+08:00",
-   "seconds": 1.4,
-   "output_data_date": "2026-12-01"
-  },
-  "companies": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-01T17:04:02+08:00",
-   "finished_at": "2026-12-01T17:04:02+08:00",
-   "seconds": 0.1,
-   "output_data_date": "2026-10-19"
-  },
-  "revenue": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-01T17:04:02+08:00",
-   "finished_at": "2026-12-01T17:04:10+08:00",
-   "seconds": 8.1,
-   "output_data_date": "2026-10"
-  },
-  "institutional": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-01T17:04:10+08:00",
-   "finished_at": "2026-12-01T17:05:01+08:00",
-   "seconds": 50.5,
-   "output_data_date": "2026-12-01"
-  },
-  "chips": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-01T17:05:01+08:00",
-   "finished_at": "2026-12-01T17:06:55+08:00",
-   "seconds": 114.5,
-   "output_data_date": "2026-11-30"
-  },
-  "adjust": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-01T17:06:55+08:00",
-   "finished_at": "2026-12-01T17:09:34+08:00",
-   "seconds": 158.8,
-   "output_data_date": "2026-12-01"
-  },
-  "indicators": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-01T17:09:34+08:00",
-   "finished_at": "2026-12-01T17:09:41+08:00",
-   "seconds": 7.0,
-   "output_data_date": "2026-12-01"
-  },
-  "screen": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-01T17:09:41+08:00",
-   "finished_at": "2026-12-01T17:09:47+08:00",
-   "seconds": 5.7,
-   "output_data_date": "2026-12-01"
-  },
-  "paper": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-01T17:09:47+08:00",
-   "finished_at": "2026-12-01T17:10:18+08:00",
-   "seconds": 31.4,
+   "started_at": "2026-12-02T12:18:44+08:00",
+   "finished_at": "2026-12-02T12:18:46+08:00",
+   "seconds": 2.0,
    "output_data_date": "2026-12-01"
   }
  },
  "markets": {
-  "generated_at": "2026-12-01T17:03:55+08:00",
+  "generated_at": "2026-12-02T12:18:44+08:00",
   "TWSE": {
    "expected_latest": "2026-12-01",
    "data_latest": "2026-12-01",
    "data_matches_expected": true,
-   "status": "正常",
-   "reason": "已取得今日資料",
+   "status": "尚未公布",
+   "reason": "今天是交易日，尚未到 14:30",
    "codes_on_latest": 1347,
    "today_is_session": true,
-   "previous_session": "2026-11-30"
+   "previous_session": "2026-12-01"
   },
   "TPEX": {
    "expected_latest": "2026-12-01",
    "data_latest": "2026-12-01",
    "data_matches_expected": true,
-   "status": "正常",
-   "reason": "已取得今日資料",
+   "status": "尚未公布",
+   "reason": "今天是交易日，尚未到 14:30",
    "codes_on_latest": 989,
    "today_is_session": true,
-   "previous_session": "2026-11-30"
+   "previous_session": "2026-12-01"
   },
   "tw_calendar": {
    "source": "2026:cache",
@@ -250,20 +192,20 @@
     "2026-10-23"
    ],
    "recent_sessions": [
-    "2026-11-25",
     "2026-11-26",
     "2026-11-27",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ]
   },
   "NYSE": {
-   "expected_latest": "2026-11-30",
-   "data_latest": "2026-11-30",
+   "expected_latest": "2026-12-01",
+   "data_latest": "2026-12-01",
    "data_matches_expected": true,
    "status": "正常",
-   "reason": "紐約時間 2026-12-01（pre_open）；最近已收盤交易日 2026-11-30",
-   "session_state": "pre_open",
+   "reason": "紐約時間 2026-12-01（closed）；最近已收盤交易日 2026-12-01",
+   "session_state": "closed",
    "ny_date": "2026-12-01",
    "stale_codes": [],
    "partial_bars_excluded": {}
