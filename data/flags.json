@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T14:51:42+08:00",
+ "generated_at": "2026-12-02T15:36:50+08:00",
  "data_date": "2026-12-02",
  "expected_latest": "2026-12-02",
  "data_stale": false,
@@ -7,7 +7,7 @@
  "market_wide_selloff": false,
  "quarter_end_window": false,
  "chips_data_available": {
-  "institutional": false,
+  "institutional": true,
   "margin": false
  },
  "notes": [
@@ -1517,6 +1517,7 @@
    "data_date": "2026-12-02",
    "market_filtered": true,
    "flags": [
+    "trust_abandon",
     "good_news_priced_in"
    ],
    "revenue_ym": "2026-10"

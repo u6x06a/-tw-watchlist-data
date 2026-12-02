@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T14:51:42+08:00",
+ "generated_at": "2026-12-02T15:36:50+08:00",
  "data_date": "2026-12-02",
  "expected_latest": "2026-12-02",
  "data_stale": false,
@@ -7,7 +7,7 @@
  "market_wide_selloff": false,
  "quarter_end_window": false,
  "chips_data_available": {
-  "institutional": false,
+  "institutional": true,
   "margin": false
  },
  "counts": {
@@ -116,8 +116,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
@@ -163,8 +163,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
@@ -210,8 +210,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": 41.85,
@@ -257,8 +257,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
@@ -304,8 +304,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": 39.1,
@@ -351,8 +351,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
@@ -398,8 +398,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
@@ -445,8 +445,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
