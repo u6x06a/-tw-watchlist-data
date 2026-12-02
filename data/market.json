@@ -1,19 +1,19 @@
 {
  "bench": "0050",
- "data_date": "2026-12-01",
- "close": 97.9,
- "ma20": 95.2775,
- "ma60": 104.8617,
+ "data_date": "2026-12-02",
+ "close": 97.3,
+ "ma20": 95.15,
+ "ma60": 104.7033,
  "above_ma60": false,
- "ma60_slope": -1.0542,
- "ma60_slope_pct": -1.0,
- "change_pct": 1.03,
- "range_pct": 3.15,
+ "ma60_slope": -0.9525,
+ "ma60_slope_pct": -0.9,
+ "change_pct": -0.61,
+ "range_pct": 3.52,
  "high_60d": {
   "date": "2026-10-06",
   "close": 116.5
  },
- "drawdown_from_60d_high_pct": -15.97,
+ "drawdown_from_60d_high_pct": -16.48,
  "ladder": {
   "active": true,
   "level": 2,
@@ -47,7 +47,7 @@
    "range_high": 104.4,
    "range_pct": 25.03,
    "below_range_low": false,
-   "vol_ratio": 0.45,
+   "vol_ratio": 0.38,
    "breakdown_ok": false,
    "panic_ok": false
   },
@@ -58,7 +58,7 @@
   "change_pct": -5.64,
   "high": 91.85,
   "low": 86.2,
-  "days_since": 4,
+  "days_since": 5,
   "reclaimed_high": true,
   "reclaimed_high_date": "2026-11-26",
   "broke_low": false,
@@ -68,7 +68,7 @@
  "follow_through": {
   "low_date": "2026-11-20",
   "low_close": 84.45,
-  "rally_day": 7,
+  "rally_day": 8,
   "ftd": {
    "date": "2026-11-30",
    "day_from_low": 6,
@@ -97,11 +97,11 @@
   "收盤在季線（MA60）下"
  ],
  "market_data_status": {
-  "status": "尚未公布",
-  "expected_latest": "2026-12-01",
+  "status": "正常",
+  "expected_latest": "2026-12-02",
   "data_matches_expected": true
  },
- "generated_at": "2026-12-02T13:46:56+08:00",
+ "generated_at": "2026-12-02T14:51:32+08:00",
  "params": {
   "bench": "0050",
   "ma_short": 20,
