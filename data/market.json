@@ -77,19 +77,19 @@
   "low_undercut_after": false
  },
  "institutional_twse": {
-  "data_date": "2026-11-30",
+  "data_date": "2026-12-01",
   "unit": "TWD",
-  "foreign_net": 34254630830.0,
-  "trust_net": 12436723277.0,
-  "foreign_streak": 1,
-  "trust_streak": 5,
-  "days_available": 299
+  "foreign_net": 1760685646.0,
+  "trust_net": 24583825888.0,
+  "foreign_streak": 2,
+  "trust_streak": 6,
+  "days_available": 300
  },
  "margin_total": {
-  "data_date": "2026-11-30",
+  "data_date": "2026-12-01",
   "unit": "千元（上市 + 上櫃融資金額）",
-  "value_k": 561189659.0,
-  "chg_20d_pct": -32.15,
+  "value_k": 565064142.0,
+  "chg_20d_pct": -29.04,
   "days_available": 300
  },
  "status": "過濾中",
@@ -97,11 +97,11 @@
   "收盤在季線（MA60）下"
  ],
  "market_data_status": {
-  "status": "正常",
+  "status": "尚未公布",
   "expected_latest": "2026-12-01",
   "data_matches_expected": true
  },
- "generated_at": "2026-12-01T17:09:40+08:00",
+ "generated_at": "2026-12-02T12:22:42+08:00",
  "params": {
   "bench": "0050",
   "ma_short": 20,
