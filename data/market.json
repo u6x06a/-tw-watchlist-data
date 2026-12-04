@@ -1,19 +1,19 @@
 {
  "bench": "0050",
- "data_date": "2026-12-03",
- "close": 99.2,
- "ma20": 95.2525,
- "ma60": 104.5867,
+ "data_date": "2026-12-04",
+ "close": 96.4,
+ "ma20": 95.4475,
+ "ma60": 104.395,
  "above_ma60": false,
- "ma60_slope": -0.8492,
- "ma60_slope_pct": -0.81,
- "change_pct": 1.95,
- "range_pct": 2.47,
+ "ma60_slope": -0.7983,
+ "ma60_slope_pct": -0.76,
+ "change_pct": -2.82,
+ "range_pct": 3.48,
  "high_60d": {
   "date": "2026-10-06",
   "close": 116.5
  },
- "drawdown_from_60d_high_pct": -14.85,
+ "drawdown_from_60d_high_pct": -17.25,
  "ladder": {
   "active": true,
   "level": 2,
@@ -47,7 +47,7 @@
    "range_high": 104.4,
    "range_pct": 25.03,
    "below_range_low": false,
-   "vol_ratio": 0.29,
+   "vol_ratio": 0.33,
    "breakdown_ok": false,
    "panic_ok": false
   },
@@ -58,7 +58,7 @@
   "change_pct": -5.64,
   "high": 91.85,
   "low": 86.2,
-  "days_since": 6,
+  "days_since": 7,
   "reclaimed_high": true,
   "reclaimed_high_date": "2026-11-26",
   "broke_low": false,
@@ -68,7 +68,7 @@
  "follow_through": {
   "low_date": "2026-11-20",
   "low_close": 84.45,
-  "rally_day": 9,
+  "rally_day": 10,
   "ftd": {
    "date": "2026-11-30",
    "day_from_low": 6,
@@ -79,17 +79,17 @@
  "institutional_twse": {
   "data_date": "2026-12-03",
   "unit": "TWD",
-  "foreign_net": 36320693475.0,
-  "trust_net": 9096323391.0,
+  "foreign_net": 34376843475.0,
+  "trust_net": 9232284681.0,
   "foreign_streak": 1,
   "trust_streak": 8,
-  "days_available": 300
+  "days_available": 299
  },
  "margin_total": {
-  "data_date": "2026-12-02",
+  "data_date": "2026-12-03",
   "unit": "千元（上市 + 上櫃融資金額）",
-  "value_k": 565425395.0,
-  "chg_20d_pct": -28.23,
+  "value_k": 571745902.0,
+  "chg_20d_pct": -24.81,
   "days_available": 300
  },
  "status": "過濾中",
@@ -98,10 +98,10 @@
  ],
  "market_data_status": {
   "status": "正常",
-  "expected_latest": "2026-12-03",
+  "expected_latest": "2026-12-04",
   "data_matches_expected": true
  },
- "generated_at": "2026-12-03T19:19:38+08:00",
+ "generated_at": "2026-12-04T15:36:28+08:00",
  "params": {
   "bench": "0050",
   "ma_short": 20,
