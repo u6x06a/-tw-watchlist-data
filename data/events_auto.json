@@ -22658,19 +22658,6 @@
  },
  {
   "code": "2540",
-  "date": "2025-09-30",
-  "prev_close": 79.5,
-  "ref": 56.07,
-  "factor": 0.7052830188679245,
-  "kind": "權息",
-  "market": "TWSE",
-  "category": "exright",
-  "source": "TWT49U",
-  "ref_full": 56.07,
-  "ref_basis": "dividend_only"
- },
- {
-  "code": "2540",
   "date": "2026-08-10",
   "prev_close": 54.9,
   "ref": 48.9,
@@ -26061,19 +26048,6 @@
   "category": "exright",
   "source": "TWT49U",
   "ref_full": 37.45,
-  "ref_basis": "dividend_only"
- },
- {
-  "code": "3312",
-  "date": "2025-09-30",
-  "prev_close": 42.1,
-  "ref": 42.1,
-  "factor": 1.0,
-  "kind": "權",
-  "market": "TWSE",
-  "category": "exright",
-  "source": "TWT49U",
-  "ref_full": 41.84,
   "ref_basis": "dividend_only"
  },
  {
@@ -32340,17 +32314,6 @@
   "source": "TWT49U",
   "ref_full": 64.8,
   "ref_basis": "dividend_only"
- },
- {
-  "code": "6120",
-  "date": "2025-09-30",
-  "prev_close": 10.9,
-  "ref": 11.0,
-  "factor": 1.0091743119266054,
-  "kind": "退還股款",
-  "market": "TWSE",
-  "category": "reduction",
-  "source": "TWTAUU"
  },
  {
   "code": "6120",
