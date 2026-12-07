@@ -19660,19 +19660,6 @@
  },
  {
   "code": "1784",
-  "date": "2025-10-03",
-  "prev_close": 82.7,
-  "ref": 81.28,
-  "factor": 0.9828295042321644,
-  "kind": "除息",
-  "market": "TPEX",
-  "category": "exright",
-  "source": "exDailyQ",
-  "ref_full": 81.28,
-  "ref_basis": "dividend_only"
- },
- {
-  "code": "1784",
   "date": "2026-10-01",
   "prev_close": 61.2,
   "ref": 60.32,
@@ -26117,19 +26104,6 @@
  },
  {
   "code": "3356",
-  "date": "2025-10-03",
-  "prev_close": 52.8,
-  "ref": 48.8,
-  "factor": 0.9242424242424242,
-  "kind": "息",
-  "market": "TWSE",
-  "category": "exright",
-  "source": "TWT49U",
-  "ref_full": 48.8,
-  "ref_basis": "dividend_only"
- },
- {
-  "code": "3356",
   "date": "2026-06-04",
   "prev_close": 61.7,
   "ref": 58.2,
@@ -28014,19 +27988,6 @@
  },
  {
   "code": "4123",
-  "date": "2025-10-03",
-  "prev_close": 38.5,
-  "ref": 35.92,
-  "factor": 0.932987012987013,
-  "kind": "除權息",
-  "market": "TPEX",
-  "category": "exright",
-  "source": "exDailyQ",
-  "ref_full": 35.92,
-  "ref_basis": "dividend_only"
- },
- {
-  "code": "4123",
   "date": "2026-08-17",
   "prev_close": 34.3,
   "ref": 31.01,
@@ -28164,19 +28125,6 @@
   "category": "exright",
   "source": "TWT49U",
   "ref_full": 15.8,
-  "ref_basis": "dividend_only"
- },
- {
-  "code": "4160",
-  "date": "2025-10-03",
-  "prev_close": 56.5,
-  "ref": 54.65,
-  "factor": 0.9672566371681416,
-  "kind": "除息",
-  "market": "TPEX",
-  "category": "exright",
-  "source": "exDailyQ",
-  "ref_full": 54.65,
   "ref_basis": "dividend_only"
  },
  {
@@ -29653,17 +29601,6 @@
  },
  {
   "code": "4806",
-  "date": "2025-10-03",
-  "prev_close": 7.54,
-  "ref": 15.08,
-  "factor": 2.0,
-  "kind": "彌補虧損",
-  "market": "TPEX",
-  "category": "reduction",
-  "source": "revivt"
- },
- {
-  "code": "4806",
   "date": "2026-10-02",
   "prev_close": 10.4,
   "ref": 14.87,
@@ -30306,19 +30243,6 @@
   "category": "exright",
   "source": "exDailyQ",
   "ref_full": 24.25,
-  "ref_basis": "dividend_only"
- },
- {
-  "code": "5201",
-  "date": "2025-10-03",
-  "prev_close": 53.5,
-  "ref": 53.5,
-  "factor": 1.0,
-  "kind": "除權",
-  "market": "TPEX",
-  "category": "exright",
-  "source": "exDailyQ",
-  "ref_full": 49.05,
   "ref_basis": "dividend_only"
  },
  {

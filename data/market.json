@@ -80,16 +80,16 @@
   "data_date": "2026-12-07",
   "unit": "TWD",
   "foreign_net": -10707134361.0,
-  "trust_net": -6778584345.0,
+  "trust_net": -6724625597.0,
   "foreign_streak": -2,
   "trust_streak": -1,
   "days_available": 300
  },
  "margin_total": {
-  "data_date": "2026-12-04",
+  "data_date": "2026-12-07",
   "unit": "千元（上市 + 上櫃融資金額）",
-  "value_k": 570613638.0,
-  "chg_20d_pct": -18.95,
+  "value_k": 560188154.0,
+  "chg_20d_pct": -21.11,
   "days_available": 300
  },
  "status": "過濾中",
@@ -97,11 +97,11 @@
   "收盤在季線（MA60）下"
  ],
  "market_data_status": {
-  "status": "正常",
+  "status": "尚未公布",
   "expected_latest": "2026-12-07",
   "data_matches_expected": true
  },
- "generated_at": "2026-12-07T17:07:03+08:00",
+ "generated_at": "2026-12-08T04:47:15+08:00",
  "params": {
   "bench": "0050",
   "ma_short": 20,
