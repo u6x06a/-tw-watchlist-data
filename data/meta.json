@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T17:01:14+08:00",
+ "updated_at": "2026-12-08T04:42:04+08:00",
  "sources": {
   "2408": "bulk-TWSE",
   "3017": "bulk-TWSE",
@@ -25,24 +25,24 @@
  "errors": {},
  "bulk": {
   "dates_requested": 8,
-  "dates_with_data": 2,
-  "rows": 4675,
+  "dates_with_data": 1,
+  "rows": 2335,
   "errors": {},
   "by_date": {
-   "2026-12-04": {
-    "TWSE": "ok:1357",
-    "TPEX": "ok:983"
-   },
    "2026-12-07": {
     "TWSE": "ok:1359",
     "TPEX": "ok:976"
+   },
+   "2026-12-08": {
+    "TWSE": "no_data",
+    "TPEX": "no_data"
    }
   }
  },
  "ref_events": {
   "status": "ok",
-  "rows_checked": 4675,
-  "events": 32
+  "rows_checked": 2335,
+  "events": 18
  },
  "global_status": {
   "005930.KS": "ok",
@@ -62,6 +62,27 @@
    "2026-12-07"
   ],
   "USDTWD=X": [
+   "2026-12-07"
+  ],
+  "GOOG": [
+   "2026-12-07"
+  ],
+  "MS": [
+   "2026-12-07"
+  ],
+  "QQQM": [
+   "2026-12-07"
+  ],
+  "SOXX": [
+   "2026-12-07"
+  ],
+  "VOO": [
+   "2026-12-07"
+  ],
+  "SPCX": [
+   "2026-12-07"
+  ],
+  "NVDA": [
    "2026-12-07"
   ]
  },
@@ -103,7 +124,6 @@
  "tw_codes_on_latest_date": 2335,
  "calendar": {
   "TWSE": {
-   "2026-11-18": "ok",
    "2026-11-19": "ok",
    "2026-11-20": "ok",
    "2026-11-23": "ok",
@@ -116,10 +136,10 @@
    "2026-12-02": "ok",
    "2026-12-03": "ok",
    "2026-12-04": "ok",
-   "2026-12-07": "ok"
+   "2026-12-07": "ok",
+   "2026-12-08": "pending"
   },
   "NYSE": {
-   "2026-11-17": "ok",
    "2026-11-18": "ok",
    "2026-11-19": "ok",
    "2026-11-20": "ok",
@@ -133,7 +153,8 @@
    "2026-12-02": "ok",
    "2026-12-03": "ok",
    "2026-12-04": "ok",
-   "2026-12-07": "not_yet_open"
+   "2026-12-07": "in_session",
+   "2026-12-08": "not_yet_open"
   },
   "available": true,
   "note": "closed=休市；pending=交易日但資料尚未公布；missing=過去交易日卻沒資料；in_session=盤中（K棒未收盤，已排除）"
@@ -142,119 +163,55 @@
   "fetch_prices": {
    "status": "ok",
    "exit_code": 0,
-   "started_at": "2026-12-07T17:01:11+08:00",
-   "finished_at": "2026-12-07T17:02:46+08:00",
-   "seconds": 94.3,
+   "started_at": "2026-12-08T04:42:01+08:00",
+   "finished_at": "2026-12-08T04:43:25+08:00",
+   "seconds": 84.2,
    "output_data_date": "2026-12-07"
   },
   "market_status": {
    "status": "ok",
    "exit_code": 0,
-   "started_at": "2026-12-07T17:02:46+08:00",
-   "finished_at": "2026-12-07T17:02:48+08:00",
-   "seconds": 2.3,
-   "output_data_date": "2026-12-07"
-  },
-  "companies": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-07T17:02:54+08:00",
-   "finished_at": "2026-12-07T17:02:54+08:00",
-   "seconds": 0.2,
-   "output_data_date": "2026-10-19"
-  },
-  "revenue": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-07T17:02:54+08:00",
-   "finished_at": "2026-12-07T17:03:03+08:00",
-   "seconds": 9.1,
-   "output_data_date": "2026-10"
-  },
-  "institutional": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-07T17:03:03+08:00",
-   "finished_at": "2026-12-07T17:04:15+08:00",
-   "seconds": 71.1,
-   "output_data_date": "2026-12-07"
-  },
-  "chips": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-07T17:04:15+08:00",
-   "finished_at": "2026-12-07T17:05:57+08:00",
-   "seconds": 102.5,
-   "output_data_date": "2026-12-04"
-  },
-  "adjust": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-07T17:05:57+08:00",
-   "finished_at": "2026-12-07T17:06:51+08:00",
-   "seconds": 54.3,
-   "output_data_date": "2026-12-07"
-  },
-  "indicators": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-07T17:06:52+08:00",
-   "finished_at": "2026-12-07T17:07:04+08:00",
-   "seconds": 12.5,
-   "output_data_date": "2026-12-07"
-  },
-  "screen": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-07T17:07:04+08:00",
-   "finished_at": "2026-12-07T17:07:14+08:00",
-   "seconds": 10.1,
-   "output_data_date": "2026-12-07"
-  },
-  "paper": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-07T17:07:14+08:00",
-   "finished_at": "2026-12-07T17:08:20+08:00",
-   "seconds": 65.2,
+   "started_at": "2026-12-08T04:43:25+08:00",
+   "finished_at": "2026-12-08T04:43:32+08:00",
+   "seconds": 6.3,
    "output_data_date": "2026-12-07"
   }
  },
  "markets": {
-  "generated_at": "2026-12-07T17:02:46+08:00",
+  "generated_at": "2026-12-08T04:43:25+08:00",
   "TWSE": {
    "expected_latest": "2026-12-07",
    "data_latest": "2026-12-07",
    "data_matches_expected": true,
-   "status": "正常",
-   "reason": "已取得今日資料",
+   "status": "尚未公布",
+   "reason": "今天是交易日，尚未到 14:30",
    "codes_on_latest": 1345,
    "today_is_session": true,
-   "previous_session": "2026-12-04"
+   "previous_session": "2026-12-07"
   },
   "TPEX": {
    "expected_latest": "2026-12-07",
    "data_latest": "2026-12-07",
    "data_matches_expected": true,
-   "status": "正常",
-   "reason": "已取得今日資料",
+   "status": "尚未公布",
+   "reason": "今天是交易日，尚未到 14:30",
    "codes_on_latest": 969,
    "today_is_session": true,
-   "previous_session": "2026-12-04"
+   "previous_session": "2026-12-07"
   },
   "tw_calendar": {
-   "source": "2026:cache",
+   "source": "2026:fetched",
    "xtai_vs_twse_conflicts": [],
    "extra_closed": [
     "2026-07-10",
     "2026-10-23"
    ],
    "recent_sessions": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   "NYSE": {
@@ -262,11 +219,33 @@
    "data_latest": "2026-12-04",
    "data_matches_expected": true,
    "status": "正常",
-   "reason": "紐約時間 2026-12-07（pre_open）；最近已收盤交易日 2026-12-04",
-   "session_state": "pre_open",
+   "reason": "紐約時間 2026-12-07（in_session）；最近已收盤交易日 2026-12-04",
+   "session_state": "in_session",
    "ny_date": "2026-12-07",
    "stale_codes": [],
-   "partial_bars_excluded": {}
+   "partial_bars_excluded": {
+    "GOOG": [
+     "2026-12-07"
+    ],
+    "MS": [
+     "2026-12-07"
+    ],
+    "QQQM": [
+     "2026-12-07"
+    ],
+    "SOXX": [
+     "2026-12-07"
+    ],
+    "VOO": [
+     "2026-12-07"
+    ],
+    "SPCX": [
+     "2026-12-07"
+    ],
+    "NVDA": [
+     "2026-12-07"
+    ]
+   }
   }
  }
 }
