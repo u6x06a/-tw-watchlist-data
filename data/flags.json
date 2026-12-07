@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:38:13+08:00",
+ "generated_at": "2026-12-07T17:07:14+08:00",
  "data_date": "2026-12-07",
  "expected_latest": "2026-12-07",
  "data_stale": false,
@@ -719,7 +719,8 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
@@ -1402,7 +1403,8 @@
    "market_filtered": true,
    "flags": [
     "break_ma20",
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
@@ -3636,7 +3638,8 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
@@ -4563,7 +4566,8 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
