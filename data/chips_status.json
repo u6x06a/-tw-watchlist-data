@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T01:54:06+08:00",
- "expected_latest_trading_date": "2026-12-04",
+ "generated_at": "2026-12-07T15:35:48+08:00",
+ "expected_latest_trading_date": "2026-12-07",
  "foreign_holding": {
   "latest_date": {
    "TWSE": "2026-12-04",
@@ -8,10 +8,6 @@
   },
   "recent_file_days": 60,
   "by_date": {
-   "2026-12-02": {
-    "TWSE": "ok:1370",
-    "TPEX": "ok:901"
-   },
    "2026-12-03": {
     "TWSE": "ok:1370",
     "TPEX": "ok:901"
@@ -19,6 +15,10 @@
    "2026-12-04": {
     "TWSE": "ok:1370",
     "TPEX": "ok:901"
+   },
+   "2026-12-07": {
+    "TWSE": "pending（交易所尚未公布）",
+    "TPEX": "pending（交易所尚未公布）"
    }
   }
  },
@@ -29,10 +29,6 @@
   },
   "recent_file_days": 300,
   "by_date": {
-   "2026-12-02": {
-    "TWSE": "ok:1315",
-    "TPEX": "ok:937"
-   },
    "2026-12-03": {
     "TWSE": "ok:1315",
     "TPEX": "ok:937"
@@ -40,12 +36,16 @@
    "2026-12-04": {
     "TWSE": "ok:1315",
     "TPEX": "ok:937"
+   },
+   "2026-12-07": {
+    "TWSE": "pending（交易所尚未公布）",
+    "TPEX": "pending（交易所尚未公布）"
    }
   }
  },
  "tdcc": {
-  "latest_week": "2026-11-27",
-  "codes": 3400,
-  "weeks_kept": 8
+  "latest_week": "2026-12-04",
+  "codes": 3402,
+  "weeks_kept": 9
  }
 }
