@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:36:30+08:00",
+ "generated_at": "2026-12-08T17:07:24+08:00",
  "data_date": "2026-12-08",
  "expected_latest": "2026-12-08",
  "data_stale": false,
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 377
+  "stocks_flagged": 381
  },
  "flags": [
   {
@@ -65,7 +65,8 @@
    "data_date": "2026-12-08",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
@@ -92,6 +93,7 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost",
+    "trust_abandon",
     "good_news_priced_in"
    ],
    "revenue_ym": "2026-10"
@@ -108,6 +110,18 @@
     "good_news_priced_in"
    ],
    "revenue_ym": "2026-10"
+  },
+  {
+   "code": "1476",
+   "name": "儒鴻",
+   "industry": "紡織纖維",
+   "industry_rank": 9.0,
+   "rs_rank": 96.6,
+   "data_date": "2026-12-08",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
   },
   {
    "code": "1503",
@@ -440,6 +454,18 @@
    "revenue_ym": "2026-10"
   },
   {
+   "code": "2105",
+   "name": "正新",
+   "industry": "橡膠工業",
+   "industry_rank": 17.0,
+   "rs_rank": 68.6,
+   "data_date": "2026-12-08",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
+  },
+  {
    "code": "2211",
    "name": "長榮鋼",
    "industry": "鋼鐵工業",
@@ -647,6 +673,18 @@
    "market_filtered": true,
    "flags": [
     "break_ma10"
+   ]
+  },
+  {
+   "code": "2345",
+   "name": "智邦",
+   "industry": "通信網路業",
+   "industry_rank": 28.0,
+   "rs_rank": 20.7,
+   "data_date": "2026-12-08",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
    ]
   },
   {
@@ -1535,6 +1573,18 @@
    ]
   },
   {
+   "code": "3014",
+   "name": "聯陽",
+   "industry": "半導體業",
+   "industry_rank": 35.0,
+   "rs_rank": 65.7,
+   "data_date": "2026-12-08",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
+  },
+  {
    "code": "3016",
    "name": "嘉晶",
    "industry": "半導體業",
@@ -2231,7 +2281,8 @@
    "data_date": "2026-12-08",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
