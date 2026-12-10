@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T08:01:58+08:00",
- "expected_latest_trading_date": "2026-12-09",
+ "generated_at": "2026-12-10T15:35:05+08:00",
+ "expected_latest_trading_date": "2026-12-10",
  "foreign_holding": {
   "latest_date": {
    "TWSE": "2026-12-09",
@@ -8,10 +8,6 @@
   },
   "recent_file_days": 60,
   "by_date": {
-   "2026-12-07": {
-    "TWSE": "ok:1370",
-    "TPEX": "ok:901"
-   },
    "2026-12-08": {
     "TWSE": "ok:1372",
     "TPEX": "ok:901"
@@ -19,6 +15,10 @@
    "2026-12-09": {
     "TWSE": "ok:1375",
     "TPEX": "ok:901"
+   },
+   "2026-12-10": {
+    "TWSE": "pending（交易所尚未公布）",
+    "TPEX": "pending（交易所尚未公布）"
    }
   }
  },
@@ -29,10 +29,6 @@
   },
   "recent_file_days": 300,
   "by_date": {
-   "2026-12-07": {
-    "TWSE": "ok:1315",
-    "TPEX": "ok:937"
-   },
    "2026-12-08": {
     "TWSE": "ok:1317",
     "TPEX": "ok:937"
@@ -40,6 +36,10 @@
    "2026-12-09": {
     "TWSE": "ok:1320",
     "TPEX": "ok:937"
+   },
+   "2026-12-10": {
+    "TWSE": "pending（交易所尚未公布）",
+    "TPEX": "pending（交易所尚未公布）"
    }
   }
  },
