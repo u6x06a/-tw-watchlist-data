@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:38:08+08:00",
+ "generated_at": "2026-12-10T17:06:54+08:00",
  "data_date": "2026-12-10",
  "expected_latest": "2026-12-10",
  "data_stale": false,
@@ -116,7 +116,7 @@
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 85.6,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -144,7 +144,7 @@
    "stop_basis": "entry-10%",
    "signal_bar_low": 180.0,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -172,7 +172,7 @@
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 31.5,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -200,7 +200,7 @@
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 158.0,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -228,7 +228,7 @@
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 69.9,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -256,7 +256,7 @@
    "stop_basis": "entry-10%",
    "signal_bar_low": 104.5,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -284,7 +284,7 @@
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 45.0,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -312,7 +312,7 @@
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 140.0,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -482,7 +482,7 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
@@ -513,7 +513,7 @@
    "rule": "L1",
    "data_date": "2026-12-10",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -529,11 +529,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 26.2,
     "batch2_lower_1atr": 25.4511,
     "batch2_reclaim_ma5": 26.11,
     "batch3_reclaim_ma20": 26.775
@@ -623,7 +623,7 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
@@ -701,7 +701,7 @@
    "rule": "L1",
    "data_date": "2026-12-10",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -717,11 +717,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 36.5,
     "batch2_lower_1atr": 34.463,
     "batch2_reclaim_ma5": 37.76,
     "batch3_reclaim_ma20": 38.285
@@ -764,7 +764,7 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
@@ -795,7 +795,7 @@
    "rule": "L1",
    "data_date": "2026-12-10",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -811,11 +811,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 768.0,
     "batch2_lower_1atr": 730.6886,
     "batch2_reclaim_ma5": 769.8,
     "batch3_reclaim_ma20": 799.25
@@ -936,7 +936,7 @@
    "rule": "L1",
    "data_date": "2026-12-10",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -952,11 +952,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 6525.0,
     "batch2_lower_1atr": 5909.5591,
     "batch2_reclaim_ma5": 6645.0,
     "batch3_reclaim_ma20": 6771.75
@@ -1234,7 +1234,7 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:38:08+08:00",
+ "generated_at": "2026-12-10T17:06:54+08:00",
  "data_date": "2026-12-10",
  "expected_latest": "2026-12-10",
  "data_stale": false,
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 183
+  "stocks_flagged": 184
  },
  "flags": [
   {
@@ -1574,6 +1574,18 @@
    ]
   },
   {
+   "code": "6213",
+   "name": "聯茂",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 98.4,
+   "data_date": "2026-12-10",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
+  },
+  {
    "code": "6217",
    "name": "中探針",
    "industry": "電子零組件業",
@@ -1738,7 +1750,8 @@
    "data_date": "2026-12-10",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
