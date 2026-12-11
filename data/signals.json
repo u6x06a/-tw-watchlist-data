@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:39:46+08:00",
+ "generated_at": "2026-12-11T17:06:09+08:00",
  "data_date": "2026-12-11",
  "expected_latest": "2026-12-11",
  "data_stale": false,
@@ -164,7 +164,7 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
@@ -195,7 +195,7 @@
    "rule": "L1",
    "data_date": "2026-12-11",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -211,11 +211,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 5915.0,
     "batch2_lower_1atr": 5308.1744,
     "batch2_reclaim_ma5": 6406.0,
     "batch3_reclaim_ma20": 6129.75
@@ -242,7 +242,7 @@
    "rule": "L1",
    "data_date": "2026-12-11",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -258,11 +258,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 35.7,
     "batch2_lower_1atr": 33.912,
     "batch2_reclaim_ma5": 35.91,
     "batch3_reclaim_ma20": 37.845
@@ -383,7 +383,7 @@
    "rule": "L1",
    "data_date": "2026-12-11",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -399,11 +399,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 40.55,
     "batch2_lower_1atr": 38.4788,
     "batch2_reclaim_ma5": 41.43,
     "batch3_reclaim_ma20": 44.3475
@@ -524,7 +524,7 @@
    "rule": "L1",
    "data_date": "2026-12-11",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -540,11 +540,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 36.15,
     "batch2_lower_1atr": 34.1907,
     "batch2_reclaim_ma5": 36.99,
     "batch3_reclaim_ma20": 37.9
@@ -665,7 +665,7 @@
    "rule": "L1",
    "data_date": "2026-12-11",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -681,11 +681,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 2010.0,
     "batch2_lower_1atr": 1929.2292,
     "batch2_reclaim_ma5": 2097.7742,
     "batch3_reclaim_ma20": 2161.0141
@@ -712,7 +712,7 @@
    "rule": "L1",
    "data_date": "2026-12-11",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -728,11 +728,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 2285.0,
     "batch2_lower_1atr": 2052.7101,
     "batch2_reclaim_ma5": 2510.0,
     "batch3_reclaim_ma20": 2644.25
@@ -775,7 +775,7 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
@@ -822,7 +822,7 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
@@ -947,7 +947,7 @@
    "rule": "L1",
    "data_date": "2026-12-11",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -963,11 +963,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 3590.0,
     "batch2_lower_1atr": 3229.9045,
     "batch2_reclaim_ma5": 3896.0,
     "batch3_reclaim_ma20": 3733.75
@@ -1057,7 +1057,7 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
@@ -1151,7 +1151,7 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
@@ -1323,7 +1323,7 @@
    "rule": "L1",
    "data_date": "2026-12-11",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -1339,11 +1339,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 1010.0,
     "batch2_lower_1atr": 894.8613,
     "batch2_reclaim_ma5": 1112.0,
     "batch3_reclaim_ma20": 1125.95
