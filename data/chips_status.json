@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T08:00:56+08:00",
+ "generated_at": "2026-12-11T09:28:46+08:00",
  "expected_latest_trading_date": "2026-12-10",
  "foreign_holding": {
   "latest_date": {
@@ -47,5 +47,6 @@
   "latest_week": "2026-12-04",
   "codes": 3402,
   "weeks_kept": 9
- }
+ },
+ "blocked": "回應是 HTML 而不是 JSON（疑似被擋）https://www.twse.com.tw/rwd/zh/fund/MI_QFIIS"
 }
