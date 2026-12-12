@@ -101,7 +101,7 @@
   "expected_latest": "2026-12-11",
   "data_matches_expected": true
  },
- "generated_at": "2026-12-12T08:28:58+08:00",
+ "generated_at": "2026-12-12T09:30:00+08:00",
  "params": {
   "bench": "0050",
   "ma_short": 20,

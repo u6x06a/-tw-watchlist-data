@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T08:28:47+08:00",
+ "generated_at": "2026-12-12T09:29:53+08:00",
  "data_date": "2026-12-11",
  "price_basis": "台股：還原分割/減資/除權息（往前乘係數）；GLOBAL：yfinance 原值",
- "events_status": "fetch failed (ValueError), cache",
+ "events_status": "fetch failed (HTTPError), cache",
  "events_by_reason": {
   "除權息（息）": 1456,
   "除權息（除息）": 1350,
