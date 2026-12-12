@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:06:09+08:00",
+ "generated_at": "2026-12-12T08:29:09+08:00",
  "data_date": "2026-12-11",
  "expected_latest": "2026-12-11",
  "data_stale": false,
@@ -8,7 +8,7 @@
  "quarter_end_window": false,
  "chips_data_available": {
   "institutional": true,
-  "margin": false
+  "margin": true
  },
  "counts": {
   "L1": 28,
@@ -112,7 +112,7 @@
     "ret5_pct": -15.4,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -2.73,
-    "revenue_yoy_3m_avg": 66.77
+    "revenue_yoy_3m_avg": 55.54
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -135,7 +135,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -159,7 +159,7 @@
     "ret5_pct": -9.78,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -1.32,
-    "revenue_yoy_3m_avg": 65.0
+    "revenue_yoy_3m_avg": 63.96
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -182,8 +182,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -206,7 +208,7 @@
     "ret5_pct": -12.11,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -10.05,
-    "revenue_yoy_3m_avg": 114.42
+    "revenue_yoy_3m_avg": 111.92
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -229,8 +231,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -276,8 +280,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -300,7 +306,7 @@
     "ret5_pct": -8.79,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -2.73,
-    "revenue_yoy_3m_avg": 11.73
+    "revenue_yoy_3m_avg": 10.05
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -323,8 +329,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -370,8 +378,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -394,7 +404,7 @@
     "ret5_pct": -3.34,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -3.34,
-    "revenue_yoy_3m_avg": 8.3
+    "revenue_yoy_3m_avg": 7.83
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -417,7 +427,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -464,7 +474,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -511,7 +521,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -535,7 +545,7 @@
     "ret5_pct": -9.63,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -3.34,
-    "revenue_yoy_3m_avg": 8.94
+    "revenue_yoy_3m_avg": 27.78
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -558,7 +568,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -582,7 +592,7 @@
     "ret5_pct": -6.02,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -4.4,
-    "revenue_yoy_3m_avg": 41.2
+    "revenue_yoy_3m_avg": 43.72
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
@@ -605,7 +615,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -652,7 +662,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -676,7 +686,7 @@
     "ret5_pct": -10.77,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -10.05,
-    "revenue_yoy_3m_avg": 59.3
+    "revenue_yoy_3m_avg": 55.89
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
@@ -699,8 +709,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -723,7 +735,7 @@
     "ret5_pct": -19.96,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -4.4,
-    "revenue_yoy_3m_avg": 39.36
+    "revenue_yoy_3m_avg": 44.54
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -746,7 +758,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -770,7 +782,7 @@
     "ret5_pct": -15.37,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -10.05,
-    "revenue_yoy_3m_avg": 51.4
+    "revenue_yoy_3m_avg": 46.1
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -793,7 +805,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -817,7 +829,7 @@
     "ret5_pct": -7.62,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -5.29,
-    "revenue_yoy_3m_avg": 44.49
+    "revenue_yoy_3m_avg": 45.38
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -840,7 +852,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -864,7 +876,7 @@
     "ret5_pct": -9.68,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -4.4,
-    "revenue_yoy_3m_avg": 86.0
+    "revenue_yoy_3m_avg": 77.1
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
@@ -887,8 +899,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -911,7 +925,7 @@
     "ret5_pct": -18.52,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -8.46,
-    "revenue_yoy_3m_avg": 187.29
+    "revenue_yoy_3m_avg": 243.9
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -934,8 +948,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -958,7 +974,7 @@
     "ret5_pct": -19.69,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -8.46,
-    "revenue_yoy_3m_avg": 199.36
+    "revenue_yoy_3m_avg": 167.27
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -981,7 +997,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1005,7 +1021,7 @@
     "ret5_pct": -19.68,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -10.05,
-    "revenue_yoy_3m_avg": 84.87
+    "revenue_yoy_3m_avg": 81.61
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -1028,7 +1044,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1052,7 +1068,7 @@
     "ret5_pct": -15.48,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -10.05,
-    "revenue_yoy_3m_avg": 476.59
+    "revenue_yoy_3m_avg": 541.73
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
@@ -1075,7 +1091,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1099,7 +1115,7 @@
     "ret5_pct": -23.35,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -8.46,
-    "revenue_yoy_3m_avg": 67.81
+    "revenue_yoy_3m_avg": 62.85
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -1122,7 +1138,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1146,7 +1162,7 @@
     "ret5_pct": -8.85,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -10.05,
-    "revenue_yoy_3m_avg": 21.02
+    "revenue_yoy_3m_avg": 25.42
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -1169,7 +1185,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1193,7 +1209,7 @@
     "ret5_pct": -26.27,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -8.46,
-    "revenue_yoy_3m_avg": 72.24
+    "revenue_yoy_3m_avg": 56.03
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -1216,8 +1232,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -1240,7 +1258,7 @@
     "ret5_pct": -23.74,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -8.46,
-    "revenue_yoy_3m_avg": 39.4
+    "revenue_yoy_3m_avg": 39.06
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -1263,7 +1281,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1287,7 +1305,7 @@
     "ret5_pct": -20.42,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -8.46,
-    "revenue_yoy_3m_avg": 29.03
+    "revenue_yoy_3m_avg": 26.56
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -1310,7 +1328,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1334,7 +1352,7 @@
     "ret5_pct": -21.4,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -5.29,
-    "revenue_yoy_3m_avg": 159.45
+    "revenue_yoy_3m_avg": 175.34
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -1357,7 +1375,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1381,7 +1399,7 @@
     "ret5_pct": -18.52,
     "bench_ret5_pct": -10.63,
     "industry_ret5_median_pct": -10.05,
-    "revenue_yoy_3m_avg": 84.09
+    "revenue_yoy_3m_avg": 90.2
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -1404,7 +1422,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1421,7 +1439,7 @@
     "window_days": 1,
     "ret_pct": -6.67,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 18.55
+    "revenue_yoy_pct": 54.17
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1443,7 +1461,7 @@
     "window_days": 1,
     "ret_pct": -5.91,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 67.42
+    "revenue_yoy_pct": 23.86
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1465,7 +1483,7 @@
     "window_days": 1,
     "ret_pct": -9.95,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 70.62
+    "revenue_yoy_pct": 78.22
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1487,7 +1505,7 @@
     "window_days": 1,
     "ret_pct": -9.93,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 79.55
+    "revenue_yoy_pct": 133.52
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1509,7 +1527,7 @@
     "window_days": 1,
     "ret_pct": -10.0,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 52.65
+    "revenue_yoy_pct": 93.95
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1531,7 +1549,7 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 260.23
+    "revenue_yoy_pct": 224.36
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1553,7 +1571,7 @@
     "window_days": 1,
     "ret_pct": -9.9,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 28.16
+    "revenue_yoy_pct": 22.71
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1575,7 +1593,7 @@
     "window_days": 1,
     "ret_pct": -9.92,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 113.24
+    "revenue_yoy_pct": 119.53
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1597,7 +1615,7 @@
     "window_days": 1,
     "ret_pct": -6.06,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 104.42
+    "revenue_yoy_pct": 168.82
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1619,7 +1637,7 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 0.51
+    "revenue_yoy_pct": 57.36
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1641,7 +1659,7 @@
     "window_days": 1,
     "ret_pct": -6.92,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 61.77
+    "revenue_yoy_pct": 126.81
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1663,7 +1681,7 @@
     "window_days": 1,
     "ret_pct": -9.35,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 56.25
+    "revenue_yoy_pct": 33.02
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1685,7 +1703,7 @@
     "window_days": 1,
     "ret_pct": -8.25,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 22.99
+    "revenue_yoy_pct": 35.36
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1707,7 +1725,7 @@
     "window_days": 1,
     "ret_pct": -8.59,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 47.27
+    "revenue_yoy_pct": 67.81
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1729,7 +1747,7 @@
     "window_days": 1,
     "ret_pct": -9.85,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 104.82
+    "revenue_yoy_pct": 87.49
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1751,7 +1769,7 @@
     "window_days": 1,
     "ret_pct": -9.85,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 179.89
+    "revenue_yoy_pct": 178.95
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1773,7 +1791,7 @@
     "window_days": 1,
     "ret_pct": -9.83,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 26.8
+    "revenue_yoy_pct": 8.52
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1795,7 +1813,7 @@
     "window_days": 1,
     "ret_pct": -9.7,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 18.44
+    "revenue_yoy_pct": 19.04
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1817,9 +1835,9 @@
     "window_days": 1,
     "ret_pct": -9.24,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 41.92
+    "revenue_yoy_pct": -12.65
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 16.7,
    "stop": null,
@@ -1839,7 +1857,7 @@
     "window_days": 1,
     "ret_pct": -4.63,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 107.1
+    "revenue_yoy_pct": 79.26
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1861,7 +1879,7 @@
     "window_days": 1,
     "ret_pct": -10.0,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 377.47
+    "revenue_yoy_pct": 340.58
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1883,7 +1901,7 @@
     "window_days": 1,
     "ret_pct": -10.0,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 91.09
+    "revenue_yoy_pct": 41.89
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1905,7 +1923,7 @@
     "window_days": 1,
     "ret_pct": -9.83,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 58.71
+    "revenue_yoy_pct": 66.67
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1927,7 +1945,7 @@
     "window_days": 1,
     "ret_pct": -9.48,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 69.43
+    "revenue_yoy_pct": 112.43
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1949,7 +1967,7 @@
     "window_days": 2,
     "ret_pct": -4.95,
     "industry_median_pct": -4.79,
-    "revenue_yoy_pct": 58.56
+    "revenue_yoy_pct": 55.96
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1971,7 +1989,7 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 29.85
+    "revenue_yoy_pct": 31.88
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -1993,7 +2011,7 @@
     "window_days": 1,
     "ret_pct": -9.77,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 331.38
+    "revenue_yoy_pct": 212.68
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2015,7 +2033,7 @@
     "window_days": 1,
     "ret_pct": -9.97,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 118.52
+    "revenue_yoy_pct": 126.96
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2037,7 +2055,7 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 87.13
+    "revenue_yoy_pct": 60.7
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2059,7 +2077,7 @@
     "window_days": 1,
     "ret_pct": -8.36,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 47.52
+    "revenue_yoy_pct": 55.17
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2081,7 +2099,7 @@
     "window_days": 1,
     "ret_pct": -7.45,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 103.93
+    "revenue_yoy_pct": 80.68
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2103,7 +2121,7 @@
     "window_days": 1,
     "ret_pct": -7.96,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 88.97
+    "revenue_yoy_pct": 85.62
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2125,7 +2143,7 @@
     "window_days": 1,
     "ret_pct": -9.95,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 19.04
+    "revenue_yoy_pct": 19.67
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2147,7 +2165,7 @@
     "window_days": 3,
     "ret_pct": -13.46,
     "industry_median_pct": -6.24,
-    "revenue_yoy_pct": 24.76
+    "revenue_yoy_pct": 59.21
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2169,7 +2187,7 @@
     "window_days": 1,
     "ret_pct": -9.83,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 60.47
+    "revenue_yoy_pct": 31.65
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2191,7 +2209,7 @@
     "window_days": 1,
     "ret_pct": -9.32,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 21.82
+    "revenue_yoy_pct": 20.05
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2213,7 +2231,7 @@
     "window_days": 1,
     "ret_pct": -9.5,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 520.89
+    "revenue_yoy_pct": 515.81
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2235,7 +2253,7 @@
     "window_days": 1,
     "ret_pct": -5.14,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 235.28
+    "revenue_yoy_pct": 125.03
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2257,7 +2275,7 @@
     "window_days": 1,
     "ret_pct": -9.99,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 45.06
+    "revenue_yoy_pct": 195.31
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2279,7 +2297,7 @@
     "window_days": 1,
     "ret_pct": -7.28,
     "industry_median_pct": -6.91,
-    "revenue_yoy_pct": 57.58
+    "revenue_yoy_pct": 56.49
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2301,7 +2319,7 @@
     "window_days": 1,
     "ret_pct": -9.76,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 109.94
+    "revenue_yoy_pct": 96.0
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2323,7 +2341,7 @@
     "window_days": 1,
     "ret_pct": -6.82,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 72.67
+    "revenue_yoy_pct": 86.13
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2345,7 +2363,7 @@
     "window_days": 1,
     "ret_pct": -8.87,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 167.37
+    "revenue_yoy_pct": 179.6
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2367,7 +2385,7 @@
     "window_days": 1,
     "ret_pct": -7.84,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 40.48
+    "revenue_yoy_pct": 48.89
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2389,7 +2407,7 @@
     "window_days": 1,
     "ret_pct": -9.86,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 31.12
+    "revenue_yoy_pct": 38.98
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2411,7 +2429,7 @@
     "window_days": 1,
     "ret_pct": -8.65,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 8.25
+    "revenue_yoy_pct": 15.71
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2433,7 +2451,7 @@
     "window_days": 1,
     "ret_pct": -6.34,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": -6.68
+    "revenue_yoy_pct": -4.8
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -2455,7 +2473,7 @@
     "window_days": 1,
     "ret_pct": -6.64,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": -15.51
+    "revenue_yoy_pct": -23.65
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -2477,7 +2495,7 @@
     "window_days": 1,
     "ret_pct": -6.95,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 117.91
+    "revenue_yoy_pct": 70.33
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2499,7 +2517,7 @@
     "window_days": 1,
     "ret_pct": -7.35,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 55.15
+    "revenue_yoy_pct": 32.11
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2521,7 +2539,7 @@
     "window_days": 1,
     "ret_pct": -8.97,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 2.67
+    "revenue_yoy_pct": 14.07
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2543,7 +2561,7 @@
     "window_days": 1,
     "ret_pct": -8.31,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 29.44
+    "revenue_yoy_pct": 25.1
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2565,7 +2583,7 @@
     "window_days": 1,
     "ret_pct": -4.79,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 99.86
+    "revenue_yoy_pct": 117.56
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2587,7 +2605,7 @@
     "window_days": 1,
     "ret_pct": -8.9,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 189.81
+    "revenue_yoy_pct": 165.34
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2609,7 +2627,7 @@
     "window_days": 1,
     "ret_pct": -8.42,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 24.59
+    "revenue_yoy_pct": 25.16
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2631,7 +2649,7 @@
     "window_days": 1,
     "ret_pct": -4.31,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 21.02
+    "revenue_yoy_pct": 13.47
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2653,7 +2671,7 @@
     "window_days": 1,
     "ret_pct": -7.34,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 38.78
+    "revenue_yoy_pct": 53.13
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2675,7 +2693,7 @@
     "window_days": 1,
     "ret_pct": -6.51,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 151.02
+    "revenue_yoy_pct": 136.26
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2697,9 +2715,9 @@
     "window_days": 3,
     "ret_pct": -6.37,
     "industry_median_pct": -6.21,
-    "revenue_yoy_pct": -13.56
+    "revenue_yoy_pct": 7.04
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 117.5,
    "stop": null,
@@ -2719,7 +2737,7 @@
     "window_days": 1,
     "ret_pct": -9.93,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": -1.81
+    "revenue_yoy_pct": -12.63
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -2741,7 +2759,7 @@
     "window_days": 1,
     "ret_pct": -8.75,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 369.16
+    "revenue_yoy_pct": 417.33
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2763,7 +2781,7 @@
     "window_days": 1,
     "ret_pct": -8.82,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 14.72
+    "revenue_yoy_pct": 28.08
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2785,7 +2803,7 @@
     "window_days": 1,
     "ret_pct": -4.42,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": -6.76
+    "revenue_yoy_pct": -5.64
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -2807,7 +2825,7 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 22.71
+    "revenue_yoy_pct": 24.74
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2829,7 +2847,7 @@
     "window_days": 1,
     "ret_pct": -9.88,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 61.5
+    "revenue_yoy_pct": 59.93
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2851,7 +2869,7 @@
     "window_days": 2,
     "ret_pct": -4.87,
     "industry_median_pct": -4.79,
-    "revenue_yoy_pct": 63.53
+    "revenue_yoy_pct": 59.71
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2873,7 +2891,7 @@
     "window_days": 3,
     "ret_pct": -6.6,
     "industry_median_pct": -6.21,
-    "revenue_yoy_pct": 24.95
+    "revenue_yoy_pct": 16.04
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2895,7 +2913,7 @@
     "window_days": 1,
     "ret_pct": -9.93,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 115.96
+    "revenue_yoy_pct": 87.0
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2917,7 +2935,7 @@
     "window_days": 1,
     "ret_pct": -6.87,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 54.46
+    "revenue_yoy_pct": 32.01
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2939,7 +2957,7 @@
     "window_days": 1,
     "ret_pct": -9.86,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 38.82
+    "revenue_yoy_pct": 34.35
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2961,7 +2979,7 @@
     "window_days": 1,
     "ret_pct": -9.95,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 52.21
+    "revenue_yoy_pct": 57.34
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -2983,7 +3001,7 @@
     "window_days": 1,
     "ret_pct": -9.03,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 231.96
+    "revenue_yoy_pct": 167.49
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3005,7 +3023,7 @@
     "window_days": 1,
     "ret_pct": -8.44,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 10.53
+    "revenue_yoy_pct": 5.68
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3027,7 +3045,7 @@
     "window_days": 1,
     "ret_pct": -6.16,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 98.15
+    "revenue_yoy_pct": 77.78
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3049,7 +3067,7 @@
     "window_days": 1,
     "ret_pct": -8.41,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 33.11
+    "revenue_yoy_pct": 35.8
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3071,7 +3089,7 @@
     "window_days": 3,
     "ret_pct": -8.48,
     "industry_median_pct": -6.24,
-    "revenue_yoy_pct": -9.68
+    "revenue_yoy_pct": -0.65
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -3093,7 +3111,7 @@
     "window_days": 1,
     "ret_pct": -8.58,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 61.56
+    "revenue_yoy_pct": 47.13
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3115,9 +3133,9 @@
     "window_days": 1,
     "ret_pct": -9.76,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": -48.6
+    "revenue_yoy_pct": 111.77
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 166.5,
    "stop": null,
@@ -3137,7 +3155,7 @@
     "window_days": 1,
     "ret_pct": -7.32,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 26.74
+    "revenue_yoy_pct": 13.13
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3159,7 +3177,7 @@
     "window_days": 3,
     "ret_pct": -7.11,
     "industry_median_pct": -4.88,
-    "revenue_yoy_pct": 76.63
+    "revenue_yoy_pct": 27.82
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3181,7 +3199,7 @@
     "window_days": 1,
     "ret_pct": -8.7,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 15.33
+    "revenue_yoy_pct": 44.93
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3203,7 +3221,7 @@
     "window_days": 1,
     "ret_pct": -5.86,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 21.69
+    "revenue_yoy_pct": 39.3
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3225,7 +3243,7 @@
     "window_days": 1,
     "ret_pct": -8.11,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 432.63
+    "revenue_yoy_pct": 231.87
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3247,7 +3265,7 @@
     "window_days": 1,
     "ret_pct": -8.9,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 30.04
+    "revenue_yoy_pct": 56.0
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3269,7 +3287,7 @@
     "window_days": 1,
     "ret_pct": -7.66,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 63.79
+    "revenue_yoy_pct": 53.84
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3291,7 +3309,7 @@
     "window_days": 1,
     "ret_pct": -6.68,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 52.7
+    "revenue_yoy_pct": 49.64
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3313,7 +3331,7 @@
     "window_days": 1,
     "ret_pct": -6.74,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 91.99
+    "revenue_yoy_pct": 43.18
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3335,7 +3353,7 @@
     "window_days": 1,
     "ret_pct": -6.34,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 71.66
+    "revenue_yoy_pct": 63.67
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3357,7 +3375,7 @@
     "window_days": 3,
     "ret_pct": -6.42,
     "industry_median_pct": -6.21,
-    "revenue_yoy_pct": -4.12
+    "revenue_yoy_pct": -2.35
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -3379,7 +3397,7 @@
     "window_days": 1,
     "ret_pct": -8.17,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 52.48
+    "revenue_yoy_pct": 5.77
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3401,7 +3419,7 @@
     "window_days": 3,
     "ret_pct": -7.77,
     "industry_median_pct": -6.24,
-    "revenue_yoy_pct": 59.11
+    "revenue_yoy_pct": 3.0
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3423,7 +3441,7 @@
     "window_days": 1,
     "ret_pct": -5.56,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 15.17
+    "revenue_yoy_pct": 23.16
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3445,7 +3463,7 @@
     "window_days": 1,
     "ret_pct": -6.95,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": -31.51
+    "revenue_yoy_pct": -15.37
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -3467,7 +3485,7 @@
     "window_days": 1,
     "ret_pct": -7.42,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 146.48
+    "revenue_yoy_pct": 144.14
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3489,7 +3507,7 @@
     "window_days": 1,
     "ret_pct": -5.15,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 50.7
+    "revenue_yoy_pct": 57.05
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3511,7 +3529,7 @@
     "window_days": 1,
     "ret_pct": -4.49,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 119.12
+    "revenue_yoy_pct": 36.35
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3533,9 +3551,9 @@
     "window_days": 1,
     "ret_pct": -7.14,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": -0.41
+    "revenue_yoy_pct": 2.72
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 110.5,
    "stop": null,
@@ -3555,7 +3573,7 @@
     "window_days": 1,
     "ret_pct": -8.48,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": -44.42
+    "revenue_yoy_pct": -52.08
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -3577,7 +3595,7 @@
     "window_days": 1,
     "ret_pct": -9.32,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 15.11
+    "revenue_yoy_pct": 12.46
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3599,7 +3617,7 @@
     "window_days": 1,
     "ret_pct": -8.9,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 10.64
+    "revenue_yoy_pct": 14.29
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3621,7 +3639,7 @@
     "window_days": 1,
     "ret_pct": -8.91,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 26.72
+    "revenue_yoy_pct": 159.4
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3643,7 +3661,7 @@
     "window_days": 2,
     "ret_pct": -5.7,
     "industry_median_pct": -4.79,
-    "revenue_yoy_pct": 49.03
+    "revenue_yoy_pct": 50.83
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3665,7 +3683,7 @@
     "window_days": 1,
     "ret_pct": -8.81,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 28.56
+    "revenue_yoy_pct": 26.17
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3687,7 +3705,7 @@
     "window_days": 1,
     "ret_pct": -9.94,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 16.45
+    "revenue_yoy_pct": 26.46
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3709,7 +3727,7 @@
     "window_days": 1,
     "ret_pct": -8.28,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 158.88
+    "revenue_yoy_pct": 130.55
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3731,9 +3749,9 @@
     "window_days": 1,
     "ret_pct": -6.65,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": -1.4
+    "revenue_yoy_pct": 4.48
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 53.3,
    "stop": null,
@@ -3753,7 +3771,7 @@
     "window_days": 1,
     "ret_pct": -7.26,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 39.88
+    "revenue_yoy_pct": 64.66
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3775,7 +3793,7 @@
     "window_days": 1,
     "ret_pct": -9.6,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 77.5
+    "revenue_yoy_pct": 95.59
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3797,7 +3815,7 @@
     "window_days": 1,
     "ret_pct": -8.28,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 52.44
+    "revenue_yoy_pct": 53.97
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3819,7 +3837,7 @@
     "window_days": 1,
     "ret_pct": -8.61,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 24.17
+    "revenue_yoy_pct": 51.39
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3841,9 +3859,9 @@
     "window_days": 1,
     "ret_pct": -8.53,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 26.97
+    "revenue_yoy_pct": -13.45
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 51.5,
    "stop": null,
@@ -3863,7 +3881,7 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": -6.78
+    "revenue_yoy_pct": -5.78
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -3885,7 +3903,7 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 88.47
+    "revenue_yoy_pct": 21.34
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3907,7 +3925,7 @@
     "window_days": 1,
     "ret_pct": -9.07,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": -28.42
+    "revenue_yoy_pct": -12.66
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -3929,7 +3947,7 @@
     "window_days": 1,
     "ret_pct": -5.0,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 39.64
+    "revenue_yoy_pct": 42.39
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3951,9 +3969,9 @@
     "window_days": 1,
     "ret_pct": -5.57,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": -23.81
+    "revenue_yoy_pct": 21.86
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 31.35,
    "stop": null,
@@ -3973,7 +3991,7 @@
     "window_days": 1,
     "ret_pct": -5.41,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 77.08
+    "revenue_yoy_pct": 80.94
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -3995,7 +4013,7 @@
     "window_days": 1,
     "ret_pct": -7.09,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 411.84
+    "revenue_yoy_pct": 430.06
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4017,7 +4035,7 @@
     "window_days": 1,
     "ret_pct": -5.49,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 23.34
+    "revenue_yoy_pct": 8.28
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4039,7 +4057,7 @@
     "window_days": 1,
     "ret_pct": -7.51,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 330.32
+    "revenue_yoy_pct": 346.27
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4061,7 +4079,7 @@
     "window_days": 1,
     "ret_pct": -9.48,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 22.52
+    "revenue_yoy_pct": 62.59
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4083,7 +4101,7 @@
     "window_days": 3,
     "ret_pct": -6.81,
     "industry_median_pct": -6.21,
-    "revenue_yoy_pct": 99.45
+    "revenue_yoy_pct": 76.37
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4105,7 +4123,7 @@
     "window_days": 1,
     "ret_pct": -7.46,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 48.06
+    "revenue_yoy_pct": 24.4
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4127,7 +4145,7 @@
     "window_days": 1,
     "ret_pct": -9.7,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": -16.68
+    "revenue_yoy_pct": -17.42
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -4149,7 +4167,7 @@
     "window_days": 1,
     "ret_pct": -8.9,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 106.61
+    "revenue_yoy_pct": 91.16
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4171,7 +4189,7 @@
     "window_days": 1,
     "ret_pct": -9.83,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 20.92
+    "revenue_yoy_pct": 37.08
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4193,7 +4211,7 @@
     "window_days": 1,
     "ret_pct": -9.81,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 42.67
+    "revenue_yoy_pct": 14.91
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4215,7 +4233,7 @@
     "window_days": 1,
     "ret_pct": -6.14,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": -0.15
+    "revenue_yoy_pct": -31.76
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -4237,7 +4255,7 @@
     "window_days": 1,
     "ret_pct": -5.71,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 62.15
+    "revenue_yoy_pct": 64.02
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4259,7 +4277,7 @@
     "window_days": 1,
     "ret_pct": -9.06,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 38.04
+    "revenue_yoy_pct": 55.51
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4281,7 +4299,7 @@
     "window_days": 1,
     "ret_pct": -8.88,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 40.08
+    "revenue_yoy_pct": 33.07
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4303,7 +4321,7 @@
     "window_days": 1,
     "ret_pct": -5.76,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 134.12
+    "revenue_yoy_pct": 59.56
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4325,7 +4343,7 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 53.09
+    "revenue_yoy_pct": 50.9
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4347,7 +4365,7 @@
     "window_days": 1,
     "ret_pct": -9.84,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 28.58
+    "revenue_yoy_pct": 30.91
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4369,7 +4387,7 @@
     "window_days": 1,
     "ret_pct": -7.82,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 12.93
+    "revenue_yoy_pct": 26.39
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4391,7 +4409,7 @@
     "window_days": 1,
     "ret_pct": -7.13,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 47.07
+    "revenue_yoy_pct": 35.37
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4413,7 +4431,7 @@
     "window_days": 3,
     "ret_pct": -6.93,
     "industry_median_pct": -4.88,
-    "revenue_yoy_pct": 49.54
+    "revenue_yoy_pct": 62.52
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4435,7 +4453,7 @@
     "window_days": 1,
     "ret_pct": -9.93,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 71.32
+    "revenue_yoy_pct": 44.75
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4457,7 +4475,7 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 174.58
+    "revenue_yoy_pct": 191.06
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4479,7 +4497,7 @@
     "window_days": 1,
     "ret_pct": -6.8,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": -23.48
+    "revenue_yoy_pct": -72.69
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -4501,9 +4519,9 @@
     "window_days": 1,
     "ret_pct": -8.63,
     "industry_median_pct": -6.91,
-    "revenue_yoy_pct": 6.95
+    "revenue_yoy_pct": -3.29
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 29.65,
    "stop": null,
@@ -4523,7 +4541,7 @@
     "window_days": 1,
     "ret_pct": -9.92,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 35.6
+    "revenue_yoy_pct": 49.17
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4545,9 +4563,9 @@
     "window_days": 1,
     "ret_pct": -10.0,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 7.48
+    "revenue_yoy_pct": -8.36
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 99.9,
    "stop": null,
@@ -4567,7 +4585,7 @@
     "window_days": 1,
     "ret_pct": -9.77,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 118.78
+    "revenue_yoy_pct": 117.36
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4589,7 +4607,7 @@
     "window_days": 1,
     "ret_pct": -7.27,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 25.55
+    "revenue_yoy_pct": 30.82
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4611,7 +4629,7 @@
     "window_days": 1,
     "ret_pct": -9.78,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 24.22
+    "revenue_yoy_pct": 34.83
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4633,7 +4651,7 @@
     "window_days": 1,
     "ret_pct": -7.45,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 55.9
+    "revenue_yoy_pct": 47.87
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4655,7 +4673,7 @@
     "window_days": 1,
     "ret_pct": -9.57,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 226.14
+    "revenue_yoy_pct": 203.08
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4677,7 +4695,7 @@
     "window_days": 1,
     "ret_pct": -8.28,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 31.78
+    "revenue_yoy_pct": 71.93
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4699,7 +4717,7 @@
     "window_days": 1,
     "ret_pct": -8.39,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 83.38
+    "revenue_yoy_pct": 126.02
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4721,7 +4739,7 @@
     "window_days": 1,
     "ret_pct": -8.89,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": -6.28
+    "revenue_yoy_pct": -7.05
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -4743,7 +4761,7 @@
     "window_days": 1,
     "ret_pct": -9.66,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 18.45
+    "revenue_yoy_pct": 69.97
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4765,7 +4783,7 @@
     "window_days": 1,
     "ret_pct": -7.17,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 103.11
+    "revenue_yoy_pct": 94.19
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4787,9 +4805,9 @@
     "window_days": 1,
     "ret_pct": -8.89,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 5.23
+    "revenue_yoy_pct": -10.77
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 46.65,
    "stop": null,
@@ -4809,7 +4827,7 @@
     "window_days": 1,
     "ret_pct": -4.75,
     "industry_median_pct": -4.2,
-    "revenue_yoy_pct": 40.79
+    "revenue_yoy_pct": 16.83
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4831,7 +4849,7 @@
     "window_days": 2,
     "ret_pct": -6.93,
     "industry_median_pct": -4.79,
-    "revenue_yoy_pct": 44.0
+    "revenue_yoy_pct": 17.72
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4853,7 +4871,7 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 79.41
+    "revenue_yoy_pct": 62.27
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4875,9 +4893,9 @@
     "window_days": 2,
     "ret_pct": -6.23,
     "industry_median_pct": -4.79,
-    "revenue_yoy_pct": -15.25
+    "revenue_yoy_pct": 28.23
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 293.5,
    "stop": null,
@@ -4897,9 +4915,9 @@
     "window_days": 1,
     "ret_pct": -9.02,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 7.63
+    "revenue_yoy_pct": -3.19
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 111.0,
    "stop": null,
@@ -4919,7 +4937,7 @@
     "window_days": 1,
     "ret_pct": -9.95,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 79.64
+    "revenue_yoy_pct": 92.73
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4941,7 +4959,7 @@
     "window_days": 1,
     "ret_pct": -6.94,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 15.03
+    "revenue_yoy_pct": 16.81
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -4963,7 +4981,7 @@
     "window_days": 1,
     "ret_pct": -9.88,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": -14.63
+    "revenue_yoy_pct": -18.37
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -4985,7 +5003,7 @@
     "window_days": 1,
     "ret_pct": -9.76,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 68.88
+    "revenue_yoy_pct": 79.99
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5007,7 +5025,7 @@
     "window_days": 1,
     "ret_pct": -9.93,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 84.79
+    "revenue_yoy_pct": 73.11
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5029,7 +5047,7 @@
     "window_days": 1,
     "ret_pct": -8.74,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 20.67
+    "revenue_yoy_pct": 29.43
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5051,7 +5069,7 @@
     "window_days": 1,
     "ret_pct": -7.07,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 180.24
+    "revenue_yoy_pct": 282.34
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5073,7 +5091,7 @@
     "window_days": 1,
     "ret_pct": -8.42,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 48.47
+    "revenue_yoy_pct": 31.29
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5095,7 +5113,7 @@
     "window_days": 1,
     "ret_pct": -8.81,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 24.27
+    "revenue_yoy_pct": 34.39
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5117,7 +5135,7 @@
     "window_days": 1,
     "ret_pct": -6.77,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 365.43
+    "revenue_yoy_pct": 487.73
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5139,7 +5157,7 @@
     "window_days": 1,
     "ret_pct": -7.04,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 20.38
+    "revenue_yoy_pct": 0.44
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5161,9 +5179,9 @@
     "window_days": 1,
     "ret_pct": -9.25,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": -46.32
+    "revenue_yoy_pct": 29.32
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 57.9,
    "stop": null,
@@ -5183,7 +5201,7 @@
     "window_days": 1,
     "ret_pct": -8.4,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 80.03
+    "revenue_yoy_pct": 96.31
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5205,7 +5223,7 @@
     "window_days": 1,
     "ret_pct": -9.57,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 24.04
+    "revenue_yoy_pct": 21.81
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5227,7 +5245,7 @@
     "window_days": 1,
     "ret_pct": -7.13,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 33.28
+    "revenue_yoy_pct": 20.51
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5249,7 +5267,7 @@
     "window_days": 1,
     "ret_pct": -9.76,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 202.44
+    "revenue_yoy_pct": 182.96
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5271,7 +5289,7 @@
     "window_days": 1,
     "ret_pct": -6.88,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": -9.39
+    "revenue_yoy_pct": -6.58
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -5293,7 +5311,7 @@
     "window_days": 1,
     "ret_pct": -8.83,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 28.88
+    "revenue_yoy_pct": 21.95
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5315,7 +5333,7 @@
     "window_days": 1,
     "ret_pct": -9.79,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 64.05
+    "revenue_yoy_pct": 32.66
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5337,7 +5355,7 @@
     "window_days": 1,
     "ret_pct": -6.64,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 29.92
+    "revenue_yoy_pct": 67.67
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5359,7 +5377,7 @@
     "window_days": 1,
     "ret_pct": -7.31,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 5.13
+    "revenue_yoy_pct": 4.36
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5381,7 +5399,7 @@
     "window_days": 1,
     "ret_pct": -8.44,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 27.1
+    "revenue_yoy_pct": 17.75
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5403,7 +5421,7 @@
     "window_days": 1,
     "ret_pct": -9.89,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 10.0
+    "revenue_yoy_pct": 22.83
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5425,7 +5443,7 @@
     "window_days": 1,
     "ret_pct": -8.38,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 23.39
+    "revenue_yoy_pct": 19.07
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5447,7 +5465,7 @@
     "window_days": 3,
     "ret_pct": -6.46,
     "industry_median_pct": -6.21,
-    "revenue_yoy_pct": -3.79
+    "revenue_yoy_pct": -1.6
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -5469,7 +5487,7 @@
     "window_days": 1,
     "ret_pct": -6.76,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 25.14
+    "revenue_yoy_pct": 13.98
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5491,7 +5509,7 @@
     "window_days": 1,
     "ret_pct": -9.97,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 84.48
+    "revenue_yoy_pct": 53.62
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5513,7 +5531,7 @@
     "window_days": 1,
     "ret_pct": -9.29,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 39.67
+    "revenue_yoy_pct": 33.04
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5535,7 +5553,7 @@
     "window_days": 1,
     "ret_pct": -9.88,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 33.09
+    "revenue_yoy_pct": 48.51
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5557,7 +5575,7 @@
     "window_days": 1,
     "ret_pct": -7.56,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 28.82
+    "revenue_yoy_pct": 25.2
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5579,9 +5597,9 @@
     "window_days": 1,
     "ret_pct": -7.42,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": -4.53
+    "revenue_yoy_pct": 3.25
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 79.9,
    "stop": null,
@@ -5601,7 +5619,7 @@
     "window_days": 1,
     "ret_pct": -6.24,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 45.32
+    "revenue_yoy_pct": 7.66
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5623,7 +5641,7 @@
     "window_days": 3,
     "ret_pct": -6.29,
     "industry_median_pct": -4.88,
-    "revenue_yoy_pct": 26.72
+    "revenue_yoy_pct": 11.12
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5645,7 +5663,7 @@
     "window_days": 1,
     "ret_pct": -6.44,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 43.02
+    "revenue_yoy_pct": 43.35
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5667,7 +5685,7 @@
     "window_days": 2,
     "ret_pct": -6.49,
     "industry_median_pct": -4.79,
-    "revenue_yoy_pct": 42.65
+    "revenue_yoy_pct": 33.65
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5689,9 +5707,9 @@
     "window_days": 1,
     "ret_pct": -8.3,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 0.22
+    "revenue_yoy_pct": -2.47
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 232.0,
    "stop": null,
@@ -5711,7 +5729,7 @@
     "window_days": 1,
     "ret_pct": -9.99,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 150.69
+    "revenue_yoy_pct": 177.78
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5733,7 +5751,7 @@
     "window_days": 1,
     "ret_pct": -9.17,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 35.77
+    "revenue_yoy_pct": 29.47
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5755,7 +5773,7 @@
     "window_days": 1,
     "ret_pct": -7.82,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 156.76
+    "revenue_yoy_pct": 153.32
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5777,7 +5795,7 @@
     "window_days": 1,
     "ret_pct": -9.99,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 71.14
+    "revenue_yoy_pct": 67.62
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5799,7 +5817,7 @@
     "window_days": 1,
     "ret_pct": -8.12,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 23.44
+    "revenue_yoy_pct": 10.19
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5821,7 +5839,7 @@
     "window_days": 1,
     "ret_pct": -10.0,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 24.09
+    "revenue_yoy_pct": 42.32
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5843,7 +5861,7 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": -19.91
+    "revenue_yoy_pct": -5.94
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -5865,7 +5883,7 @@
     "window_days": 1,
     "ret_pct": -7.67,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": -10.93
+    "revenue_yoy_pct": -12.33
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -5887,7 +5905,7 @@
     "window_days": 1,
     "ret_pct": -9.76,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 71.6
+    "revenue_yoy_pct": 47.42
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5909,7 +5927,7 @@
     "window_days": 1,
     "ret_pct": -9.94,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 101.01
+    "revenue_yoy_pct": 72.71
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5931,7 +5949,7 @@
     "window_days": 1,
     "ret_pct": -9.63,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 53.0
+    "revenue_yoy_pct": 49.06
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5953,7 +5971,7 @@
     "window_days": 1,
     "ret_pct": -9.28,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 43.15
+    "revenue_yoy_pct": 77.14
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5975,7 +5993,7 @@
     "window_days": 1,
     "ret_pct": -9.44,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 28.11
+    "revenue_yoy_pct": 102.28
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -5997,7 +6015,7 @@
     "window_days": 1,
     "ret_pct": -7.27,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": -38.26
+    "revenue_yoy_pct": -39.4
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -6019,7 +6037,7 @@
     "window_days": 1,
     "ret_pct": -9.35,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 21.47
+    "revenue_yoy_pct": 46.66
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6041,7 +6059,7 @@
     "window_days": 1,
     "ret_pct": -9.74,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 162.16
+    "revenue_yoy_pct": 224.63
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6063,7 +6081,7 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 234.67
+    "revenue_yoy_pct": 217.75
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6085,7 +6103,7 @@
     "window_days": 1,
     "ret_pct": -8.3,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 2.43
+    "revenue_yoy_pct": 1.41
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6107,7 +6125,7 @@
     "window_days": 1,
     "ret_pct": -9.94,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 84.26
+    "revenue_yoy_pct": 64.86
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6129,7 +6147,7 @@
     "window_days": 1,
     "ret_pct": -9.97,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 43.56
+    "revenue_yoy_pct": 78.73
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6151,9 +6169,9 @@
     "window_days": 1,
     "ret_pct": -6.94,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 13.03
+    "revenue_yoy_pct": -2.31
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 161.0,
    "stop": null,
@@ -6173,7 +6191,7 @@
     "window_days": 1,
     "ret_pct": -6.77,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 166.17
+    "revenue_yoy_pct": 176.06
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6195,7 +6213,7 @@
     "window_days": 1,
     "ret_pct": -7.66,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 18.87
+    "revenue_yoy_pct": 21.88
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6217,9 +6235,9 @@
     "window_days": 1,
     "ret_pct": -9.37,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 26.11
+    "revenue_yoy_pct": -1.96
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 34.35,
    "stop": null,
@@ -6239,9 +6257,9 @@
     "window_days": 1,
     "ret_pct": -8.36,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 60.11
+    "revenue_yoy_pct": -17.96
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 131.5,
    "stop": null,
@@ -6261,7 +6279,7 @@
     "window_days": 1,
     "ret_pct": -9.95,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 17.87
+    "revenue_yoy_pct": 33.23
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6283,7 +6301,7 @@
     "window_days": 1,
     "ret_pct": -9.93,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 89.22
+    "revenue_yoy_pct": 69.67
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6305,7 +6323,7 @@
     "window_days": 1,
     "ret_pct": -9.03,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 97.75
+    "revenue_yoy_pct": 106.71
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6327,7 +6345,7 @@
     "window_days": 1,
     "ret_pct": -10.0,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 55.4
+    "revenue_yoy_pct": 49.05
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6349,7 +6367,7 @@
     "window_days": 1,
     "ret_pct": -9.87,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 153.77
+    "revenue_yoy_pct": 161.68
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6371,7 +6389,7 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 152.95
+    "revenue_yoy_pct": 280.14
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6393,7 +6411,7 @@
     "window_days": 1,
     "ret_pct": -7.38,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 25.01
+    "revenue_yoy_pct": 23.47
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6415,7 +6433,7 @@
     "window_days": 1,
     "ret_pct": -7.34,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 253.67
+    "revenue_yoy_pct": 256.96
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6437,7 +6455,7 @@
     "window_days": 1,
     "ret_pct": -9.88,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 42.07
+    "revenue_yoy_pct": 39.99
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6459,7 +6477,7 @@
     "window_days": 1,
     "ret_pct": -9.86,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 37.88
+    "revenue_yoy_pct": 75.42
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6481,7 +6499,7 @@
     "window_days": 1,
     "ret_pct": -9.87,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 71.81
+    "revenue_yoy_pct": 76.18
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6503,7 +6521,7 @@
     "window_days": 1,
     "ret_pct": -9.89,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": -0.87
+    "revenue_yoy_pct": -36.37
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -6525,7 +6543,7 @@
     "window_days": 1,
     "ret_pct": -9.75,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 32.44
+    "revenue_yoy_pct": 34.77
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6547,9 +6565,9 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": -10.72
+    "revenue_yoy_pct": 48.87
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 47.45,
    "stop": null,
@@ -6569,7 +6587,7 @@
     "window_days": 1,
     "ret_pct": -9.87,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 188.82
+    "revenue_yoy_pct": 77.47
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6591,7 +6609,7 @@
     "window_days": 1,
     "ret_pct": -6.6,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 33.22
+    "revenue_yoy_pct": 11.1
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6613,7 +6631,7 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 29.27
+    "revenue_yoy_pct": 20.22
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6635,7 +6653,7 @@
     "window_days": 1,
     "ret_pct": -9.94,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 54.25
+    "revenue_yoy_pct": 57.11
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6657,7 +6675,7 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 20.82
+    "revenue_yoy_pct": 99.42
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6679,7 +6697,7 @@
     "window_days": 1,
     "ret_pct": -8.82,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 64.07
+    "revenue_yoy_pct": 80.94
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6701,7 +6719,7 @@
     "window_days": 1,
     "ret_pct": -9.47,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 11.82
+    "revenue_yoy_pct": 10.43
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6723,7 +6741,7 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 45.83
+    "revenue_yoy_pct": 11.35
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6745,7 +6763,7 @@
     "window_days": 1,
     "ret_pct": -8.39,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 32.49
+    "revenue_yoy_pct": 45.31
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6767,7 +6785,7 @@
     "window_days": 1,
     "ret_pct": -6.38,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 96.52
+    "revenue_yoy_pct": 48.21
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6789,7 +6807,7 @@
     "window_days": 1,
     "ret_pct": -9.98,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 14.21
+    "revenue_yoy_pct": 22.01
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6811,7 +6829,7 @@
     "window_days": 1,
     "ret_pct": -9.64,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": 65.55
+    "revenue_yoy_pct": 67.86
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6833,7 +6851,7 @@
     "window_days": 1,
     "ret_pct": -8.61,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 42.37
+    "revenue_yoy_pct": 30.12
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6855,7 +6873,7 @@
     "window_days": 1,
     "ret_pct": -9.85,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 24.43
+    "revenue_yoy_pct": 4.5
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6877,7 +6895,7 @@
     "window_days": 1,
     "ret_pct": -9.93,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 100.88
+    "revenue_yoy_pct": 82.56
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6899,7 +6917,7 @@
     "window_days": 1,
     "ret_pct": -9.97,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 92.95
+    "revenue_yoy_pct": 74.59
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6921,7 +6939,7 @@
     "window_days": 1,
     "ret_pct": -8.01,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 6.87
+    "revenue_yoy_pct": 11.19
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6943,7 +6961,7 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 97.8
+    "revenue_yoy_pct": 93.52
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6965,7 +6983,7 @@
     "window_days": 1,
     "ret_pct": -9.94,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 13.8
+    "revenue_yoy_pct": 22.01
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -6987,7 +7005,7 @@
     "window_days": 1,
     "ret_pct": -9.36,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 94.12
+    "revenue_yoy_pct": 94.95
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7009,7 +7027,7 @@
     "window_days": 1,
     "ret_pct": -9.33,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 13.17
+    "revenue_yoy_pct": 25.55
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7031,7 +7049,7 @@
     "window_days": 1,
     "ret_pct": -10.0,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 39.86
+    "revenue_yoy_pct": 31.21
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7053,7 +7071,7 @@
     "window_days": 1,
     "ret_pct": -9.9,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 48.27
+    "revenue_yoy_pct": 30.54
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7075,7 +7093,7 @@
     "window_days": 1,
     "ret_pct": -9.96,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 92.54
+    "revenue_yoy_pct": 24.63
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7097,7 +7115,7 @@
     "window_days": 1,
     "ret_pct": -8.77,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 313.53
+    "revenue_yoy_pct": 454.58
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7119,7 +7137,7 @@
     "window_days": 1,
     "ret_pct": -9.47,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 38.58
+    "revenue_yoy_pct": 60.62
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7141,7 +7159,7 @@
     "window_days": 1,
     "ret_pct": -9.93,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 47.01
+    "revenue_yoy_pct": 55.01
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7163,7 +7181,7 @@
     "window_days": 1,
     "ret_pct": -9.86,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 54.95
+    "revenue_yoy_pct": 57.95
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7185,7 +7203,7 @@
     "window_days": 1,
     "ret_pct": -9.98,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 23.47
+    "revenue_yoy_pct": 32.58
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7207,7 +7225,7 @@
     "window_days": 1,
     "ret_pct": -9.98,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 97.09
+    "revenue_yoy_pct": 80.68
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7229,7 +7247,7 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 52.11
+    "revenue_yoy_pct": 83.42
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7251,7 +7269,7 @@
     "window_days": 1,
     "ret_pct": -9.82,
     "industry_median_pct": -4.68,
-    "revenue_yoy_pct": 108.61
+    "revenue_yoy_pct": 163.26
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7273,7 +7291,7 @@
     "window_days": 1,
     "ret_pct": -10.0,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 66.54
+    "revenue_yoy_pct": 71.48
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7295,7 +7313,7 @@
     "window_days": 1,
     "ret_pct": -8.17,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": -10.26
+    "revenue_yoy_pct": -11.03
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -7317,7 +7335,7 @@
     "window_days": 1,
     "ret_pct": -9.97,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 112.82
+    "revenue_yoy_pct": 155.86
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7339,7 +7357,7 @@
     "window_days": 1,
     "ret_pct": -7.53,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 226.49
+    "revenue_yoy_pct": 217.19
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7361,7 +7379,7 @@
     "window_days": 1,
     "ret_pct": -6.6,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 21.3
+    "revenue_yoy_pct": 12.87
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7383,7 +7401,7 @@
     "window_days": 1,
     "ret_pct": -10.0,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": 21.79
+    "revenue_yoy_pct": 2.02
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7405,7 +7423,7 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 43.61
+    "revenue_yoy_pct": 10.52
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7427,7 +7445,7 @@
     "window_days": 1,
     "ret_pct": -9.95,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 29.4
+    "revenue_yoy_pct": 33.35
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7449,7 +7467,7 @@
     "window_days": 1,
     "ret_pct": -9.73,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": -18.88
+    "revenue_yoy_pct": -17.52
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -7471,7 +7489,7 @@
     "window_days": 1,
     "ret_pct": -9.8,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 14.99
+    "revenue_yoy_pct": 28.89
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7493,7 +7511,7 @@
     "window_days": 1,
     "ret_pct": -9.09,
     "industry_median_pct": -5.96,
-    "revenue_yoy_pct": -39.42
+    "revenue_yoy_pct": -48.72
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -7515,9 +7533,9 @@
     "window_days": 1,
     "ret_pct": -9.94,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 18.37
+    "revenue_yoy_pct": -7.4
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 213.0,
    "stop": null,
@@ -7537,7 +7555,7 @@
     "window_days": 1,
     "ret_pct": -9.76,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 31.96
+    "revenue_yoy_pct": 28.84
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7559,9 +7577,9 @@
     "window_days": 1,
     "ret_pct": -9.49,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 30.8
+    "revenue_yoy_pct": -20.08
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 69.6,
    "stop": null,
@@ -7581,7 +7599,7 @@
     "window_days": 1,
     "ret_pct": -9.98,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 73.24
+    "revenue_yoy_pct": 78.8
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7603,7 +7621,7 @@
     "window_days": 3,
     "ret_pct": -6.75,
     "industry_median_pct": -4.88,
-    "revenue_yoy_pct": -7.73
+    "revenue_yoy_pct": -13.85
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -7625,7 +7643,7 @@
     "window_days": 1,
     "ret_pct": -9.93,
     "industry_median_pct": -6.72,
-    "revenue_yoy_pct": 87.89
+    "revenue_yoy_pct": 62.62
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7647,7 +7665,7 @@
     "window_days": 1,
     "ret_pct": -9.76,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": -40.58
+    "revenue_yoy_pct": -23.89
    },
    "revenue_positive": false,
    "candidate_only": true,
@@ -7669,7 +7687,7 @@
     "window_days": 1,
     "ret_pct": -9.95,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": 111.94
+    "revenue_yoy_pct": 127.0
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7691,7 +7709,7 @@
     "window_days": 1,
     "ret_pct": -9.59,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 23.68
+    "revenue_yoy_pct": 15.8
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7713,9 +7731,9 @@
     "window_days": 1,
     "ret_pct": -9.8,
     "industry_median_pct": -6.05,
-    "revenue_yoy_pct": -8.93
+    "revenue_yoy_pct": 6.81
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 110.5,
    "stop": null,
@@ -7735,7 +7753,7 @@
     "window_days": 1,
     "ret_pct": -6.15,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 73.66
+    "revenue_yoy_pct": 201.83
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7757,7 +7775,7 @@
     "window_days": 1,
     "ret_pct": -9.98,
     "industry_median_pct": -5.35,
-    "revenue_yoy_pct": 70.95
+    "revenue_yoy_pct": 70.35
    },
    "revenue_positive": true,
    "candidate_only": true,
@@ -7779,9 +7797,9 @@
     "window_days": 1,
     "ret_pct": -9.81,
     "industry_median_pct": -4.07,
-    "revenue_yoy_pct": 9.62
+    "revenue_yoy_pct": -4.16
    },
-   "revenue_positive": true,
+   "revenue_positive": false,
    "candidate_only": true,
    "entry_ref": 216.0,
    "stop": null,
@@ -7801,9 +7819,9 @@
     "window_days": 1,
     "ret_pct": -9.91,
     "industry_median_pct": -4.58,
-    "revenue_yoy_pct": -13.29
+    "revenue_yoy_pct": 11.03
    },
-   "revenue_positive": false,
+   "revenue_positive": true,
    "candidate_only": true,
    "entry_ref": 83.6,
    "stop": null,
