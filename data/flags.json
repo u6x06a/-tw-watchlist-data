@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:40:15+08:00",
+ "generated_at": "2026-12-14T17:08:18+08:00",
  "data_date": "2026-12-14",
  "expected_latest": "2026-12-14",
  "data_stale": false,
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 396
+  "stocks_flagged": 397
  },
  "flags": [
   {
@@ -1329,7 +1329,8 @@
    "data_date": "2026-12-14",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
+    "all_ma_lost",
+    "foreign_trust_opposite_at_high"
    ]
   },
   {
@@ -1366,6 +1367,18 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost"
+   ]
+  },
+  {
+   "code": "2618",
+   "name": "長榮航",
+   "industry": "航運業",
+   "industry_rank": 4.0,
+   "rs_rank": 93.2,
+   "data_date": "2026-12-14",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
    ]
   },
   {
@@ -3610,7 +3623,8 @@
    "data_date": "2026-12-14",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
