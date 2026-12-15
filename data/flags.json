@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:34:36+08:00",
+ "generated_at": "2026-12-15T15:39:13+08:00",
  "data_date": "2026-12-15",
  "expected_latest": "2026-12-15",
  "data_stale": false,
@@ -7,7 +7,7 @@
  "market_wide_selloff": true,
  "quarter_end_window": false,
  "chips_data_available": {
-  "institutional": false,
+  "institutional": true,
   "margin": false
  },
  "notes": [
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 435
+  "stocks_flagged": 436
  },
  "flags": [
   {
@@ -2705,6 +2705,18 @@
    ]
   },
   {
+   "code": "4571",
+   "name": "鈞興-KY",
+   "industry": "電機機械",
+   "industry_rank": 21.0,
+   "rs_rank": 90.9,
+   "data_date": "2026-12-15",
+   "market_filtered": true,
+   "flags": [
+    "break_ma10"
+   ]
+  },
+  {
    "code": "4585",
    "name": "達明",
    "industry": "其他電子業",
@@ -3341,7 +3353,8 @@
    "data_date": "2026-12-15",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {

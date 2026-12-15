@@ -47,7 +47,7 @@
    "range_high": 100.2,
    "range_pct": 20.0,
    "below_range_low": false,
-   "vol_ratio": 0.72,
+   "vol_ratio": 0.82,
    "breakdown_ok": false,
    "panic_ok": false
   },
@@ -83,7 +83,7 @@
   "trust_net": -2083249737.0,
   "foreign_streak": 1,
   "trust_streak": -2,
-  "days_available": 300
+  "days_available": 299
  },
  "margin_total": {
   "data_date": "2026-12-14",
@@ -102,7 +102,7 @@
   "expected_latest": "2026-12-15",
   "data_matches_expected": true
  },
- "generated_at": "2026-12-15T14:34:29+08:00",
+ "generated_at": "2026-12-15T15:39:05+08:00",
  "params": {
   "bench": "0050",
   "ma_short": 20,
