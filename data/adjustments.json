@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:07:07+08:00",
+ "generated_at": "2026-12-17T01:59:03+08:00",
  "data_date": "2026-12-16",
  "price_basis": "台股：還原分割/減資/除權息（往前乘係數）；GLOBAL：yfinance 原值",
  "events_status": "fetched",
@@ -424,5 +424,5 @@
   ]
  },
  "output_scope": "tracked",
- "rows": 8622
+ "rows": 8629
 }
