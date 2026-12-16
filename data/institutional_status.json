@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T15:36:22+08:00",
+ "generated_at": "2026-12-16T17:04:05+08:00",
  "latest_date": {
-  "TWSE": "2026-12-15",
+  "TWSE": "2026-12-16",
   "TPEX": "2026-12-16"
  },
  "expected_latest_trading_date": "2026-12-16",
@@ -16,7 +16,7 @@
    "TPEX": "ok:875"
   },
   "2026-12-16": {
-   "TWSE": "pending（交易所尚未公布）",
+   "TWSE": "ok:1339",
    "TPEX": "ok:890"
   }
  },
