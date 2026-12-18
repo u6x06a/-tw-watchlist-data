@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:54:47+08:00",
+ "generated_at": "2026-12-18T23:02:50+08:00",
  "data_date": "2026-12-18",
  "expected_latest": "2026-12-18",
  "data_stale": false,
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 270
+  "stocks_flagged": 269
  },
  "flags": [
   {
@@ -227,7 +227,7 @@
     "weak_vs_market",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -3.165
+   "foreign_pct_chg_20d": -3.075
   },
   {
    "code": "2027",
@@ -290,19 +290,6 @@
    "flags": [
     "break_ma20"
    ]
-  },
-  {
-   "code": "2221",
-   "name": "大甲",
-   "industry": "其他",
-   "industry_rank": 13.0,
-   "rs_rank": 99.2,
-   "data_date": "2026-12-18",
-   "market_filtered": true,
-   "flags": [
-    "foreign_holding_drop"
-   ],
-   "foreign_pct_chg_20d": -1.033
   },
   {
    "code": "2233",
@@ -1495,7 +1482,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -6.83
+   "foreign_pct_chg_20d": -6.823
   },
   {
    "code": "3219",
@@ -1520,7 +1507,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.087
+   "foreign_pct_chg_20d": -1.068
   },
   {
    "code": "3234",
@@ -1534,7 +1521,7 @@
     "limit_up_then_heavy_black",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.201
+   "foreign_pct_chg_20d": -1.181
   },
   {
    "code": "3236",
@@ -1559,7 +1546,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.535
+   "foreign_pct_chg_20d": -1.517
   },
   {
    "code": "3374",
@@ -1601,7 +1588,7 @@
     "all_ma_lost",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -2.244
+   "foreign_pct_chg_20d": -2.032
   },
   {
    "code": "3450",
@@ -1753,7 +1740,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -3.195
+   "foreign_pct_chg_20d": -3.155
   },
   {
    "code": "3693",
@@ -1766,7 +1753,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.886
+   "foreign_pct_chg_20d": -1.858
   },
   {
    "code": "3701",
@@ -2033,7 +2020,7 @@
     "weak_vs_market",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -2.87
+   "foreign_pct_chg_20d": -2.864
   },
   {
    "code": "5230",
@@ -2046,7 +2033,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.996
+   "foreign_pct_chg_20d": -1.994
   },
   {
    "code": "5274",
@@ -2108,7 +2095,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.196
+   "foreign_pct_chg_20d": -1.18
   },
   {
    "code": "5457",
@@ -2186,7 +2173,7 @@
     "weak_vs_market",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.232
+   "foreign_pct_chg_20d": -1.225
   },
   {
    "code": "5876",
@@ -2247,7 +2234,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.299
+   "foreign_pct_chg_20d": -1.295
   },
   {
    "code": "6127",
@@ -2274,7 +2261,7 @@
     "weak_vs_market",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -5.089
+   "foreign_pct_chg_20d": -4.978
   },
   {
    "code": "6148",
@@ -2331,7 +2318,7 @@
     "break_ma20",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.559
+   "foreign_pct_chg_20d": -1.521
   },
   {
    "code": "6179",
@@ -2344,7 +2331,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -2.016
+   "foreign_pct_chg_20d": -2.011
   },
   {
    "code": "6187",
@@ -2779,7 +2766,7 @@
     "weak_vs_market",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.771
+   "foreign_pct_chg_20d": -1.767
   },
   {
    "code": "6664",
@@ -2884,7 +2871,7 @@
     "limit_up_then_heavy_black",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -2.766
+   "foreign_pct_chg_20d": -2.729
   },
   {
    "code": "6715",
@@ -2984,7 +2971,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -2.207
+   "foreign_pct_chg_20d": -2.185
   },
   {
    "code": "6830",
@@ -3023,7 +3010,7 @@
     "foreign_holding_drop",
     "chips_weakening_at_high"
    ],
-   "foreign_pct_chg_20d": -1.098
+   "foreign_pct_chg_20d": -1.092
   },
   {
    "code": "6919",
@@ -3050,7 +3037,7 @@
     "break_ma20",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -7.946
+   "foreign_pct_chg_20d": -7.931
   },
   {
    "code": "6933",
@@ -3321,7 +3308,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.565
+   "foreign_pct_chg_20d": -1.534
   },
   {
    "code": "8111",
@@ -3360,7 +3347,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.266
+   "foreign_pct_chg_20d": -1.256
   },
   {
    "code": "8213",
@@ -3411,7 +3398,7 @@
     "break_ma20",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -2.188
+   "foreign_pct_chg_20d": -1.826
   },
   {
    "code": "8358",
@@ -3425,7 +3412,7 @@
     "break_ma10",
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -1.914
+   "foreign_pct_chg_20d": -1.87
   },
   {
    "code": "8383",
@@ -3438,7 +3425,7 @@
    "flags": [
     "foreign_holding_drop"
    ],
-   "foreign_pct_chg_20d": -2.374
+   "foreign_pct_chg_20d": -2.369
   },
   {
    "code": "8932",
