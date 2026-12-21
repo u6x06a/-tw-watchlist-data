@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T23:45:02+08:00",
- "expected_latest_trading_date": "2026-12-18",
+ "generated_at": "2026-12-21T15:39:49+08:00",
+ "expected_latest_trading_date": "2026-12-21",
  "foreign_holding": {
   "latest_date": {
    "TWSE": "2026-12-18",
@@ -8,10 +8,6 @@
   },
   "recent_file_days": 60,
   "by_date": {
-   "2026-12-16": {
-    "TWSE": "ok:1376",
-    "TPEX": "ok:901"
-   },
    "2026-12-17": {
     "TWSE": "ok:1379",
     "TPEX": "ok:901"
@@ -19,6 +15,10 @@
    "2026-12-18": {
     "TWSE": "ok:1379",
     "TPEX": "ok:904"
+   },
+   "2026-12-21": {
+    "TWSE": "pending（交易所尚未公布）",
+    "TPEX": "pending（交易所尚未公布）"
    }
   }
  },
@@ -29,10 +29,6 @@
   },
   "recent_file_days": 300,
   "by_date": {
-   "2026-12-16": {
-    "TWSE": "ok:1321",
-    "TPEX": "ok:942"
-   },
    "2026-12-17": {
     "TWSE": "ok:1321",
     "TPEX": "ok:942"
@@ -40,13 +36,17 @@
    "2026-12-18": {
     "TWSE": "ok:1321",
     "TPEX": "ok:941"
+   },
+   "2026-12-21": {
+    "TWSE": "pending（交易所尚未公布）",
+    "TPEX": "pending（交易所尚未公布）"
    }
   }
  },
  "tdcc": {
-  "latest_week": "2026-12-11",
-  "codes": 3412,
-  "weeks_kept": 10
+  "latest_week": "2026-12-18",
+  "codes": 3413,
+  "weeks_kept": 11
  },
  "blocked": "回應是 HTML 而不是 JSON（疑似被擋）https://www.twse.com.tw/rwd/zh/fund/MI_QFIIS"
 }
