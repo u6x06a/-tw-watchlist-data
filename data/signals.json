@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:47:22+08:00",
+ "generated_at": "2026-12-21T17:10:29+08:00",
  "data_date": "2026-12-21",
  "expected_latest": "2026-12-21",
  "data_stale": false,
@@ -7,7 +7,7 @@
  "market_wide_selloff": false,
  "quarter_end_window": true,
  "chips_data_available": {
-  "institutional": false,
+  "institutional": true,
   "margin": false
  },
  "counts": {
@@ -115,8 +115,8 @@
    "risk_per_share": 19.1303,
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 184.5,
-   "chips_confirm": null,
-   "chips_warning": null,
+   "chips_confirm": true,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -143,8 +143,8 @@
    "risk_per_share": 15.2895,
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 206.5,
-   "chips_confirm": null,
-   "chips_warning": null,
+   "chips_confirm": true,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -171,8 +171,8 @@
    "risk_per_share": 1.79,
    "stop_basis": "entry-10%",
    "signal_bar_low": 16.7,
-   "chips_confirm": null,
-   "chips_warning": null,
+   "chips_confirm": true,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -199,8 +199,8 @@
    "risk_per_share": 12.85,
    "stop_basis": "entry-10%",
    "signal_bar_low": 122.5,
-   "chips_confirm": null,
-   "chips_warning": null,
+   "chips_confirm": true,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -227,8 +227,8 @@
    "risk_per_share": 2.48,
    "stop_basis": "entry-10%",
    "signal_bar_low": 24.0,
-   "chips_confirm": null,
-   "chips_warning": null,
+   "chips_confirm": true,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -257,8 +257,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
@@ -304,8 +304,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
@@ -351,8 +351,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
@@ -398,8 +398,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
@@ -429,7 +429,7 @@
    "rule": "L1",
    "data_date": "2026-12-21",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": true,
    "key": {
@@ -445,11 +445,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": true,
+    "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 3725.0,
     "batch2_lower_1atr": 3371.678,
     "batch2_reclaim_ma5": 3768.0,
     "batch3_reclaim_ma20": 3867.75
@@ -492,8 +492,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": true,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": 651.0,
@@ -523,7 +523,7 @@
    "rule": "L1",
    "data_date": "2026-12-21",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": true,
    "key": {
@@ -539,11 +539,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": true,
+    "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 5850.0,
     "batch2_lower_1atr": 5279.7421,
     "batch2_reclaim_ma5": 5778.0,
     "batch3_reclaim_ma20": 6550.5
@@ -586,8 +586,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
@@ -617,7 +617,7 @@
    "rule": "L1",
    "data_date": "2026-12-21",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": true,
    "key": {
@@ -633,11 +633,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": true,
+    "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 664.0,
     "batch2_lower_1atr": 586.0125,
     "batch2_reclaim_ma5": 667.6,
     "batch3_reclaim_ma20": 805.15
@@ -664,7 +664,7 @@
    "rule": "L1",
    "data_date": "2026-12-21",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": true,
    "key": {
@@ -680,11 +680,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": true,
+    "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 1040.0,
     "batch2_lower_1atr": 932.1424,
     "batch2_reclaim_ma5": 983.6,
     "batch3_reclaim_ma20": 1100.45
@@ -727,8 +727,8 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": null,
-    "rule": "籌碼資料缺或關閉：a、b 都要"
+    "c_foreign_shrink_or_trust_turn": true,
+    "rule": "三項中兩項"
    },
    "plan": {
     "batch1": 2820.0,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:47:22+08:00",
+ "generated_at": "2026-12-21T17:10:29+08:00",
  "data_date": "2026-12-21",
  "expected_latest": "2026-12-21",
  "data_stale": false,
@@ -7,7 +7,7 @@
  "market_wide_selloff": false,
  "quarter_end_window": true,
  "chips_data_available": {
-  "institutional": false,
+  "institutional": true,
   "margin": false
  },
  "notes": [
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 84
+  "stocks_flagged": 90
  },
  "flags": [
   {
@@ -42,6 +42,32 @@
    "flags": [
     "weak_vs_market"
    ]
+  },
+  {
+   "code": "1229",
+   "name": "聯華",
+   "industry": "食品工業",
+   "industry_rank": 11.0,
+   "rs_rank": 86.6,
+   "data_date": "2026-12-21",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "1232",
+   "name": "大統益",
+   "industry": "食品工業",
+   "industry_rank": 11.0,
+   "rs_rank": 95.2,
+   "data_date": "2026-12-21",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "1416",
@@ -260,8 +286,35 @@
    "data_date": "2026-12-21",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
+  },
+  {
+   "code": "2548",
+   "name": "華固",
+   "industry": "建材營造",
+   "industry_rank": 7.0,
+   "rs_rank": 91.8,
+   "data_date": "2026-12-21",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "2597",
+   "name": "潤弘",
+   "industry": "建材營造",
+   "industry_rank": 7.0,
+   "rs_rank": 93.0,
+   "data_date": "2026-12-21",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "2610",
@@ -358,6 +411,18 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost"
+   ]
+  },
+  {
+   "code": "2887",
+   "name": "台新新光金",
+   "industry": "金融保險業",
+   "industry_rank": 14.0,
+   "rs_rank": 54.1,
+   "data_date": "2026-12-21",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
    ]
   },
   {
@@ -613,6 +678,18 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost"
+   ]
+  },
+  {
+   "code": "4938",
+   "name": "和碩",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 19.0,
+   "rs_rank": 80.3,
+   "data_date": "2026-12-21",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
    ]
   },
   {

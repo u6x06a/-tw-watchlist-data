@@ -154,6 +154,70 @@
    "finished_at": "2026-12-21T17:02:47+08:00",
    "seconds": 2.0,
    "output_data_date": "2026-12-21"
+  },
+  "companies": {
+   "status": "ok",
+   "exit_code": 0,
+   "started_at": "2026-12-21T17:02:52+08:00",
+   "finished_at": "2026-12-21T17:02:53+08:00",
+   "seconds": 0.2,
+   "output_data_date": "2026-10-19"
+  },
+  "revenue": {
+   "status": "ok",
+   "exit_code": 0,
+   "started_at": "2026-12-21T17:02:53+08:00",
+   "finished_at": "2026-12-21T17:02:53+08:00",
+   "seconds": 0.4,
+   "output_data_date": "2026-11"
+  },
+  "institutional": {
+   "status": "ok",
+   "exit_code": 0,
+   "started_at": "2026-12-21T17:02:53+08:00",
+   "finished_at": "2026-12-21T17:06:42+08:00",
+   "seconds": 229.4,
+   "output_data_date": "2026-12-21"
+  },
+  "chips": {
+   "status": "ok",
+   "exit_code": 0,
+   "started_at": "2026-12-21T17:06:43+08:00",
+   "finished_at": "2026-12-21T17:09:06+08:00",
+   "seconds": 143.3,
+   "output_data_date": "2026-12-18"
+  },
+  "adjust": {
+   "status": "ok",
+   "exit_code": 0,
+   "started_at": "2026-12-21T17:09:06+08:00",
+   "finished_at": "2026-12-21T17:10:08+08:00",
+   "seconds": 62.5,
+   "output_data_date": "2026-12-21"
+  },
+  "indicators": {
+   "status": "ok",
+   "exit_code": 0,
+   "started_at": "2026-12-21T17:10:08+08:00",
+   "finished_at": "2026-12-21T17:10:20+08:00",
+   "seconds": 11.1,
+   "output_data_date": "2026-12-21"
+  },
+  "screen": {
+   "status": "ok",
+   "exit_code": 0,
+   "started_at": "2026-12-21T17:10:20+08:00",
+   "finished_at": "2026-12-21T17:10:30+08:00",
+   "seconds": 9.8,
+   "output_data_date": "2026-12-21"
+  },
+  "paper": {
+   "status": "ok",
+   "exit_code": 0,
+   "started_at": "2026-12-21T17:10:30+08:00",
+   "finished_at": "2026-12-21T17:11:26+08:00",
+   "seconds": 56.7,
+   "output_data_date": "2026-12-21"
   }
  },
  "markets": {

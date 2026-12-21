@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T15:41:31+08:00",
+ "generated_at": "2026-12-21T17:06:42+08:00",
  "latest_date": {
-  "TWSE": "2026-12-18",
-  "TPEX": "2026-12-18"
+  "TWSE": "2026-12-21",
+  "TPEX": "2026-12-21"
  },
  "expected_latest_trading_date": "2026-12-21",
  "recent_file_days": 300,
@@ -16,8 +16,8 @@
    "TPEX": "ok:880"
   },
   "2026-12-21": {
-   "TWSE": "pending（交易所尚未公布）",
-   "TPEX": "error: ChunkedEncodingError: Response ended prematurely"
+   "TWSE": "ok:1345",
+   "TPEX": "ok:889"
   }
  },
  "blocked": null
