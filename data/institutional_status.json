@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T17:02:59+08:00",
+ "generated_at": "2026-12-22T22:58:19+08:00",
  "latest_date": {
-  "TWSE": "2026-12-21",
+  "TWSE": "2026-12-22",
   "TPEX": "2026-12-22"
  },
  "expected_latest_trading_date": "2026-12-22",
@@ -9,8 +9,16 @@
  "by_date": {
   "2026-12-18": {
    "TWSE": "ok:1342",
-   "TPEX": "blocked: HTTP 403 https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade"
+   "TPEX": "ok:880"
+  },
+  "2026-12-21": {
+   "TWSE": "ok:1348",
+   "TPEX": "ok:889"
+  },
+  "2026-12-22": {
+   "TWSE": "ok:1315",
+   "TPEX": "ok:865"
   }
  },
- "blocked": "HTTP 403 https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade"
+ "blocked": null
 }

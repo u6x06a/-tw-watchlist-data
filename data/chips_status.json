@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-22T17:03:01+08:00",
+ "generated_at": "2026-12-22T22:58:20+08:00",
  "expected_latest_trading_date": "2026-12-22",
  "foreign_holding": {
   "latest_date": {
-   "TWSE": "2026-12-21",
-   "TPEX": "2026-12-21"
+   "TWSE": "2026-12-22",
+   "TPEX": "2026-12-22"
   },
   "recent_file_days": 60,
   "by_date": {
    "2026-12-18": {
     "TWSE": "ok:1379",
-    "TPEX": "error: ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    "TPEX": "ok:904"
    },
    "2026-12-21": {
     "TWSE": "ok:1379",
     "TPEX": "ok:904"
    },
    "2026-12-22": {
-    "TWSE": "pending（交易所尚未公布）",
-    "TPEX": "pending（交易所尚未公布）"
+    "TWSE": "ok:1380",
+    "TPEX": "ok:904"
    }
   }
  },
  "margin": {
   "latest_date": {
-   "TWSE": "2026-12-21",
-   "TPEX": "2026-12-21"
+   "TWSE": "2026-12-22",
+   "TPEX": "2026-12-22"
   },
   "recent_file_days": 300,
   "by_date": {
@@ -38,13 +38,15 @@
     "TPEX": "ok:941"
    },
    "2026-12-22": {
-    "TWSE": "pending（交易所尚未公布）",
-    "TPEX": "pending（交易所尚未公布）"
+    "TWSE": "ok:1321",
+    "TPEX": "ok:941"
    }
   }
  },
  "tdcc": {
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='opendata.tdcc.com.tw', port=443): Max retries exceeded with url: /getOD.ashx?id=1-5 (Caused by ConnectTimeoutError(<HTTPSConnection(host='opendata.tdcc.com.tw', port=443) at 0x7f1d0fd28770>, 'Connection to opendata.tdcc.com.tw timed out. (connect timeout=60)'))"
+  "latest_week": "2026-12-18",
+  "codes": 3413,
+  "weeks_kept": 11
  },
  "blocked": "HTTP 403 https://www.tpex.org.tw/www/zh-tw/insti/qfii"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:04:22+08:00",
+ "generated_at": "2026-12-22T23:01:02+08:00",
  "data_date": "2026-12-22",
  "expected_latest": "2026-12-22",
  "data_stale": false,
@@ -8,14 +8,14 @@
  "quarter_end_window": true,
  "chips_data_available": {
   "institutional": true,
-  "margin": false
+  "margin": true
  },
  "notes": [
   "market_wide_selloff=true（0050 當日跌 ≥ 2%）：儀表板遇到這天觸發停損，改為先減半、隔日收盤確認",
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 180
+  "stocks_flagged": 251
  },
  "flags": [
   {
@@ -27,8 +27,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "1216",
@@ -44,6 +46,32 @@
    ]
   },
   {
+   "code": "1229",
+   "name": "聯華",
+   "industry": "食品工業",
+   "industry_rank": 12.0,
+   "rs_rank": 88.2,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "1232",
+   "name": "大統益",
+   "industry": "食品工業",
+   "industry_rank": 12.0,
+   "rs_rank": 95.0,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
    "code": "1301",
    "name": "台塑",
    "industry": "塑膠工業",
@@ -52,8 +80,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "break_ma20"
-   ]
+    "break_ma20",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.414
   },
   {
    "code": "1303",
@@ -90,8 +120,36 @@
    "flags": [
     "break_ma60",
     "all_ma_lost",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.51
+  },
+  {
+   "code": "1477",
+   "name": "聚陽",
+   "industry": "紡織纖維",
+   "industry_rank": 9.0,
+   "rs_rank": 97.9,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "1528",
+   "name": "恩德",
+   "industry": "電機機械",
+   "industry_rank": 19.0,
+   "rs_rank": 38.8,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.275
   },
   {
    "code": "1560",
@@ -102,8 +160,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -4.341
   },
   {
    "code": "1569",
@@ -115,6 +175,30 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost"
+   ]
+  },
+  {
+   "code": "1590",
+   "name": "亞德客-KY",
+   "industry": "電機機械",
+   "industry_rank": 19.0,
+   "rs_rank": 37.4,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "chips_weakening_at_high"
+   ]
+  },
+  {
+   "code": "1597",
+   "name": "直得",
+   "industry": "電機機械",
+   "industry_rank": 19.0,
+   "rs_rank": 80.7,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "chips_weakening_at_high"
    ]
   },
   {
@@ -163,8 +247,10 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -4.346
   },
   {
    "code": "1815",
@@ -176,8 +262,10 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.673
   },
   {
    "code": "2002",
@@ -190,6 +278,32 @@
    "flags": [
     "break_ma20"
    ]
+  },
+  {
+   "code": "2027",
+   "name": "大成鋼",
+   "industry": "鋼鐵工業",
+   "industry_rank": 4.0,
+   "rs_rank": 91.7,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.055
+  },
+  {
+   "code": "2030",
+   "name": "彰源",
+   "industry": "鋼鐵工業",
+   "industry_rank": 4.0,
+   "rs_rank": 92.9,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.426
   },
   {
    "code": "2033",
@@ -250,8 +364,35 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.008
+  },
+  {
+   "code": "2233",
+   "name": "宇隆",
+   "industry": "汽車工業",
+   "industry_rank": 24.0,
+   "rs_rank": 18.8,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "chips_weakening_at_high"
    ]
+  },
+  {
+   "code": "2301",
+   "name": "光寶科",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 20.0,
+   "rs_rank": 53.8,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.914
   },
   {
    "code": "2303",
@@ -262,8 +403,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "break_ma20"
-   ]
+    "break_ma20",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.576
   },
   {
    "code": "2308",
@@ -286,8 +429,36 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -3.331
+  },
+  {
+   "code": "2316",
+   "name": "楠梓電",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 38.8,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -4.657
+  },
+  {
+   "code": "2324",
+   "name": "仁寶",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 20.0,
+   "rs_rank": 23.9,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.632
   },
   {
    "code": "2327",
@@ -337,8 +508,36 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "break_ma60"
-   ]
+    "break_ma60",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.774
+  },
+  {
+   "code": "2347",
+   "name": "聯強",
+   "industry": "電子通路業",
+   "industry_rank": 33.0,
+   "rs_rank": 44.3,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.738
+  },
+  {
+   "code": "2355",
+   "name": "敬鵬",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 96.4,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -5.697
   },
   {
    "code": "2356",
@@ -351,6 +550,32 @@
    "flags": [
     "break_ma20"
    ]
+  },
+  {
+   "code": "2357",
+   "name": "華碩",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 20.0,
+   "rs_rank": 83.4,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
+  },
+  {
+   "code": "2359",
+   "name": "所羅門",
+   "industry": "其他電子業",
+   "industry_rank": 27.0,
+   "rs_rank": 72.0,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop",
+    "chips_weakening_at_high"
+   ],
+   "foreign_pct_chg_20d": -1.745
   },
   {
    "code": "2360",
@@ -378,6 +603,32 @@
    ]
   },
   {
+   "code": "2374",
+   "name": "佳能",
+   "industry": "光電業",
+   "industry_rank": 34.0,
+   "rs_rank": 66.8,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.303
+  },
+  {
+   "code": "2382",
+   "name": "廣達",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 20.0,
+   "rs_rank": 42.7,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.023
+  },
+  {
    "code": "2383",
    "name": "台光電",
    "industry": "電子零組件業",
@@ -387,8 +638,10 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.591
   },
   {
    "code": "2408",
@@ -429,6 +682,32 @@
    ]
   },
   {
+   "code": "2439",
+   "name": "美律",
+   "industry": "通信網路業",
+   "industry_rank": 17.0,
+   "rs_rank": 27.5,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.068
+  },
+  {
+   "code": "2451",
+   "name": "創見",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 85.5,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.282
+  },
+  {
    "code": "2455",
    "name": "全新",
    "industry": "通信網路業",
@@ -437,8 +716,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.629
   },
   {
    "code": "2465",
@@ -449,8 +730,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "break_ma60"
-   ]
+    "break_ma60",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -5.788
   },
   {
    "code": "2466",
@@ -467,6 +750,19 @@
    ]
   },
   {
+   "code": "2467",
+   "name": "志聖",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 2.7,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.373
+  },
+  {
    "code": "2468",
    "name": "華經",
    "industry": "資訊服務業",
@@ -475,8 +771,24 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "break_ma10"
-   ]
+    "break_ma10",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -5.53
+  },
+  {
+   "code": "2471",
+   "name": "資通",
+   "industry": "資訊服務業",
+   "industry_rank": 1.0,
+   "rs_rank": 99.3,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop",
+    "chips_weakening_at_high"
+   ],
+   "foreign_pct_chg_20d": -4.609
   },
   {
    "code": "2472",
@@ -516,6 +828,19 @@
    ]
   },
   {
+   "code": "2485",
+   "name": "兆赫",
+   "industry": "通信網路業",
+   "industry_rank": 17.0,
+   "rs_rank": 37.1,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.37
+  },
+  {
    "code": "2486",
    "name": "一詮",
    "industry": "光電業",
@@ -539,8 +864,10 @@
    "flags": [
     "break_ma10",
     "break_ma20",
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.943
   },
   {
    "code": "2493",
@@ -568,6 +895,45 @@
    ]
   },
   {
+   "code": "2548",
+   "name": "華固",
+   "industry": "建材營造",
+   "industry_rank": 8.0,
+   "rs_rank": 93.3,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "2597",
+   "name": "潤弘",
+   "industry": "建材營造",
+   "industry_rank": 8.0,
+   "rs_rank": 94.0,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "2606",
+   "name": "裕民",
+   "industry": "航運業",
+   "industry_rank": 2.0,
+   "rs_rank": 82.5,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.679
+  },
+  {
    "code": "2610",
    "name": "華航",
    "industry": "航運業",
@@ -576,8 +942,24 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "break_ma20"
-   ]
+    "break_ma20",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.344
+  },
+  {
+   "code": "2630",
+   "name": "亞航",
+   "industry": "航運業",
+   "industry_rank": 2.0,
+   "rs_rank": 21.0,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop",
+    "chips_weakening_at_high"
+   ],
+   "foreign_pct_chg_20d": -1.271
   },
   {
    "code": "2633",
@@ -629,6 +1011,19 @@
    ]
   },
   {
+   "code": "2851",
+   "name": "中再保",
+   "industry": "金融保險業",
+   "industry_rank": 15.0,
+   "rs_rank": 89.0,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.142
+  },
+  {
    "code": "2880",
    "name": "華南金",
    "industry": "金融保險業",
@@ -638,6 +1033,30 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost"
+   ]
+  },
+  {
+   "code": "2883",
+   "name": "凱基金",
+   "industry": "金融保險業",
+   "industry_rank": 15.0,
+   "rs_rank": 49.5,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
+  },
+  {
+   "code": "2884",
+   "name": "玉山金",
+   "industry": "金融保險業",
+   "industry_rank": 15.0,
+   "rs_rank": 79.5,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
    ]
   },
   {
@@ -653,6 +1072,19 @@
    ]
   },
   {
+   "code": "2889",
+   "name": "國票金",
+   "industry": "金融保險業",
+   "industry_rank": 15.0,
+   "rs_rank": 58.0,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.223
+  },
+  {
    "code": "2890",
    "name": "永豐金",
    "industry": "金融保險業",
@@ -662,8 +1094,11 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "trust_abandon",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.388
   },
   {
    "code": "2892",
@@ -675,8 +1110,10 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.521
   },
   {
    "code": "2912",
@@ -689,6 +1126,19 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "3010",
+   "name": "華立",
+   "industry": "電子通路業",
+   "industry_rank": 33.0,
+   "rs_rank": 60.4,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.078
   },
   {
    "code": "3017",
@@ -714,6 +1164,19 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "3036",
+   "name": "文曄",
+   "industry": "電子通路業",
+   "industry_rank": 33.0,
+   "rs_rank": 65.7,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -3.833
   },
   {
    "code": "3037",
@@ -796,6 +1259,19 @@
    ]
   },
   {
+   "code": "3105",
+   "name": "穩懋",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 96.1,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.169
+  },
+  {
    "code": "3131",
    "name": "弘塑",
    "industry": "半導體業",
@@ -857,6 +1333,19 @@
    ]
   },
   {
+   "code": "3221",
+   "name": "台嘉碩",
+   "industry": "通信網路業",
+   "industry_rank": 17.0,
+   "rs_rank": 31.0,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.137
+  },
+  {
    "code": "3231",
    "name": "緯創",
    "industry": "電腦及週邊設備業",
@@ -867,6 +1356,19 @@
    "flags": [
     "break_ma10"
    ]
+  },
+  {
+   "code": "3234",
+   "name": "光環",
+   "industry": "通信網路業",
+   "industry_rank": 17.0,
+   "rs_rank": 52.1,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.912
   },
   {
    "code": "3236",
@@ -881,6 +1383,19 @@
    ]
   },
   {
+   "code": "3260",
+   "name": "威剛",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 57.2,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.224
+  },
+  {
    "code": "3264",
    "name": "欣銓",
    "industry": "半導體業",
@@ -892,6 +1407,19 @@
     "break_ma10",
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "3265",
+   "name": "台星科",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 10.6,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.827
   },
   {
    "code": "3324",
@@ -940,8 +1468,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.257
   },
   {
    "code": "3450",
@@ -983,6 +1513,19 @@
    ]
   },
   {
+   "code": "3533",
+   "name": "嘉澤",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 71.3,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.661
+  },
+  {
    "code": "3583",
    "name": "辛耘",
    "industry": "半導體業",
@@ -992,8 +1535,23 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.136
+  },
+  {
+   "code": "3605",
+   "name": "宏致",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 87.5,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -3.963
   },
   {
    "code": "3624",
@@ -1019,8 +1577,10 @@
    "flags": [
     "break_ma10",
     "break_ma20",
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.844
   },
   {
    "code": "3665",
@@ -1035,6 +1595,19 @@
    ]
   },
   {
+   "code": "3691",
+   "name": "碩禾",
+   "industry": "光電業",
+   "industry_rank": 34.0,
+   "rs_rank": 86.5,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -3.37
+  },
+  {
    "code": "3701",
    "name": "大眾控",
    "industry": "電腦及週邊設備業",
@@ -1044,8 +1617,23 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.81
+  },
+  {
+   "code": "3702",
+   "name": "大聯大",
+   "industry": "電子通路業",
+   "industry_rank": 33.0,
+   "rs_rank": 38.1,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -5.464
   },
   {
    "code": "3711",
@@ -1073,6 +1661,18 @@
    ]
   },
   {
+   "code": "3718",
+   "name": "中光電投控",
+   "industry": "光電業",
+   "industry_rank": 34.0,
+   "rs_rank": null,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "chips_weakening_at_high"
+   ]
+  },
+  {
    "code": "4526",
    "name": "東台",
    "industry": "電機機械",
@@ -1082,8 +1682,10 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -6.646
   },
   {
    "code": "4533",
@@ -1096,6 +1698,19 @@
    "flags": [
     "break_ma20"
    ]
+  },
+  {
+   "code": "4541",
+   "name": "晟田",
+   "industry": "其他",
+   "industry_rank": 10.0,
+   "rs_rank": 86.0,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.041
   },
   {
    "code": "4542",
@@ -1125,6 +1740,30 @@
    ]
   },
   {
+   "code": "4561",
+   "name": "健椿",
+   "industry": "電機機械",
+   "industry_rank": 19.0,
+   "rs_rank": 96.4,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "chips_weakening_at_high"
+   ]
+  },
+  {
+   "code": "4571",
+   "name": "鈞興-KY",
+   "industry": "電機機械",
+   "industry_rank": 19.0,
+   "rs_rank": 96.6,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "chips_weakening_at_high"
+   ]
+  },
+  {
    "code": "4577",
    "name": "達航科技",
    "industry": "其他電子業",
@@ -1133,8 +1772,23 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "break_ma10"
-   ]
+    "break_ma10",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.377
+  },
+  {
+   "code": "4583",
+   "name": "台灣精銳",
+   "industry": "電機機械",
+   "industry_rank": 19.0,
+   "rs_rank": 55.9,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.226
   },
   {
    "code": "4720",
@@ -1146,8 +1800,10 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.021
   },
   {
    "code": "4722",
@@ -1158,8 +1814,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.385
   },
   {
    "code": "4764",
@@ -1219,8 +1877,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.559
   },
   {
    "code": "4939",
@@ -1261,6 +1921,19 @@
    ]
   },
   {
+   "code": "4979",
+   "name": "華星光",
+   "industry": "通信網路業",
+   "industry_rank": 17.0,
+   "rs_rank": 7.1,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.449
+  },
+  {
    "code": "4989",
    "name": "榮科",
    "industry": "電子零組件業",
@@ -1286,6 +1959,19 @@
    ]
   },
   {
+   "code": "5202",
+   "name": "力新",
+   "industry": "資訊服務業",
+   "industry_rank": 1.0,
+   "rs_rank": 89.2,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -3.669
+  },
+  {
    "code": "5230",
    "name": "雷笛克光學",
    "industry": "光電業",
@@ -1295,8 +1981,23 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -3.042
+  },
+  {
+   "code": "5269",
+   "name": "祥碩",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 70.0,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.006
   },
   {
    "code": "5314",
@@ -1372,6 +2073,31 @@
    ]
   },
   {
+   "code": "5490",
+   "name": "同亨",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 20.0,
+   "rs_rank": 99.4,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "chips_weakening_at_high"
+   ]
+  },
+  {
+   "code": "5871",
+   "name": "中租-KY",
+   "industry": "其他",
+   "industry_rank": 10.0,
+   "rs_rank": 55.6,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.891
+  },
+  {
    "code": "5876",
    "name": "上海商銀",
    "industry": "金融保險業",
@@ -1410,6 +2136,19 @@
    ]
   },
   {
+   "code": "6121",
+   "name": "新普",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 20.0,
+   "rs_rank": 35.6,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.214
+  },
+  {
    "code": "6140",
    "name": "訊達電腦",
    "industry": "資訊服務業",
@@ -1418,8 +2157,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -3.933
   },
   {
    "code": "6148",
@@ -1431,8 +2172,10 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -6.744
   },
   {
    "code": "6168",
@@ -1443,8 +2186,36 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "break_ma20"
-   ]
+    "break_ma20",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.064
+  },
+  {
+   "code": "6173",
+   "name": "信昌電",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 1.9,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.228
+  },
+  {
+   "code": "6182",
+   "name": "合晶",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 3.7,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.187
   },
   {
    "code": "6187",
@@ -1491,8 +2262,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -3.304
   },
   {
    "code": "6217",
@@ -1515,8 +2288,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "break_ma20"
-   ]
+    "break_ma20",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.428
   },
   {
    "code": "6221",
@@ -1563,8 +2338,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.547
   },
   {
    "code": "6245",
@@ -1588,8 +2365,36 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.055
+  },
+  {
+   "code": "6269",
+   "name": "台郡",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 40.1,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.402
+  },
+  {
+   "code": "6271",
+   "name": "同欣電",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 66.1,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.327
   },
   {
    "code": "6274",
@@ -1616,6 +2421,56 @@
    ]
   },
   {
+   "code": "6290",
+   "name": "良維",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 8.4,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.582
+  },
+  {
+   "code": "6414",
+   "name": "樺漢",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 20.0,
+   "rs_rank": 83.6,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "chips_weakening_at_high"
+   ]
+  },
+  {
+   "code": "6416",
+   "name": "瑞祺電通",
+   "industry": "通信網路業",
+   "industry_rank": 17.0,
+   "rs_rank": 98.9,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.89
+  },
+  {
+   "code": "6418",
+   "name": "詠昇",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 97.3,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "chips_weakening_at_high"
+   ]
+  },
+  {
    "code": "6426",
    "name": "統新",
    "industry": "通信網路業",
@@ -1624,8 +2479,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "limit_up_then_heavy_black"
-   ]
+    "limit_up_then_heavy_black",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.578
   },
   {
    "code": "6442",
@@ -1649,8 +2506,10 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "break_ma20"
-   ]
+    "break_ma20",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.379
   },
   {
    "code": "6456",
@@ -1685,8 +2544,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -3.14
   },
   {
    "code": "6538",
@@ -1714,6 +2575,19 @@
    ]
   },
   {
+   "code": "6584",
+   "name": "南俊國際",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 1.6,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.757
+  },
+  {
    "code": "6620",
    "name": "漢達",
    "industry": "生技醫療業",
@@ -1722,8 +2596,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.118
   },
   {
    "code": "6664",
@@ -1739,6 +2615,19 @@
    ]
   },
   {
+   "code": "6669",
+   "name": "緯穎",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 20.0,
+   "rs_rank": 62.5,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.037
+  },
+  {
    "code": "6672",
    "name": "騰輝電子-KY",
    "industry": "電子零組件業",
@@ -1747,8 +2636,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.546
   },
   {
    "code": "6683",
@@ -1772,7 +2663,8 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "limit_up_then_heavy_black"
+    "limit_up_then_heavy_black",
+    "chips_weakening_at_high"
    ]
   },
   {
@@ -1786,6 +2678,19 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "6708",
+   "name": "天擎",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 97.3,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -3.231
   },
   {
    "code": "6715",
@@ -1808,8 +2713,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.035
   },
   {
    "code": "6739",
@@ -1885,6 +2792,19 @@
    ]
   },
   {
+   "code": "6811",
+   "name": "宏碁資訊",
+   "industry": "數位雲端",
+   "industry_rank": 5.0,
+   "rs_rank": 94.9,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.619
+  },
+  {
    "code": "6830",
    "name": "汎銓",
    "industry": "其他電子業",
@@ -1911,6 +2831,20 @@
    ]
   },
   {
+   "code": "6907",
+   "name": "雅特力-KY",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 38.0,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop",
+    "chips_weakening_at_high"
+   ],
+   "foreign_pct_chg_20d": -1.669
+  },
+  {
    "code": "6925",
    "name": "意藍",
    "industry": "數位雲端",
@@ -1920,8 +2854,10 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -9.718
   },
   {
    "code": "6949",
@@ -1947,8 +2883,24 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.048
+  },
+  {
+   "code": "7750",
+   "name": "新代",
+   "industry": "電機機械",
+   "industry_rank": 19.0,
+   "rs_rank": 58.3,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop",
+    "chips_weakening_at_high"
+   ],
+   "foreign_pct_chg_20d": -1.475
   },
   {
    "code": "7751",
@@ -2057,8 +3009,24 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.005
+  },
+  {
+   "code": "8033",
+   "name": "雷虎",
+   "industry": "其他",
+   "industry_rank": 10.0,
+   "rs_rank": 58.4,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop",
+    "chips_weakening_at_high"
+   ],
+   "foreign_pct_chg_20d": -2.081
   },
   {
    "code": "8039",
@@ -2130,8 +3098,10 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "break_ma60"
-   ]
+    "break_ma60",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.382
   },
   {
    "code": "8096",
@@ -2155,8 +3125,10 @@
    "market_filtered": true,
    "flags": [
     "break_ma20",
-    "weak_vs_market"
-   ]
+    "weak_vs_market",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.203
   },
   {
    "code": "8150",
@@ -2183,6 +3155,19 @@
    ]
   },
   {
+   "code": "8299",
+   "name": "群聯",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 26.5,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.678
+  },
+  {
    "code": "8358",
    "name": "金居",
    "industry": "電子零組件業",
@@ -2191,8 +3176,23 @@
    "data_date": "2026-12-22",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -2.543
+  },
+  {
+   "code": "8383",
+   "name": "千附",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 81.3,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.645
   },
   {
    "code": "8422",
@@ -2255,6 +3255,19 @@
     "break_ma20",
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "9958",
+   "name": "世紀鋼",
+   "industry": "鋼鐵工業",
+   "industry_rank": 4.0,
+   "rs_rank": 8.4,
+   "data_date": "2026-12-22",
+   "market_filtered": true,
+   "flags": [
+    "foreign_holding_drop"
+   ],
+   "foreign_pct_chg_20d": -1.545
   }
  ]
 }
