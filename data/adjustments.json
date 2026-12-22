@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T02:54:01+08:00",
- "data_date": "2026-12-21",
+ "generated_at": "2026-12-22T15:50:27+08:00",
+ "data_date": "2026-12-22",
  "price_basis": "台股：還原分割/減資/除權息（往前乘係數）；GLOBAL：yfinance 原值",
  "events_status": "fetched",
  "events_by_reason": {
@@ -27,6 +27,7 @@
   "除權息（權），含現金增資認購（除權息參考價 43.75；依 exright_ref=dividend_only 還原）": 1,
   "除權息（權），含現金增資認購（除權息參考價 69.3；依 exright_ref=dividend_only 還原）": 1,
   "除權息（權），含現金增資認購（除權息參考價 101.31；依 exright_ref=dividend_only 還原）": 1,
+  "除權息（權），含現金增資認購（除權息參考價 60.99；依 exright_ref=dividend_only 還原）": 1,
   "除權息（除權），含現金增資認購（除權息參考價 75.96；依 exright_ref=dividend_only 還原）": 1,
   "除權息（權），含現金增資認購（除權息參考價 13.24；依 exright_ref=dividend_only 還原）": 1,
   "除權息（除權），含現金增資認購（除權息參考價 45.11；依 exright_ref=dividend_only 還原）": 1,
@@ -76,6 +77,7 @@
   "除權息（除權），含現金增資認購（除權息參考價 35.32；依 exright_ref=dividend_only 還原）": 1,
   "除權息（除權），含現金增資認購（除權息參考價 59.31；依 exright_ref=dividend_only 還原）": 1,
   "除權息（權），含現金增資認購（除權息參考價 25.3；依 exright_ref=dividend_only 還原）": 1,
+  "除權息（權），含現金增資認購（除權息參考價 26.7；依 exright_ref=dividend_only 還原）": 1,
   "除權息（除權），含現金增資認購（除權息參考價 12.85；依 exright_ref=dividend_only 還原）": 1,
   "除權息（權），含現金增資認購（除權息參考價 54.35；依 exright_ref=dividend_only 還原）": 1,
   "除權息（權），含現金增資認購（除權息參考價 66.75；依 exright_ref=dividend_only 還原）": 1,
@@ -124,6 +126,7 @@
   "除權息（權），含現金增資認購（除權息參考價 528.83；依 exright_ref=dividend_only 還原）": 1,
   "除權息（權），含現金增資認購（除權息參考價 115.48；依 exright_ref=dividend_only 還原）": 1,
   "除權息（權），含現金增資認購（除權息參考價 132.19；依 exright_ref=dividend_only 還原）": 1,
+  "除權息（權），含現金增資認購（除權息參考價 117.33；依 exright_ref=dividend_only 還原）": 1,
   "除權息（權），含現金增資認購（除權息參考價 348.11；依 exright_ref=dividend_only 還原）": 1,
   "除權息（除權），含現金增資認購（除權息參考價 71.73；依 exright_ref=dividend_only 還原）": 1,
   "除權息（權），含現金增資認購（除權息參考價 30.73；依 exright_ref=dividend_only 還原）": 1,
@@ -148,13 +151,13 @@
  "ref_events_coverage": {
   "TWSE": [
    "2025-08-14",
-   "2026-12-21",
-   329
+   "2026-12-22",
+   330
   ],
   "TPEX": [
    "2025-08-14",
-   "2026-12-21",
-   329
+   "2026-12-22",
+   330
   ]
  },
  "manual_events": [
@@ -184,7 +187,7 @@
   }
  ],
  "tpex_no_trade_ref_diff_skipped": {
-  "count": 1759,
+  "count": 1763,
   "note": "櫃買無成交日後的漲跌基準差異，非公司事件，未還原",
   "examples": [
    {
@@ -310,7 +313,7 @@
   ]
  },
  "jump_review": {
-  "rows": 364,
+  "rows": 365,
   "by_category": {
    "無漲跌幅限制（國外成分 ETF 等）": 80,
    "除權息（息）": 52,
@@ -323,9 +326,9 @@
    "除權息（權息）": 20,
    "分割或面額變更（推定：參考價低於前收）": 10,
    "減資（退還股款）": 10,
+   "原因不明：參考價 = 前收卻超過漲跌幅（疑似壞資料）": 5,
    "除權息（除權）": 5,
    "除權息（權）": 4,
-   "原因不明：參考價 = 前收卻超過漲跌幅（疑似壞資料）": 4,
    "交易所標示除權息，但除權息表查無參考價": 3,
    "減資（推定：參考價高於前收）": 3,
    "變更面額": 3,
@@ -438,6 +441,14 @@
     "category": "原因不明：參考價 = 前收卻超過漲跌幅（疑似壞資料）"
    },
    {
+    "code": "7801",
+    "name": "",
+    "date": "2026-12-22",
+    "ret_pct": 28.69,
+    "adj_ret_pct": 28.69,
+    "category": "原因不明：參考價 = 前收卻超過漲跌幅（疑似壞資料）"
+   },
+   {
     "code": "7843",
     "name": "",
     "date": "2026-12-21",
@@ -456,5 +467,5 @@
   ]
  },
  "output_scope": "tracked",
- "rows": 8577
+ "rows": 8608
 }

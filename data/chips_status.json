@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T02:51:36+08:00",
- "expected_latest_trading_date": "2026-12-21",
+ "generated_at": "2026-12-22T15:41:39+08:00",
+ "expected_latest_trading_date": "2026-12-22",
  "foreign_holding": {
   "latest_date": {
    "TWSE": "2026-12-21",
@@ -8,17 +8,17 @@
   },
   "recent_file_days": 60,
   "by_date": {
-   "2026-12-17": {
-    "TWSE": "ok:1379",
-    "TPEX": "ok:901"
-   },
    "2026-12-18": {
     "TWSE": "ok:1379",
-    "TPEX": "ok:904"
+    "TPEX": "error: ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
    },
    "2026-12-21": {
     "TWSE": "ok:1379",
     "TPEX": "ok:904"
+   },
+   "2026-12-22": {
+    "TWSE": "pending（交易所尚未公布）",
+    "TPEX": "pending（交易所尚未公布）"
    }
   }
  },
@@ -29,10 +29,6 @@
   },
   "recent_file_days": 300,
   "by_date": {
-   "2026-12-17": {
-    "TWSE": "ok:1321",
-    "TPEX": "ok:942"
-   },
    "2026-12-18": {
     "TWSE": "ok:1321",
     "TPEX": "ok:941"
@@ -40,13 +36,15 @@
    "2026-12-21": {
     "TWSE": "ok:1320",
     "TPEX": "ok:941"
+   },
+   "2026-12-22": {
+    "TWSE": "pending（交易所尚未公布）",
+    "TPEX": "pending（交易所尚未公布）"
    }
   }
  },
  "tdcc": {
-  "latest_week": "2026-12-18",
-  "codes": 3413,
-  "weeks_kept": 11
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='opendata.tdcc.com.tw', port=443): Max retries exceeded with url: /getOD.ashx?id=1-5 (Caused by ConnectTimeoutError(<HTTPSConnection(host='opendata.tdcc.com.tw', port=443) at 0x7f1d0fd28770>, 'Connection to opendata.tdcc.com.tw timed out. (connect timeout=60)'))"
  },
  "blocked": "回應是 HTML 而不是 JSON（疑似被擋）https://www.twse.com.tw/rwd/zh/fund/MI_QFIIS"
 }
