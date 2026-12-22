@@ -1,4 +1,3 @@
-
 name: update-prices
 
 on:
@@ -31,7 +30,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install requests yfinance exchange_calendars pyyaml pandas
+        run: pip install requests yfinance exchange_calendars pyyaml pandas firebase-admin
 
       # ================= 第一段：價格（最先完成並提交） =================
       - name: Fetch prices
@@ -121,3 +120,11 @@ jobs:
             git push || (git pull --rebase && git push)
           fi
 
+      # ================= 第三段：同步到 Firebase 雲端儀表板 =================
+      - name: Push to Firebase Firestore
+        if: always()
+        continue-on-error: true
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_USER_UID: ${{ secrets.FIREBASE_USER_UID }}
+        run: python scripts/push_to_firestore.py
