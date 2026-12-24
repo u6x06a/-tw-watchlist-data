@@ -34323,6 +34323,19 @@
   "ref_basis": "dividend_only"
  },
  {
+  "code": "6231",
+  "date": "2026-12-24",
+  "prev_close": 285.0,
+  "ref": 285.0,
+  "factor": 1.0,
+  "kind": "除權",
+  "market": "TPEX",
+  "category": "exright",
+  "source": "exDailyQ",
+  "ref_full": 279.67,
+  "ref_basis": "dividend_only"
+ },
+ {
   "code": "6233",
   "date": "2026-07-08",
   "prev_close": 25.25,
