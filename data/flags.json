@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:42:27+08:00",
+ "generated_at": "2026-12-24T17:14:44+08:00",
  "data_date": "2026-12-24",
  "expected_latest": "2026-12-24",
  "data_stale": false,
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 235
+  "stocks_flagged": 241
  },
  "flags": [
   {
@@ -31,6 +31,19 @@
    ]
   },
   {
+   "code": "1210",
+   "name": "大成",
+   "industry": "食品工業",
+   "industry_rank": 11.0,
+   "rs_rank": 82.6,
+   "data_date": "2026-12-24",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
    "code": "1216",
    "name": "統一",
    "industry": "食品工業",
@@ -41,6 +54,32 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "1229",
+   "name": "聯華",
+   "industry": "食品工業",
+   "industry_rank": 11.0,
+   "rs_rank": 87.9,
+   "data_date": "2026-12-24",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "1232",
+   "name": "大統益",
+   "industry": "食品工業",
+   "industry_rank": 11.0,
+   "rs_rank": 94.8,
+   "data_date": "2026-12-24",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "1303",
@@ -65,6 +104,19 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "1477",
+   "name": "聚陽",
+   "industry": "紡織纖維",
+   "industry_rank": 14.0,
+   "rs_rank": 97.7,
+   "data_date": "2026-12-24",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "1528",
@@ -659,6 +711,32 @@
    ]
   },
   {
+   "code": "2548",
+   "name": "華固",
+   "industry": "建材營造",
+   "industry_rank": 8.0,
+   "rs_rank": 96.3,
+   "data_date": "2026-12-24",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "2597",
+   "name": "潤弘",
+   "industry": "建材營造",
+   "industry_rank": 8.0,
+   "rs_rank": 95.3,
+   "data_date": "2026-12-24",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
    "code": "2603",
    "name": "長榮",
    "industry": "航運業",
@@ -667,8 +745,10 @@
    "data_date": "2026-12-24",
    "market_filtered": true,
    "flags": [
-    "break_ma20"
-   ]
+    "break_ma20",
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "2610",
@@ -897,7 +977,8 @@
    "data_date": "2026-12-24",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
@@ -1282,7 +1363,8 @@
    "data_date": "2026-12-24",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
