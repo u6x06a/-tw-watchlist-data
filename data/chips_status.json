@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:21:12+08:00",
+ "generated_at": "2026-12-25T17:05:05+08:00",
  "expected_latest_trading_date": "2026-12-24",
  "foreign_holding": {
   "latest_date": {
@@ -44,9 +44,9 @@
   }
  },
  "tdcc": {
-  "latest_week": "2026-12-18",
-  "codes": 3413,
-  "weeks_kept": 11
+  "latest_week": "2026-12-24",
+  "codes": 3415,
+  "weeks_kept": 12
  },
  "blocked": "HTTP 403 https://www.tpex.org.tw/www/zh-tw/insti/qfii"
 }
