@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T15:41:29+08:00",
+ "generated_at": "2026-12-28T17:07:11+08:00",
  "latest_date": {
-  "TWSE": "2026-12-24",
-  "TPEX": "2026-12-24"
+  "TWSE": "2026-12-28",
+  "TPEX": "2026-12-28"
  },
  "expected_latest_trading_date": "2026-12-28",
  "recent_file_days": 300,
@@ -16,8 +16,8 @@
    "TPEX": "ok:871"
   },
   "2026-12-28": {
-   "TWSE": "pending（交易所尚未公布）",
-   "TPEX": "error: HTTPError: 522 Server Error: <none> for url: https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date=2026%2F12%2F28&response=json"
+   "TWSE": "ok:1304",
+   "TPEX": "ok:857"
   }
  },
  "blocked": null

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:47:53+08:00",
+ "generated_at": "2026-12-28T17:13:06+08:00",
  "data_date": "2026-12-28",
  "expected_latest": "2026-12-28",
  "data_stale": false,
@@ -7,7 +7,7 @@
  "market_wide_selloff": false,
  "quarter_end_window": true,
  "chips_data_available": {
-  "institutional": false,
+  "institutional": true,
   "margin": false
  },
  "notes": [
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 328
+  "stocks_flagged": 336
  },
  "flags": [
   {
@@ -52,8 +52,10 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "break_ma20"
-   ]
+    "break_ma20",
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "1216",
@@ -68,6 +70,19 @@
    ]
   },
   {
+   "code": "1229",
+   "name": "聯華",
+   "industry": "食品工業",
+   "industry_rank": 11.0,
+   "rs_rank": 90.8,
+   "data_date": "2026-12-28",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
    "code": "1232",
    "name": "大統益",
    "industry": "食品工業",
@@ -76,8 +91,10 @@
    "data_date": "2026-12-28",
    "market_filtered": true,
    "flags": [
-    "break_ma20"
-   ]
+    "break_ma20",
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "1303",
@@ -376,6 +393,18 @@
    "market_filtered": true,
    "flags": [
     "all_ma_lost"
+   ]
+  },
+  {
+   "code": "2308",
+   "name": "台達電",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 7.3,
+   "data_date": "2026-12-28",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
    ]
   },
   {
@@ -969,6 +998,45 @@
    ]
   },
   {
+   "code": "2548",
+   "name": "華固",
+   "industry": "建材營造",
+   "industry_rank": 10.0,
+   "rs_rank": 94.7,
+   "data_date": "2026-12-28",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "2597",
+   "name": "潤弘",
+   "industry": "建材營造",
+   "industry_rank": 10.0,
+   "rs_rank": 95.6,
+   "data_date": "2026-12-28",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "2603",
+   "name": "長榮",
+   "industry": "航運業",
+   "industry_rank": 3.0,
+   "rs_rank": 96.5,
+   "data_date": "2026-12-28",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
    "code": "2606",
    "name": "裕民",
    "industry": "航運業",
@@ -989,8 +1057,10 @@
    "data_date": "2026-12-28",
    "market_filtered": true,
    "flags": [
-    "all_ma_lost"
-   ]
+    "all_ma_lost",
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "2610",
@@ -1099,6 +1169,19 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "2851",
+   "name": "中再保",
+   "industry": "金融保險業",
+   "industry_rank": 14.0,
+   "rs_rank": 96.3,
+   "data_date": "2026-12-28",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "2855",
@@ -1259,6 +1342,19 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "3005",
+   "name": "神基",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 24.0,
+   "rs_rank": 93.8,
+   "data_date": "2026-12-28",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "3006",
@@ -1848,7 +1944,8 @@
    "market_filtered": true,
    "flags": [
     "break_ma60",
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
@@ -3037,6 +3134,19 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "6526",
+   "name": "達發",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 95.0,
+   "data_date": "2026-12-28",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "6531",
