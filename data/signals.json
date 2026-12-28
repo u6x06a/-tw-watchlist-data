@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:13:06+08:00",
+ "generated_at": "2026-12-29T01:44:24+08:00",
  "data_date": "2026-12-28",
  "expected_latest": "2026-12-28",
  "data_stale": false,
@@ -8,7 +8,7 @@
  "quarter_end_window": true,
  "chips_data_available": {
   "institutional": true,
-  "margin": false
+  "margin": true
  },
  "counts": {
   "R1": 1,
@@ -166,7 +166,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -213,8 +213,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -260,7 +262,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -307,8 +309,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -354,7 +358,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -382,7 +386,7 @@
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
-    "b_vol_below_3d_avg": true,
+    "b_vol_below_3d_avg": false,
     "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
@@ -401,7 +405,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -448,8 +452,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -495,7 +501,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -542,7 +548,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -589,7 +595,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -636,7 +642,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -683,7 +689,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -730,8 +736,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -777,7 +785,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -790,7 +798,7 @@
    "rule": "L1",
    "data_date": "2026-12-28",
    "market_filtered": true,
-   "status": "可分批第一批",
+   "status": "跌深觀察",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -806,11 +814,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": true,
+    "c_foreign_shrink_or_trust_turn": false,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": 96.5,
+    "batch1": null,
     "batch2_lower_1atr": 87.8288,
     "batch2_reclaim_ma5": 100.42,
     "batch3_reclaim_ma20": 107.125
@@ -824,7 +832,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -871,8 +879,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -918,8 +928,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -965,8 +977,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -1012,7 +1026,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1059,8 +1073,10 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
-   "chips_warning_reasons": [],
+   "chips_warning": true,
+   "chips_warning_reasons": [
+    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
+   ],
    "needs_news_check": true
   },
   {
@@ -1106,7 +1122,7 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -1665,7 +1681,7 @@
    "name": "健鼎",
    "industry": "電子零組件業",
    "industry_rank": 35.0,
-   "rs_rank": 73.3,
+   "rs_rank": 73.2,
    "rule": "L2",
    "data_date": "2026-12-28",
    "market_filtered": true,
@@ -1753,7 +1769,7 @@
    "name": "千附",
    "industry": "半導體業",
    "industry_rank": 36.0,
-   "rs_rank": 66.6,
+   "rs_rank": 66.5,
    "rule": "L2",
    "data_date": "2026-12-28",
    "market_filtered": true,
