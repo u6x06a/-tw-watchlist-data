@@ -28828,6 +28828,19 @@
   "ref_basis": "dividend_only"
  },
  {
+  "code": "4556",
+  "date": "2026-12-29",
+  "prev_close": 93.6,
+  "ref": 93.6,
+  "factor": 1.0,
+  "kind": "除權",
+  "market": "TPEX",
+  "category": "exright",
+  "source": "exDailyQ",
+  "ref_full": 92.5,
+  "ref_basis": "dividend_only"
+ },
+ {
   "code": "4557",
   "date": "2026-06-24",
   "prev_close": 49.55,
@@ -34240,6 +34253,19 @@
   "category": "exright",
   "source": "exDailyQ",
   "ref_full": 1474.3,
+  "ref_basis": "dividend_only"
+ },
+ {
+  "code": "6488",
+  "date": "2026-12-29",
+  "prev_close": 532.0,
+  "ref": 526.0,
+  "factor": 0.9887218045112782,
+  "kind": "除息",
+  "market": "TPEX",
+  "category": "exright",
+  "source": "exDailyQ",
+  "ref_full": 526.0,
   "ref_basis": "dividend_only"
  },
  {
