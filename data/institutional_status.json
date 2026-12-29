@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T15:38:49+08:00",
+ "generated_at": "2026-12-29T17:06:00+08:00",
  "latest_date": {
-  "TWSE": "2026-12-28",
+  "TWSE": "2026-12-29",
   "TPEX": "2026-12-29"
  },
  "expected_latest_trading_date": "2026-12-29",
@@ -9,14 +9,14 @@
  "by_date": {
   "2026-12-24": {
    "TWSE": "ok:1311",
-   "TPEX": "error: ConnectionError: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
+   "TPEX": "ok:871"
   },
   "2026-12-28": {
    "TWSE": "ok:1308",
    "TPEX": "ok:857"
   },
   "2026-12-29": {
-   "TWSE": "pending（交易所尚未公布）",
+   "TWSE": "ok:1317",
    "TPEX": "ok:862"
   }
  },

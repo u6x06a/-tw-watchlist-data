@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:46:53+08:00",
+ "generated_at": "2026-12-29T17:15:28+08:00",
  "data_date": "2026-12-29",
  "expected_latest": "2026-12-29",
  "data_stale": false,
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 75
+  "stocks_flagged": 86
  },
  "flags": [
   {
@@ -41,6 +41,19 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "1229",
+   "name": "聯華",
+   "industry": "食品工業",
+   "industry_rank": 10.0,
+   "rs_rank": 89.9,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "1409",
@@ -211,6 +224,18 @@
    ]
   },
   {
+   "code": "2412",
+   "name": "中華電",
+   "industry": "通信網路業",
+   "industry_rank": 20.0,
+   "rs_rank": 96.3,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
+  },
+  {
    "code": "2413",
    "name": "環科",
    "industry": "電子零組件業",
@@ -269,6 +294,58 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "2548",
+   "name": "華固",
+   "industry": "建材營造",
+   "industry_rank": 11.0,
+   "rs_rank": 94.2,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "2597",
+   "name": "潤弘",
+   "industry": "建材營造",
+   "industry_rank": 11.0,
+   "rs_rank": 95.3,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "2603",
+   "name": "長榮",
+   "industry": "航運業",
+   "industry_rank": 5.0,
+   "rs_rank": 95.7,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
+   "code": "2609",
+   "name": "陽明",
+   "industry": "航運業",
+   "industry_rank": 5.0,
+   "rs_rank": 92.8,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "2610",
@@ -343,6 +420,19 @@
    ]
   },
   {
+   "code": "2851",
+   "name": "中再保",
+   "industry": "金融保險業",
+   "industry_rank": 12.0,
+   "rs_rank": 94.6,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
    "code": "2884",
    "name": "玉山金",
    "industry": "金融保險業",
@@ -413,6 +503,19 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "3005",
+   "name": "神基",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 21.0,
+   "rs_rank": 93.6,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "3006",
@@ -802,6 +905,19 @@
    ]
   },
   {
+   "code": "6526",
+   "name": "達發",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 95.6,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
    "code": "6548",
    "name": "長科*",
    "industry": "半導體業",
@@ -860,6 +976,31 @@
    "flags": [
     "all_ma_lost"
    ]
+  },
+  {
+   "code": "6770",
+   "name": "力積電",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 16.3,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
+  },
+  {
+   "code": "6782",
+   "name": "視陽",
+   "industry": "生技醫療業",
+   "industry_rank": 13.0,
+   "rs_rank": 98.5,
+   "data_date": "2026-12-29",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "6949",
