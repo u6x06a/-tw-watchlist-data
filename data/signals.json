@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-30T01:08:52+08:00",
- "data_date": "2026-12-29",
- "expected_latest": "2026-12-29",
+ "generated_at": "2026-12-30T15:43:09+08:00",
+ "data_date": "2026-12-30",
+ "expected_latest": "2026-12-30",
  "data_stale": false,
  "market_filtered": true,
  "market_wide_selloff": false,
  "quarter_end_window": true,
  "chips_data_available": {
   "institutional": true,
-  "margin": true
+  "margin": false
  },
  "counts": {
-  "R1": 4,
-  "L1": 15
+  "R1": 5,
+  "L1": 17
  },
  "c1_note": "C1 停用：集保資料需累積 8 週（config chips.tdcc_rules.c1_enabled）",
  "skipped_adj_uncertain": [],
@@ -97,323 +97,161 @@
    "name": "大世科",
    "industry": "資訊服務業",
    "industry_rank": 1.0,
-   "rs_rank": 99.7,
+   "rs_rank": 99.8,
    "rule": "R1",
-   "data_date": "2026-12-29",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "nth_after_squeeze": 2,
+   "trend_template_pass": true,
+   "key": {
+    "gain_pct": 7.93,
+    "vol_vs_ma5_prev": 3.19,
+    "vol_ma5_vs_ma20_prev": 0.729,
+    "ma20": 185.2,
+    "atr14": 17.3118
+   },
+   "entry_ref": 211.0,
+   "stop": 189.9,
+   "risk_per_share": 21.1,
+   "stop_basis": "entry-10%",
+   "signal_bar_low": 197.5,
+   "chips_confirm": true,
+   "chips_warning": false,
+   "chips_warning_reasons": [],
+   "needs_news_check": false
+  },
+  {
+   "code": "2603",
+   "name": "長榮",
+   "industry": "航運業",
+   "industry_rank": 3.0,
+   "rs_rank": 96.3,
+   "rule": "R1",
+   "data_date": "2026-12-30",
    "market_filtered": true,
    "nth_after_squeeze": 1,
    "trend_template_pass": true,
    "key": {
-    "gain_pct": 9.83,
-    "vol_vs_ma5_prev": 2.07,
-    "vol_ma5_vs_ma20_prev": 0.599,
-    "ma20": 183.5,
-    "atr14": 17.1435
+    "gain_pct": 3.26,
+    "vol_vs_ma5_prev": 2.5,
+    "vol_ma5_vs_ma20_prev": 0.452,
+    "ma20": 257.55,
+    "atr14": 8.3562
    },
-   "entry_ref": 195.5,
-   "stop": 175.95,
-   "risk_per_share": 19.55,
+   "entry_ref": 269.5,
+   "stop": 252.7877,
+   "risk_per_share": 16.7123,
+   "stop_basis": "entry-2ATR",
+   "signal_bar_low": 259.0,
+   "chips_confirm": true,
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": false
+  },
+  {
+   "code": "2453",
+   "name": "凌群",
+   "industry": "資訊服務業",
+   "industry_rank": 1.0,
+   "rs_rank": 96.0,
+   "rule": "R1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "nth_after_squeeze": 1,
+   "trend_template_pass": true,
+   "key": {
+    "gain_pct": 7.4,
+    "vol_vs_ma5_prev": 1.93,
+    "vol_ma5_vs_ma20_prev": 0.696,
+    "ma20": 63.625,
+    "atr14": 4.3719
+   },
+   "entry_ref": 66.8,
+   "stop": 60.12,
+   "risk_per_share": 6.68,
    "stop_basis": "entry-10%",
-   "signal_bar_low": 183.5,
+   "signal_bar_low": 62.4,
+   "chips_confirm": true,
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": false
+  },
+  {
+   "code": "3564",
+   "name": "其陽",
+   "industry": "通信網路業",
+   "industry_rank": 17.0,
+   "rs_rank": 94.9,
+   "rule": "R1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "nth_after_squeeze": 1,
+   "trend_template_pass": true,
+   "key": {
+    "gain_pct": 3.97,
+    "vol_vs_ma5_prev": 1.9,
+    "vol_ma5_vs_ma20_prev": 0.621,
+    "ma20": 59.15,
+    "atr14": 5.201
+   },
+   "entry_ref": 62.8,
+   "stop": 56.52,
+   "risk_per_share": 6.28,
+   "stop_basis": "entry-10%",
+   "signal_bar_low": 60.5,
    "chips_confirm": true,
    "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
   {
-   "code": "5243",
-   "name": "乙盛-KY",
-   "industry": "光電業",
-   "industry_rank": 34.0,
-   "rs_rank": 46.1,
+   "code": "1409",
+   "name": "新纖",
+   "industry": "紡織纖維",
+   "industry_rank": 16.0,
+   "rs_rank": 44.3,
    "rule": "R1",
-   "data_date": "2026-12-29",
+   "data_date": "2026-12-30",
    "market_filtered": true,
    "nth_after_squeeze": 1,
    "trend_template_pass": false,
    "key": {
-    "gain_pct": 9.93,
-    "vol_vs_ma5_prev": 1.85,
-    "vol_ma5_vs_ma20_prev": 0.627,
-    "ma20": 75.79,
-    "atr14": 4.5962
+    "gain_pct": 2.62,
+    "vol_vs_ma5_prev": 2.23,
+    "vol_ma5_vs_ma20_prev": 0.558,
+    "ma20": 21.3275,
+    "atr14": 0.8781
    },
-   "entry_ref": 78.6,
-   "stop": 70.74,
-   "risk_per_share": 7.86,
-   "stop_basis": "entry-10%",
-   "signal_bar_low": 72.5,
-   "chips_confirm": true,
-   "chips_warning": false,
+   "entry_ref": 21.55,
+   "stop": 19.7938,
+   "risk_per_share": 1.7562,
+   "stop_basis": "entry-2ATR",
+   "signal_bar_low": 20.8,
+   "chips_confirm": false,
+   "chips_warning": null,
    "chips_warning_reasons": [],
    "needs_news_check": false
-  },
-  {
-   "code": "6944",
-   "name": "兆聯實業",
-   "industry": "綠能環保",
-   "industry_rank": 24.0,
-   "rs_rank": 43.6,
-   "rule": "R1",
-   "data_date": "2026-12-29",
-   "market_filtered": true,
-   "nth_after_squeeze": 1,
-   "trend_template_pass": false,
-   "key": {
-    "gain_pct": 6.39,
-    "vol_vs_ma5_prev": 1.55,
-    "vol_ma5_vs_ma20_prev": 0.629,
-    "ma20": 574.1,
-    "atr14": 36.0955
-   },
-   "entry_ref": 616.0,
-   "stop": 554.4,
-   "risk_per_share": 61.6,
-   "stop_basis": "entry-10%",
-   "signal_bar_low": 584.0,
-   "chips_confirm": true,
-   "chips_warning": false,
-   "chips_warning_reasons": [],
-   "needs_news_check": false
-  },
-  {
-   "code": "2312",
-   "name": "金寶",
-   "industry": "其他電子業",
-   "industry_rank": 30.0,
-   "rs_rank": 38.3,
-   "rule": "R1",
-   "data_date": "2026-12-29",
-   "market_filtered": true,
-   "nth_after_squeeze": 1,
-   "trend_template_pass": false,
-   "key": {
-    "gain_pct": 6.86,
-    "vol_vs_ma5_prev": 2.36,
-    "vol_ma5_vs_ma20_prev": 0.648,
-    "ma20": 24.525,
-    "atr14": 1.4563
-   },
-   "entry_ref": 25.7,
-   "stop": 23.13,
-   "risk_per_share": 2.57,
-   "stop_basis": "entry-10%",
-   "signal_bar_low": 24.25,
-   "chips_confirm": true,
-   "chips_warning": false,
-   "chips_warning_reasons": [],
-   "needs_news_check": false
-  },
-  {
-   "code": "6505",
-   "name": "台塑化",
-   "industry": "油電燃氣業",
-   "industry_rank": 2.0,
-   "rs_rank": 90.0,
-   "rule": "L1",
-   "data_date": "2026-12-29",
-   "market_filtered": true,
-   "status": "可分批第一批",
-   "quality": "ok",
-   "idiosyncratic": false,
-   "key": {
-    "close": 78.0,
-    "high_20d": 93.3,
-    "atr14": 5.0786,
-    "ma20": 78.745,
-    "ret5_pct": 6.85,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -0.24,
-    "revenue_yoy_3m_avg": 65.0
-   },
-   "stabilize": {
-    "a_shadow_or_above_prev_high": false,
-    "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": true,
-    "rule": "三項中兩項"
-   },
-   "plan": {
-    "batch1": 78.0,
-    "batch2_lower_1atr": 72.9214,
-    "batch2_reclaim_ma5": 75.32,
-    "batch3_reclaim_ma20": 78.745
-   },
-   "entry_ref": 78.0,
-   "stop": 75.4,
-   "risk_per_share": 2.6,
-   "invalidation": {
-    "price": 75.4,
-    "basis": "下跌起點 2026-12-02 前 60 日最低點",
-    "cost_stop_pct": 15.0,
-    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
-   },
-   "chips_warning": false,
-   "chips_warning_reasons": [],
-   "needs_news_check": true
-  },
-  {
-   "code": "2884",
-   "name": "玉山金",
-   "industry": "金融保險業",
-   "industry_rank": 12.0,
-   "rs_rank": 71.2,
-   "rule": "L1",
-   "data_date": "2026-12-29",
-   "market_filtered": true,
-   "status": "可分批第一批",
-   "quality": "ok",
-   "idiosyncratic": false,
-   "key": {
-    "close": 36.2,
-    "high_20d": 40.5,
-    "atr14": 1.2825,
-    "ma20": 38.1675,
-    "ret5_pct": -5.24,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -1.31,
-    "revenue_yoy_3m_avg": 3.48
-   },
-   "stabilize": {
-    "a_shadow_or_above_prev_high": true,
-    "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": true,
-    "rule": "三項中兩項"
-   },
-   "plan": {
-    "batch1": 36.2,
-    "batch2_lower_1atr": 34.9175,
-    "batch2_reclaim_ma5": 36.83,
-    "batch3_reclaim_ma20": 38.1675
-   },
-   "entry_ref": 36.2,
-   "stop": 37.5,
-   "risk_per_share": -1.3,
-   "invalidation": {
-    "price": 37.5,
-    "basis": "下跌起點 2026-12-04 前 60 日最低點",
-    "cost_stop_pct": 15.0,
-    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
-   },
-   "chips_warning": true,
-   "chips_warning_reasons": [
-    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
-   ],
-   "needs_news_check": true
-  },
-  {
-   "code": "2880",
-   "name": "華南金",
-   "industry": "金融保險業",
-   "industry_rank": 12.0,
-   "rs_rank": 63.3,
-   "rule": "L1",
-   "data_date": "2026-12-29",
-   "market_filtered": true,
-   "status": "跌深觀察",
-   "quality": "ok",
-   "idiosyncratic": false,
-   "key": {
-    "close": 36.2,
-    "high_20d": 44.6,
-    "atr14": 1.7794,
-    "ma20": 39.3,
-    "ret5_pct": 0.56,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -1.31,
-    "revenue_yoy_3m_avg": 8.3
-   },
-   "stabilize": {
-    "a_shadow_or_above_prev_high": false,
-    "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
-    "rule": "三項中兩項"
-   },
-   "plan": {
-    "batch1": null,
-    "batch2_lower_1atr": 34.4206,
-    "batch2_reclaim_ma5": 35.8,
-    "batch3_reclaim_ma20": 39.3
-   },
-   "entry_ref": 36.2,
-   "stop": 40.8,
-   "risk_per_share": -4.6,
-   "invalidation": {
-    "price": 40.8,
-    "basis": "下跌起點 2026-12-01 前 60 日最低點",
-    "cost_stop_pct": 15.0,
-    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
-   },
-   "chips_warning": false,
-   "chips_warning_reasons": [],
-   "needs_news_check": true
-  },
-  {
-   "code": "2885",
-   "name": "元大金",
-   "industry": "金融保險業",
-   "industry_rank": 12.0,
-   "rs_rank": 62.7,
-   "rule": "L1",
-   "data_date": "2026-12-29",
-   "market_filtered": true,
-   "status": "可分批第一批",
-   "quality": "ok",
-   "idiosyncratic": false,
-   "key": {
-    "close": 58.8,
-    "high_20d": 66.6,
-    "atr14": 2.4253,
-    "ma20": 60.06,
-    "ret5_pct": -2.16,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -1.31,
-    "revenue_yoy_3m_avg": 42.74
-   },
-   "stabilize": {
-    "a_shadow_or_above_prev_high": false,
-    "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": true,
-    "rule": "三項中兩項"
-   },
-   "plan": {
-    "batch1": 58.8,
-    "batch2_lower_1atr": 56.3747,
-    "batch2_reclaim_ma5": 58.16,
-    "batch3_reclaim_ma20": 60.06
-   },
-   "entry_ref": 58.8,
-   "stop": 56.5,
-   "risk_per_share": 2.3,
-   "invalidation": {
-    "price": 56.5,
-    "basis": "下跌起點 2026-12-02 前 60 日最低點",
-    "cost_stop_pct": 15.0,
-    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
-   },
-   "chips_warning": false,
-   "chips_warning_reasons": [],
-   "needs_news_check": true
   },
   {
    "code": "1303",
    "name": "南亞",
    "industry": "塑膠工業",
-   "industry_rank": 32.0,
-   "rs_rank": 52.7,
+   "industry_rank": 29.0,
+   "rs_rank": 65.1,
    "rule": "L1",
-   "data_date": "2026-12-29",
+   "data_date": "2026-12-30",
    "market_filtered": true,
    "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
-    "close": 190.0,
-    "high_20d": 283.0,
-    "atr14": 19.7666,
-    "ma20": 218.175,
-    "ret5_pct": -5.47,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -0.95,
+    "close": 194.0,
+    "high_20d": 279.5,
+    "atr14": 18.9975,
+    "ma20": 214.525,
+    "ret5_pct": 1.57,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -0.52,
     "revenue_yoy_3m_avg": 66.77
    },
    "stabilize": {
@@ -423,239 +261,186 @@
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": 190.0,
-    "batch2_lower_1atr": 170.2334,
-    "batch2_reclaim_ma5": 185.7,
-    "batch3_reclaim_ma20": 218.175
+    "batch1": 194.0,
+    "batch2_lower_1atr": 175.0025,
+    "batch2_reclaim_ma5": 186.3,
+    "batch3_reclaim_ma20": 214.525
    },
-   "entry_ref": 190.0,
+   "entry_ref": 194.0,
    "stop": 196.0,
-   "risk_per_share": -6.0,
+   "risk_per_share": -2.0,
    "invalidation": {
     "price": 196.0,
-    "basis": "下跌起點 2026-12-01 前 60 日最低點",
-    "cost_stop_pct": 15.0,
-    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
-   },
-   "chips_warning": true,
-   "chips_warning_reasons": [
-    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
-   ],
-   "needs_news_check": true
-  },
-  {
-   "code": "2890",
-   "name": "永豐金",
-   "industry": "金融保險業",
-   "industry_rank": 12.0,
-   "rs_rank": 40.7,
-   "rule": "L1",
-   "data_date": "2026-12-29",
-   "market_filtered": true,
-   "status": "可分批第一批",
-   "quality": "ok",
-   "idiosyncratic": false,
-   "key": {
-    "close": 32.3,
-    "high_20d": 41.05,
-    "atr14": 1.6451,
-    "ma20": 35.6,
-    "ret5_pct": -5.14,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -1.31,
-    "revenue_yoy_3m_avg": 8.94
-   },
-   "stabilize": {
-    "a_shadow_or_above_prev_high": true,
-    "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
-    "rule": "三項中兩項"
-   },
-   "plan": {
-    "batch1": 32.3,
-    "batch2_lower_1atr": 30.6549,
-    "batch2_reclaim_ma5": 32.32,
-    "batch3_reclaim_ma20": 35.6
-   },
-   "entry_ref": 32.3,
-   "stop": 34.5,
-   "risk_per_share": -2.2,
-   "invalidation": {
-    "price": 34.5,
-    "basis": "下跌起點 2026-12-04 前 60 日最低點",
-    "cost_stop_pct": 15.0,
-    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
-   },
-   "chips_warning": true,
-   "chips_warning_reasons": [
-    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
-   ],
-   "needs_news_check": true
-  },
-  {
-   "code": "2059",
-   "name": "川湖",
-   "industry": "電子零組件業",
-   "industry_rank": 35.0,
-   "rs_rank": 20.3,
-   "rule": "L1",
-   "data_date": "2026-12-29",
-   "market_filtered": true,
-   "status": "可分批第一批",
-   "quality": "ok",
-   "idiosyncratic": false,
-   "key": {
-    "close": 6455.0,
-    "high_20d": 8075.0,
-    "atr14": 535.9508,
-    "ma20": 6253.0,
-    "ret5_pct": 10.34,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -2.03,
-    "revenue_yoy_3m_avg": 187.29
-   },
-   "stabilize": {
-    "a_shadow_or_above_prev_high": true,
-    "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
-    "rule": "三項中兩項"
-   },
-   "plan": {
-    "batch1": 6455.0,
-    "batch2_lower_1atr": 5919.0492,
-    "batch2_reclaim_ma5": 5708.0,
-    "batch3_reclaim_ma20": 6253.0
-   },
-   "entry_ref": 6455.0,
-   "stop": 4980.0,
-   "risk_per_share": 1475.0,
-   "invalidation": {
-    "price": 4980.0,
-    "basis": "下跌起點 2026-12-01 前 60 日最低點",
-    "cost_stop_pct": 15.0,
-    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
-   },
-   "chips_warning": false,
-   "chips_warning_reasons": [],
-   "needs_news_check": true
-  },
-  {
-   "code": "2383",
-   "name": "台光電",
-   "industry": "電子零組件業",
-   "industry_rank": 35.0,
-   "rs_rank": 15.1,
-   "rule": "L1",
-   "data_date": "2026-12-29",
-   "market_filtered": true,
-   "status": "可分批第一批",
-   "quality": "ok",
-   "idiosyncratic": false,
-   "key": {
-    "close": 3465.0,
-    "high_20d": 4815.0,
-    "atr14": 341.3317,
-    "ma20": 3787.75,
-    "ret5_pct": -6.98,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -2.03,
-    "revenue_yoy_3m_avg": 199.36
-   },
-   "stabilize": {
-    "a_shadow_or_above_prev_high": true,
-    "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": true,
-    "rule": "三項中兩項"
-   },
-   "plan": {
-    "batch1": 3465.0,
-    "batch2_lower_1atr": 3123.6683,
-    "batch2_reclaim_ma5": 3276.0,
-    "batch3_reclaim_ma20": 3787.75
-   },
-   "entry_ref": 3465.0,
-   "stop": 2560.0,
-   "risk_per_share": 905.0,
-   "invalidation": {
-    "price": 2560.0,
-    "basis": "下跌起點 2026-12-04 前 60 日最低點",
-    "cost_stop_pct": 15.0,
-    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
-   },
-   "chips_warning": false,
-   "chips_warning_reasons": [],
-   "needs_news_check": true
-  },
-  {
-   "code": "2408",
-   "name": "南亞科",
-   "industry": "半導體業",
-   "industry_rank": 36.0,
-   "rs_rank": 14.1,
-   "rule": "L1",
-   "data_date": "2026-12-29",
-   "market_filtered": true,
-   "status": "可分批第一批",
-   "quality": "ok",
-   "idiosyncratic": false,
-   "key": {
-    "close": 287.5,
-    "high_20d": 391.0,
-    "atr14": 25.7865,
-    "ma20": 311.125,
-    "ret5_pct": -4.01,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -2.35,
-    "revenue_yoy_3m_avg": 476.59
-   },
-   "stabilize": {
-    "a_shadow_or_above_prev_high": true,
-    "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": true,
-    "rule": "三項中兩項"
-   },
-   "plan": {
-    "batch1": 287.5,
-    "batch2_lower_1atr": 261.7135,
-    "batch2_reclaim_ma5": 278.5,
-    "batch3_reclaim_ma20": 311.125
-   },
-   "entry_ref": 287.5,
-   "stop": 255.5,
-   "risk_per_share": 32.0,
-   "invalidation": {
-    "price": 255.5,
     "basis": "下跌起點 2026-12-02 前 60 日最低點",
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": true,
-   "chips_warning_reasons": [
-    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
-   ],
+   "chips_warning": null,
+   "chips_warning_reasons": [],
    "needs_news_check": true
   },
   {
-   "code": "5274",
-   "name": "信驊",
-   "industry": "半導體業",
-   "industry_rank": 36.0,
-   "rs_rank": 9.2,
+   "code": "2885",
+   "name": "元大金",
+   "industry": "金融保險業",
+   "industry_rank": 9.0,
+   "rs_rank": 64.1,
    "rule": "L1",
-   "data_date": "2026-12-29",
+   "data_date": "2026-12-30",
    "market_filtered": true,
    "status": "跌深觀察",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
-    "close": 9995.0,
-    "high_20d": 13775.0,
-    "atr14": 1069.9194,
-    "ma20": 11218.25,
-    "ret5_pct": -15.9,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -2.35,
-    "revenue_yoy_3m_avg": 143.13
+    "close": 59.4,
+    "high_20d": 66.6,
+    "atr14": 2.3592,
+    "ma20": 59.775,
+    "ret5_pct": 0.85,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -0.22,
+    "revenue_yoy_3m_avg": 42.74
+   },
+   "stabilize": {
+    "a_shadow_or_above_prev_high": false,
+    "b_vol_below_3d_avg": false,
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
+   },
+   "plan": {
+    "batch1": null,
+    "batch2_lower_1atr": 57.0408,
+    "batch2_reclaim_ma5": 58.26,
+    "batch3_reclaim_ma20": 59.775
+   },
+   "entry_ref": 59.4,
+   "stop": 56.5,
+   "risk_per_share": 2.9,
+   "invalidation": {
+    "price": 56.5,
+    "basis": "下跌起點 2026-12-02 前 60 日最低點",
+    "cost_stop_pct": 15.0,
+    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
+   },
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": true
+  },
+  {
+   "code": "2880",
+   "name": "華南金",
+   "industry": "金融保險業",
+   "industry_rank": 9.0,
+   "rs_rank": 60.6,
+   "rule": "L1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "status": "可分批第一批",
+   "quality": "ok",
+   "idiosyncratic": false,
+   "key": {
+    "close": 36.0,
+    "high_20d": 42.6,
+    "atr14": 1.713,
+    "ma20": 38.9975,
+    "ret5_pct": 3.45,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -0.22,
+    "revenue_yoy_3m_avg": 8.3
+   },
+   "stabilize": {
+    "a_shadow_or_above_prev_high": true,
+    "b_vol_below_3d_avg": true,
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
+   },
+   "plan": {
+    "batch1": 36.0,
+    "batch2_lower_1atr": 34.287,
+    "batch2_reclaim_ma5": 36.04,
+    "batch3_reclaim_ma20": 38.9975
+   },
+   "entry_ref": 36.0,
+   "stop": 41.25,
+   "risk_per_share": -5.25,
+   "invalidation": {
+    "price": 41.25,
+    "basis": "下跌起點 2026-12-02 前 60 日最低點",
+    "cost_stop_pct": 15.0,
+    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
+   },
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": true
+  },
+  {
+   "code": "3231",
+   "name": "緯創",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 23.0,
+   "rs_rank": 59.3,
+   "rule": "L1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "status": "跌深觀察",
+   "quality": "ok",
+   "idiosyncratic": false,
+   "key": {
+    "close": 149.5,
+    "high_20d": 172.0,
+    "atr14": 7.0895,
+    "ma20": 151.7,
+    "ret5_pct": 1.01,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -0.28,
+    "revenue_yoy_3m_avg": 101.54
+   },
+   "stabilize": {
+    "a_shadow_or_above_prev_high": true,
+    "b_vol_below_3d_avg": false,
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
+   },
+   "plan": {
+    "batch1": null,
+    "batch2_lower_1atr": 142.4105,
+    "batch2_reclaim_ma5": 147.5,
+    "batch3_reclaim_ma20": 151.7
+   },
+   "entry_ref": 149.5,
+   "stop": 143.0,
+   "risk_per_share": 6.5,
+   "invalidation": {
+    "price": 143.0,
+    "basis": "下跌起點 2026-12-02 前 60 日最低點",
+    "cost_stop_pct": 15.0,
+    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
+   },
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": true
+  },
+  {
+   "code": "3017",
+   "name": "奇鋐",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 23.0,
+   "rs_rank": 43.6,
+   "rule": "L1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "status": "跌深觀察",
+   "quality": "ok",
+   "idiosyncratic": false,
+   "key": {
+    "close": 2440.0,
+    "high_20d": 3080.0,
+    "atr14": 211.6558,
+    "ma20": 2496.0,
+    "ret5_pct": 4.05,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -0.28,
+    "revenue_yoy_3m_avg": 39.36
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
@@ -665,46 +450,91 @@
    },
    "plan": {
     "batch1": null,
-    "batch2_lower_1atr": 8925.0806,
-    "batch2_reclaim_ma5": 10334.0,
-    "batch3_reclaim_ma20": 11218.25
+    "batch2_lower_1atr": 2228.3442,
+    "batch2_reclaim_ma5": 2365.0,
+    "batch3_reclaim_ma20": 2496.0
    },
-   "entry_ref": 9995.0,
-   "stop": 7295.0,
-   "risk_per_share": 2700.0,
+   "entry_ref": 2440.0,
+   "stop": 2005.0,
+   "risk_per_share": 435.0,
    "invalidation": {
-    "price": 7295.0,
-    "basis": "下跌起點 2026-12-18 前 60 日最低點",
+    "price": 2005.0,
+    "basis": "下跌起點 2026-12-04 前 60 日最低點",
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": true,
-   "chips_warning_reasons": [
-    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
-   ],
+   "chips_warning": null,
+   "chips_warning_reasons": [],
    "needs_news_check": true
   },
   {
-   "code": "3037",
-   "name": "欣興",
-   "industry": "電子零組件業",
-   "industry_rank": 35.0,
-   "rs_rank": 8.4,
+   "code": "2890",
+   "name": "永豐金",
+   "industry": "金融保險業",
+   "industry_rank": 9.0,
+   "rs_rank": 39.6,
    "rule": "L1",
-   "data_date": "2026-12-29",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "status": "跌深觀察",
+   "quality": "ok",
+   "idiosyncratic": false,
+   "key": {
+    "close": 32.45,
+    "high_20d": 41.05,
+    "atr14": 1.574,
+    "ma20": 35.3725,
+    "ret5_pct": -0.15,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -0.22,
+    "revenue_yoy_3m_avg": 8.94
+   },
+   "stabilize": {
+    "a_shadow_or_above_prev_high": true,
+    "b_vol_below_3d_avg": false,
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
+   },
+   "plan": {
+    "batch1": null,
+    "batch2_lower_1atr": 30.876,
+    "batch2_reclaim_ma5": 32.31,
+    "batch3_reclaim_ma20": 35.3725
+   },
+   "entry_ref": 32.45,
+   "stop": 34.5,
+   "risk_per_share": -2.05,
+   "invalidation": {
+    "price": 34.5,
+    "basis": "下跌起點 2026-12-04 前 60 日最低點",
+    "cost_stop_pct": 15.0,
+    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
+   },
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": true
+  },
+  {
+   "code": "3711",
+   "name": "日月光投控",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 31.7,
+   "rule": "L1",
+   "data_date": "2026-12-30",
    "market_filtered": true,
    "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
-    "close": 608.0,
-    "high_20d": 858.0,
-    "atr14": 62.8926,
-    "ma20": 651.6,
-    "ret5_pct": -6.61,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -2.03,
-    "revenue_yoy_3m_avg": 67.81
+    "close": 514.0,
+    "high_20d": 619.0,
+    "atr14": 34.0555,
+    "ma20": 525.85,
+    "ret5_pct": -3.02,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -2.19,
+    "revenue_yoy_3m_avg": 51.4
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
@@ -713,21 +543,256 @@
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": 608.0,
-    "batch2_lower_1atr": 545.1074,
-    "batch2_reclaim_ma5": 568.0,
-    "batch3_reclaim_ma20": 651.6
+    "batch1": 514.0,
+    "batch2_lower_1atr": 479.9445,
+    "batch2_reclaim_ma5": 507.3,
+    "batch3_reclaim_ma20": 525.85
    },
-   "entry_ref": 608.0,
+   "entry_ref": 514.0,
+   "stop": 451.0,
+   "risk_per_share": 63.0,
+   "invalidation": {
+    "price": 451.0,
+    "basis": "下跌起點 2026-12-04 前 60 日最低點",
+    "cost_stop_pct": 15.0,
+    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
+   },
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": true
+  },
+  {
+   "code": "2059",
+   "name": "川湖",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 19.9,
+   "rule": "L1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "status": "跌深觀察",
+   "quality": "ok",
+   "idiosyncratic": false,
+   "key": {
+    "close": 6250.0,
+    "high_20d": 8075.0,
+    "atr14": 528.74,
+    "ma20": 6173.25,
+    "ret5_pct": 14.26,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -1.3,
+    "revenue_yoy_3m_avg": 187.29
+   },
+   "stabilize": {
+    "a_shadow_or_above_prev_high": false,
+    "b_vol_below_3d_avg": false,
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
+   },
+   "plan": {
+    "batch1": null,
+    "batch2_lower_1atr": 5721.26,
+    "batch2_reclaim_ma5": 5864.0,
+    "batch3_reclaim_ma20": 6173.25
+   },
+   "entry_ref": 6250.0,
+   "stop": 4980.0,
+   "risk_per_share": 1270.0,
+   "invalidation": {
+    "price": 4980.0,
+    "basis": "下跌起點 2026-12-02 前 60 日最低點",
+    "cost_stop_pct": 15.0,
+    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
+   },
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": true
+  },
+  {
+   "code": "2383",
+   "name": "台光電",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 18.0,
+   "rule": "L1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "status": "可分批第一批",
+   "quality": "ok",
+   "idiosyncratic": false,
+   "key": {
+    "close": 3415.0,
+    "high_20d": 4815.0,
+    "atr14": 330.5223,
+    "ma20": 3751.0,
+    "ret5_pct": 0.74,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -1.3,
+    "revenue_yoy_3m_avg": 199.36
+   },
+   "stabilize": {
+    "a_shadow_or_above_prev_high": true,
+    "b_vol_below_3d_avg": true,
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
+   },
+   "plan": {
+    "batch1": 3415.0,
+    "batch2_lower_1atr": 3084.4777,
+    "batch2_reclaim_ma5": 3281.0,
+    "batch3_reclaim_ma20": 3751.0
+   },
+   "entry_ref": 3415.0,
+   "stop": 2560.0,
+   "risk_per_share": 855.0,
+   "invalidation": {
+    "price": 2560.0,
+    "basis": "下跌起點 2026-12-04 前 60 日最低點",
+    "cost_stop_pct": 15.0,
+    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
+   },
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": true
+  },
+  {
+   "code": "2408",
+   "name": "南亞科",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 12.2,
+   "rule": "L1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "status": "跌深觀察",
+   "quality": "ok",
+   "idiosyncratic": false,
+   "key": {
+    "close": 283.5,
+    "high_20d": 391.0,
+    "atr14": 25.1589,
+    "ma20": 306.85,
+    "ret5_pct": -1.73,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -2.19,
+    "revenue_yoy_3m_avg": 476.59
+   },
+   "stabilize": {
+    "a_shadow_or_above_prev_high": false,
+    "b_vol_below_3d_avg": true,
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
+   },
+   "plan": {
+    "batch1": null,
+    "batch2_lower_1atr": 258.3411,
+    "batch2_reclaim_ma5": 277.5,
+    "batch3_reclaim_ma20": 306.85
+   },
+   "entry_ref": 283.5,
+   "stop": 255.5,
+   "risk_per_share": 28.0,
+   "invalidation": {
+    "price": 255.5,
+    "basis": "下跌起點 2026-12-02 前 60 日最低點",
+    "cost_stop_pct": 15.0,
+    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
+   },
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": true
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "industry": "電子零組件業",
+   "industry_rank": 35.0,
+   "rs_rank": 11.4,
+   "rule": "L1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "status": "跌深觀察",
+   "quality": "ok",
+   "idiosyncratic": false,
+   "key": {
+    "close": 631.0,
+    "high_20d": 858.0,
+    "atr14": 61.2574,
+    "ma20": 644.1,
+    "ret5_pct": 7.68,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -1.3,
+    "revenue_yoy_3m_avg": 67.81
+   },
+   "stabilize": {
+    "a_shadow_or_above_prev_high": true,
+    "b_vol_below_3d_avg": false,
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
+   },
+   "plan": {
+    "batch1": null,
+    "batch2_lower_1atr": 569.7426,
+    "batch2_reclaim_ma5": 577.0,
+    "batch3_reclaim_ma20": 644.1
+   },
+   "entry_ref": 631.0,
    "stop": 484.5,
-   "risk_per_share": 123.5,
+   "risk_per_share": 146.5,
    "invalidation": {
     "price": 484.5,
     "basis": "下跌起點 2026-12-04 前 60 日最低點",
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": false,
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": true
+  },
+  {
+   "code": "5274",
+   "name": "信驊",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 9.3,
+   "rule": "L1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "status": "可分批第一批",
+   "quality": "ok",
+   "idiosyncratic": false,
+   "key": {
+    "close": 9725.0,
+    "high_20d": 13775.0,
+    "atr14": 1043.1394,
+    "ma20": 11145.0,
+    "ret5_pct": -17.58,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -2.19,
+    "revenue_yoy_3m_avg": 143.13
+   },
+   "stabilize": {
+    "a_shadow_or_above_prev_high": true,
+    "b_vol_below_3d_avg": true,
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
+   },
+   "plan": {
+    "batch1": 9725.0,
+    "batch2_lower_1atr": 8681.8606,
+    "batch2_reclaim_ma5": 9919.0,
+    "batch3_reclaim_ma20": 11145.0
+   },
+   "entry_ref": 9725.0,
+   "stop": 7295.0,
+   "risk_per_share": 2430.0,
+   "invalidation": {
+    "price": 7295.0,
+    "basis": "下跌起點 2026-12-18 前 60 日最低點",
+    "cost_stop_pct": 15.0,
+    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
+   },
+   "chips_warning": null,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -736,34 +801,34 @@
    "name": "華邦電",
    "industry": "半導體業",
    "industry_rank": 36.0,
-   "rs_rank": 7.9,
+   "rs_rank": 8.4,
    "rule": "L1",
-   "data_date": "2026-12-29",
+   "data_date": "2026-12-30",
    "market_filtered": true,
-   "status": "可分批第一批",
+   "status": "跌深觀察",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
     "close": 101.5,
     "high_20d": 128.0,
-    "atr14": 8.4804,
-    "ma20": 106.5,
-    "ret5_pct": -1.93,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -2.35,
+    "atr14": 8.1818,
+    "ma20": 105.475,
+    "ret5_pct": -2.4,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -2.19,
     "revenue_yoy_3m_avg": 255.77
    },
    "stabilize": {
-    "a_shadow_or_above_prev_high": true,
+    "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": true,
+    "c_foreign_shrink_or_trust_turn": false,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": 101.5,
-    "batch2_lower_1atr": 93.0196,
-    "batch2_reclaim_ma5": 100.02,
-    "batch3_reclaim_ma20": 106.5
+    "batch1": null,
+    "batch2_lower_1atr": 93.3182,
+    "batch2_reclaim_ma5": 99.52,
+    "batch3_reclaim_ma20": 105.475
    },
    "entry_ref": 101.5,
    "stop": 88.2,
@@ -774,7 +839,54 @@
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": false,
+   "chips_warning": null,
+   "chips_warning_reasons": [],
+   "needs_news_check": true
+  },
+  {
+   "code": "2303",
+   "name": "聯電",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 4.8,
+   "rule": "L1",
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "status": "可分批第一批",
+   "quality": "ok",
+   "idiosyncratic": false,
+   "key": {
+    "close": 84.0,
+    "high_20d": 98.3,
+    "atr14": 4.7174,
+    "ma20": 85.965,
+    "ret5_pct": -2.21,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -2.19,
+    "revenue_yoy_3m_avg": 21.02
+   },
+   "stabilize": {
+    "a_shadow_or_above_prev_high": true,
+    "b_vol_below_3d_avg": true,
+    "c_foreign_shrink_or_trust_turn": false,
+    "rule": "三項中兩項"
+   },
+   "plan": {
+    "batch1": 84.0,
+    "batch2_lower_1atr": 79.2826,
+    "batch2_reclaim_ma5": 82.96,
+    "batch3_reclaim_ma20": 85.965
+   },
+   "entry_ref": 84.0,
+   "stop": 79.4,
+   "risk_per_share": 4.6,
+   "invalidation": {
+    "price": 79.4,
+    "basis": "下跌起點 2026-12-02 前 60 日最低點",
+    "cost_stop_pct": 15.0,
+    "cost_stop_note": "平均成本 −15% 由儀表板端計算"
+   },
+   "chips_warning": null,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -783,45 +895,45 @@
    "name": "國巨*",
    "industry": "電子零組件業",
    "industry_rank": 35.0,
-   "rs_rank": 3.2,
+   "rs_rank": 2.3,
    "rule": "L1",
-   "data_date": "2026-12-29",
+   "data_date": "2026-12-30",
    "market_filtered": true,
    "status": "跌深觀察",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
-    "close": 341.0,
+    "close": 338.5,
     "high_20d": 416.0,
-    "atr14": 24.9951,
-    "ma20": 350.5,
-    "ret5_pct": -3.94,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -2.03,
+    "atr14": 24.0668,
+    "ma20": 348.075,
+    "ret5_pct": -0.29,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -1.3,
     "revenue_yoy_3m_avg": 49.38
    },
    "stabilize": {
-    "a_shadow_or_above_prev_high": true,
-    "b_vol_below_3d_avg": false,
+    "a_shadow_or_above_prev_high": false,
+    "b_vol_below_3d_avg": true,
     "c_foreign_shrink_or_trust_turn": false,
     "rule": "三項中兩項"
    },
    "plan": {
     "batch1": null,
-    "batch2_lower_1atr": 316.0049,
-    "batch2_reclaim_ma5": 329.9,
-    "batch3_reclaim_ma20": 350.5
+    "batch2_lower_1atr": 314.4332,
+    "batch2_reclaim_ma5": 329.7,
+    "batch3_reclaim_ma20": 348.075
    },
-   "entry_ref": 341.0,
+   "entry_ref": 338.5,
    "stop": 288.5,
-   "risk_per_share": 52.5,
+   "risk_per_share": 50.0,
    "invalidation": {
     "price": 288.5,
     "basis": "下跌起點 2026-12-04 前 60 日最低點",
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": false,
+   "chips_warning": null,
    "chips_warning_reasons": [],
    "needs_news_check": true
   },
@@ -829,22 +941,22 @@
    "code": "2360",
    "name": "致茂",
    "industry": "其他電子業",
-   "industry_rank": 30.0,
-   "rs_rank": 1.5,
+   "industry_rank": 32.0,
+   "rs_rank": 1.9,
    "rule": "L1",
-   "data_date": "2026-12-29",
+   "data_date": "2026-12-30",
    "market_filtered": true,
    "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
-    "close": 934.0,
+    "close": 940.0,
     "high_20d": 1415.0,
-    "atr14": 99.53,
-    "ma20": 1059.05,
-    "ret5_pct": -10.19,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -0.59,
+    "atr14": 94.9921,
+    "ma20": 1041.55,
+    "ret5_pct": -1.26,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -0.12,
     "revenue_yoy_3m_avg": 159.45
    },
    "stabilize": {
@@ -854,24 +966,22 @@
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": 934.0,
-    "batch2_lower_1atr": 834.47,
-    "batch2_reclaim_ma5": 907.4,
-    "batch3_reclaim_ma20": 1059.05
+    "batch1": 940.0,
+    "batch2_lower_1atr": 845.0079,
+    "batch2_reclaim_ma5": 905.0,
+    "batch3_reclaim_ma20": 1041.55
    },
-   "entry_ref": 934.0,
+   "entry_ref": 940.0,
    "stop": 835.0,
-   "risk_per_share": 99.0,
+   "risk_per_share": 105.0,
    "invalidation": {
     "price": 835.0,
     "basis": "下跌起點 2026-12-02 前 60 日最低點",
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": true,
-   "chips_warning_reasons": [
-    "下跌期間融資增加（散戶接刀，止穩可信度下降）"
-   ],
+   "chips_warning": null,
+   "chips_warning_reasons": [],
    "needs_news_check": true
   },
   {
@@ -879,45 +989,45 @@
    "name": "鴻勁",
    "industry": "半導體業",
    "industry_rank": 36.0,
-   "rs_rank": 1.4,
+   "rs_rank": 1.2,
    "rule": "L1",
-   "data_date": "2026-12-29",
+   "data_date": "2026-12-30",
    "market_filtered": true,
    "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
-    "close": 2555.0,
+    "close": 2490.0,
     "high_20d": 3720.0,
-    "atr14": 257.3187,
-    "ma20": 2889.25,
-    "ret5_pct": -9.4,
-    "bench_ret5_pct": -2.52,
-    "industry_ret5_median_pct": -2.35,
+    "atr14": 247.8674,
+    "ma20": 2835.0,
+    "ret5_pct": -5.5,
+    "bench_ret5_pct": 1.16,
+    "industry_ret5_median_pct": -2.19,
     "revenue_yoy_3m_avg": 84.09
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
-    "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": true,
+    "b_vol_below_3d_avg": true,
+    "c_foreign_shrink_or_trust_turn": false,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": 2555.0,
-    "batch2_lower_1atr": 2297.6813,
-    "batch2_reclaim_ma5": 2498.0,
-    "batch3_reclaim_ma20": 2889.25
+    "batch1": 2490.0,
+    "batch2_lower_1atr": 2242.1326,
+    "batch2_reclaim_ma5": 2469.0,
+    "batch3_reclaim_ma20": 2835.0
    },
-   "entry_ref": 2555.0,
+   "entry_ref": 2490.0,
    "stop": 2680.0,
-   "risk_per_share": -125.0,
+   "risk_per_share": -190.0,
    "invalidation": {
     "price": 2680.0,
     "basis": "下跌起點 2026-12-02 前 60 日最低點",
     "cost_stop_pct": 15.0,
     "cost_stop_note": "平均成本 −15% 由儀表板端計算"
    },
-   "chips_warning": false,
+   "chips_warning": null,
    "chips_warning_reasons": [],
    "needs_news_check": true
   }

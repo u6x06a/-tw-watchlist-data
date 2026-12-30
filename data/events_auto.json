@@ -19243,6 +19243,19 @@
   "ref_basis": "dividend_only"
  },
  {
+  "code": "1707",
+  "date": "2026-12-30",
+  "prev_close": 78.7,
+  "ref": 76.8,
+  "factor": 0.9758576874205844,
+  "kind": "息",
+  "market": "TWSE",
+  "category": "exright",
+  "source": "TWT49U",
+  "ref_full": 76.8,
+  "ref_basis": "dividend_only"
+ },
+ {
   "code": "1708",
   "date": "2026-05-28",
   "prev_close": 38.45,
@@ -20677,6 +20690,19 @@
   "category": "exright",
   "source": "TWT49U",
   "ref_full": 222.0,
+  "ref_basis": "dividend_only"
+ },
+ {
+  "code": "2247",
+  "date": "2026-12-30",
+  "prev_close": 207.5,
+  "ref": 202.5,
+  "factor": 0.9759036144578314,
+  "kind": "息",
+  "market": "TWSE",
+  "category": "exright",
+  "source": "TWT49U",
+  "ref_full": 202.5,
   "ref_basis": "dividend_only"
  },
  {
@@ -36360,6 +36386,19 @@
   "ref_basis": "dividend_only"
  },
  {
+  "code": "6831",
+  "date": "2026-12-30",
+  "prev_close": 218.0,
+  "ref": 218.0,
+  "factor": 1.0,
+  "kind": "權",
+  "market": "TWSE",
+  "category": "exright",
+  "source": "TWT49U",
+  "ref_full": 216.43,
+  "ref_basis": "dividend_only"
+ },
+ {
   "code": "6834",
   "date": "2026-06-11",
   "prev_close": 70.0,
@@ -37447,6 +37486,19 @@
   "category": "exright",
   "source": "TWT49U",
   "ref_full": 137.7,
+  "ref_basis": "dividend_only"
+ },
+ {
+  "code": "7631",
+  "date": "2026-12-30",
+  "prev_close": 99.8,
+  "ref": 97.81,
+  "factor": 0.9800601202404811,
+  "kind": "息",
+  "market": "TWSE",
+  "category": "exright",
+  "source": "TWT49U",
+  "ref_full": 97.81,
   "ref_basis": "dividend_only"
  },
  {
