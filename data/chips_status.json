@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T17:07:05+08:00",
+ "generated_at": "2026-12-30T23:02:40+08:00",
  "expected_latest_trading_date": "2026-12-30",
  "foreign_holding": {
   "latest_date": {
-   "TWSE": "2026-12-29",
-   "TPEX": "2026-12-29"
+   "TWSE": "2026-12-30",
+   "TPEX": "2026-12-30"
   },
   "recent_file_days": 60,
   "by_date": {
@@ -17,15 +17,15 @@
     "TPEX": "ok:907"
    },
    "2026-12-30": {
-    "TWSE": "pending（交易所尚未公布）",
-    "TPEX": "pending（交易所尚未公布）"
+    "TWSE": "ok:1380",
+    "TPEX": "ok:907"
    }
   }
  },
  "margin": {
   "latest_date": {
-   "TWSE": "2026-12-29",
-   "TPEX": "2026-12-29"
+   "TWSE": "2026-12-30",
+   "TPEX": "2026-12-30"
   },
   "recent_file_days": 300,
   "by_date": {
@@ -35,11 +35,11 @@
    },
    "2026-12-29": {
     "TWSE": "ok:1321",
-    "TPEX": "error: HTTPError: 525 Server Error: <none> for url: https://www.tpex.org.tw/www/zh-tw/margin/sbl?date=2026%2F12%2F29&response=json"
+    "TPEX": "ok:942"
    },
    "2026-12-30": {
-    "TWSE": "pending（交易所尚未公布）",
-    "TPEX": "pending（交易所尚未公布）"
+    "TWSE": "ok:1321",
+    "TPEX": "ok:942"
    }
   }
  },
