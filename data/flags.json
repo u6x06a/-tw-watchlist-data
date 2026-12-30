@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:43:09+08:00",
+ "generated_at": "2026-12-30T17:13:51+08:00",
  "data_date": "2026-12-30",
  "expected_latest": "2026-12-30",
  "data_stale": false,
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 280
+  "stocks_flagged": 289
  },
  "flags": [
   {
@@ -45,6 +45,19 @@
     "good_news_priced_in"
    ],
    "revenue_ym": "2026-11"
+  },
+  {
+   "code": "1229",
+   "name": "聯華",
+   "industry": "食品工業",
+   "industry_rank": 7.0,
+   "rs_rank": 89.6,
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "1232",
@@ -305,6 +318,19 @@
    "revenue_ym": "2026-11"
   },
   {
+   "code": "2027",
+   "name": "大成鋼",
+   "industry": "鋼鐵工業",
+   "industry_rank": 5.0,
+   "rs_rank": 91.0,
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
    "code": "2030",
    "name": "彰源",
    "industry": "鋼鐵工業",
@@ -375,7 +401,8 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "weak_vs_market"
+    "weak_vs_market",
+    "trust_abandon"
    ]
   },
   {
@@ -461,6 +488,18 @@
    "flags": [
     "break_ma10",
     "weak_vs_market"
+   ]
+  },
+  {
+   "code": "2347",
+   "name": "聯強",
+   "industry": "電子通路業",
+   "industry_rank": 31.0,
+   "rs_rank": 44.6,
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
    ]
   },
   {
@@ -928,6 +967,19 @@
    ]
   },
   {
+   "code": "2607",
+   "name": "榮運",
+   "industry": "航運業",
+   "industry_rank": 3.0,
+   "rs_rank": 94.1,
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
    "code": "2610",
    "name": "華航",
    "industry": "航運業",
@@ -1142,6 +1194,19 @@
    ]
   },
   {
+   "code": "3005",
+   "name": "神基",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 23.0,
+   "rs_rank": 91.9,
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
+  },
+  {
    "code": "3006",
    "name": "晶豪科",
    "industry": "半導體業",
@@ -1188,6 +1253,18 @@
    "market_filtered": true,
    "flags": [
     "weak_vs_market"
+   ]
+  },
+  {
+   "code": "3029",
+   "name": "零壹",
+   "industry": "資訊服務業",
+   "industry_rank": 1.0,
+   "rs_rank": 98.5,
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
    ]
   },
   {
@@ -1777,6 +1854,18 @@
    "revenue_ym": "2026-11"
   },
   {
+   "code": "3706",
+   "name": "神達",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 23.0,
+   "rs_rank": 56.7,
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
+  },
+  {
    "code": "3707",
    "name": "漢磊",
    "industry": "半導體業",
@@ -2189,7 +2278,8 @@
    "market_filtered": true,
    "flags": [
     "break_ma20",
-    "all_ma_lost"
+    "all_ma_lost",
+    "trust_abandon"
    ]
   },
   {
@@ -2561,6 +2651,18 @@
    ]
   },
   {
+   "code": "6214",
+   "name": "精誠",
+   "industry": "資訊服務業",
+   "industry_rank": 1.0,
+   "rs_rank": 98.0,
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
+   ]
+  },
+  {
    "code": "6217",
    "name": "中探針",
    "industry": "電子零組件業",
@@ -2851,6 +2953,19 @@
     "good_news_priced_in"
    ],
    "revenue_ym": "2026-11"
+  },
+  {
+   "code": "6526",
+   "name": "達發",
+   "industry": "半導體業",
+   "industry_rank": 36.0,
+   "rs_rank": 95.6,
+   "data_date": "2026-12-30",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "6531",

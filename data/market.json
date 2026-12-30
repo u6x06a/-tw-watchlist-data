@@ -77,13 +77,13 @@
   "low_undercut_after": false
  },
  "institutional_twse": {
-  "data_date": "2026-12-29",
+  "data_date": "2026-12-30",
   "unit": "TWD",
-  "foreign_net": 22444260643.0,
-  "trust_net": 8322582703.0,
-  "foreign_streak": 4,
-  "trust_streak": 2,
-  "days_available": 299
+  "foreign_net": -16440980663.0,
+  "trust_net": 1492286248.0,
+  "foreign_streak": -1,
+  "trust_streak": 3,
+  "days_available": 300
  },
  "margin_total": {
   "data_date": "2026-12-29",
@@ -101,7 +101,7 @@
   "expected_latest": "2026-12-30",
   "data_matches_expected": true
  },
- "generated_at": "2026-12-30T15:43:00+08:00",
+ "generated_at": "2026-12-30T17:13:41+08:00",
  "params": {
   "bench": "0050",
   "ma_short": 20,
