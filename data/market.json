@@ -47,7 +47,7 @@
    "range_high": 100.2,
    "range_pct": 22.12,
    "below_range_low": false,
-   "vol_ratio": 0.37,
+   "vol_ratio": 0.38,
    "breakdown_ok": false,
    "panic_ok": false
   },
@@ -80,16 +80,16 @@
   "data_date": "2026-12-31",
   "unit": "TWD",
   "foreign_net": -21471246986.0,
-  "trust_net": -1873952397.0,
+  "trust_net": -394546557.0,
   "foreign_streak": -2,
   "trust_streak": -1,
   "days_available": 300
  },
  "margin_total": {
-  "data_date": "2026-12-30",
+  "data_date": "2026-12-31",
   "unit": "千元（上市 + 上櫃融資金額）",
-  "value_k": 553701623.0,
-  "chg_20d_pct": -2.01,
+  "value_k": 555605681.0,
+  "chg_20d_pct": -1.74,
   "days_available": 300
  },
  "status": "過濾中",
@@ -101,7 +101,7 @@
   "expected_latest": "2026-12-31",
   "data_matches_expected": true
  },
- "generated_at": "2026-12-31T17:15:54+08:00",
+ "generated_at": "2026-12-31T23:20:43+08:00",
  "params": {
   "bench": "0050",
   "ma_short": 20,
