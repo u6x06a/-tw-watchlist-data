@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T15:38:35+08:00",
+ "generated_at": "2026-12-31T17:16:05+08:00",
  "data_date": "2026-12-31",
  "expected_latest": "2026-12-31",
  "data_stale": false,
@@ -116,7 +116,7 @@
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 57.1,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -172,7 +172,7 @@
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 369.0,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -228,7 +228,7 @@
    "stop_basis": "entry-2ATR",
    "signal_bar_low": 75.6,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -284,7 +284,7 @@
    "stop_basis": "entry-10%",
    "signal_bar_low": 31.2,
    "chips_confirm": true,
-   "chips_warning": null,
+   "chips_warning": false,
    "chips_warning_reasons": [],
    "needs_news_check": false
   },
@@ -485,7 +485,7 @@
    "rule": "L1",
    "data_date": "2026-12-31",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": true,
    "key": {
@@ -501,11 +501,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": true,
     "b_vol_below_3d_avg": false,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 32.6,
     "batch2_lower_1atr": 31.0634,
     "batch2_reclaim_ma5": 32.44,
     "batch3_reclaim_ma20": 35.1025
@@ -626,7 +626,7 @@
    "rule": "L1",
    "data_date": "2026-12-31",
    "market_filtered": true,
-   "status": "跌深觀察",
+   "status": "可分批第一批",
    "quality": "ok",
    "idiosyncratic": false,
    "key": {
@@ -642,11 +642,11 @@
    "stabilize": {
     "a_shadow_or_above_prev_high": false,
     "b_vol_below_3d_avg": true,
-    "c_foreign_shrink_or_trust_turn": false,
+    "c_foreign_shrink_or_trust_turn": true,
     "rule": "三項中兩項"
    },
    "plan": {
-    "batch1": null,
+    "batch1": 6200.0,
     "batch2_lower_1atr": 5696.17,
     "batch2_reclaim_ma5": 6060.0,
     "batch3_reclaim_ma20": 6125.0

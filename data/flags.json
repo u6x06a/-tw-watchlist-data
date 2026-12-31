@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T15:38:35+08:00",
+ "generated_at": "2026-12-31T17:16:05+08:00",
  "data_date": "2026-12-31",
  "expected_latest": "2026-12-31",
  "data_stale": false,
@@ -15,7 +15,7 @@
   "window_dressing_possible：季底月份最後 10 個交易日，投信買超可能為作帳"
  ],
  "counts": {
-  "stocks_flagged": 212
+  "stocks_flagged": 215
  },
  "flags": [
   {
@@ -29,6 +29,19 @@
    "flags": [
     "weak_vs_market"
    ]
+  },
+  {
+   "code": "1229",
+   "name": "聯華",
+   "industry": "食品工業",
+   "industry_rank": 7.0,
+   "rs_rank": 90.0,
+   "data_date": "2026-12-31",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "1232",
@@ -517,7 +530,8 @@
    "market_filtered": true,
    "flags": [
     "break_ma10",
-    "weak_vs_market"
+    "weak_vs_market",
+    "trust_abandon"
    ]
   },
   {
@@ -976,6 +990,19 @@
     "all_ma_lost",
     "weak_vs_market"
    ]
+  },
+  {
+   "code": "3005",
+   "name": "神基",
+   "industry": "電腦及週邊設備業",
+   "industry_rank": 23.0,
+   "rs_rank": 91.5,
+   "data_date": "2026-12-31",
+   "market_filtered": true,
+   "flags": [
+    "foreign_trust_opposite_at_high"
+   ],
+   "window_dressing_possible": true
   },
   {
    "code": "3006",
@@ -1720,6 +1747,18 @@
    "market_filtered": true,
    "flags": [
     "break_ma10"
+   ]
+  },
+  {
+   "code": "5871",
+   "name": "中租-KY",
+   "industry": "其他",
+   "industry_rank": 10.0,
+   "rs_rank": 58.9,
+   "data_date": "2026-12-31",
+   "market_filtered": true,
+   "flags": [
+    "trust_abandon"
    ]
   },
   {
