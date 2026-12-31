@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-31T17:01:19+08:00",
+ "updated_at": "2026-12-31T23:13:22+08:00",
  "sources": {
   "2408": "bulk-TWSE",
   "3017": "bulk-TWSE",
-  "3324": "finmind",
+  "3324": "bulk-TPEX",
   "3653": "bulk-TWSE",
   "6196": "bulk-TWSE",
   "00735": "bulk-TWSE",
-  "3081": "finmind",
+  "3081": "bulk-TPEX",
   "0050": "bulk-TWSE",
   "00685L": "bulk-TWSE",
   "2308": "bulk-TWSE",
@@ -18,30 +18,16 @@
   "3042": "bulk-TWSE",
   "3189": "bulk-TWSE",
   "3711": "bulk-TWSE",
-  "6223": "finmind",
+  "6223": "bulk-TPEX",
   "2368": "bulk-TWSE",
   "009829": "bulk-TWSE"
  },
- "errors": {
-  "3324": [
-   "official-TPEX: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-  ],
-  "3081": [
-   "official-TPEX: HTTPError: 525 Server Error: <none> for url: https://www.tpex.org.tw/web/stock/aftertrading/daily_trading_info/st43_result.php?l=zh-tw&d=115/12&stkno=3081"
-  ],
-  "6223": [
-   "official-TPEX: HTTPError: 522 Server Error: <none> for url: https://www.tpex.org.tw/web/stock/aftertrading/daily_trading_info/st43_result.php?l=zh-tw&d=115/12&stkno=6223"
-  ]
- },
+ "errors": {},
  "bulk": {
   "dates_requested": 8,
   "dates_with_data": 2,
-  "rows": 3702,
-  "errors": {
-   "2026-12-30": [
-    "TPEX: ConnectionError: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
-   ]
-  },
+  "rows": 4684,
+  "errors": {},
   "by_date": {
    "2026-12-25": {
     "TWSE": "no_data",
@@ -49,7 +35,7 @@
    },
    "2026-12-30": {
     "TWSE": "ok:1354",
-    "TPEX": "error:ConnectionError: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
+    "TPEX": "ok:982"
    },
    "2026-12-31": {
     "TWSE": "ok:1360",
@@ -59,8 +45,8 @@
  },
  "ref_events": {
   "status": "ok",
-  "rows_checked": 3702,
-  "events": 43
+  "rows_checked": 4684,
+  "events": 49
  },
  "global_status": {
   "005930.KS": "ok",
@@ -80,6 +66,27 @@
    "2026-12-31"
   ],
   "USDTWD=X": [
+   "2026-12-31"
+  ],
+  "GOOG": [
+   "2026-12-31"
+  ],
+  "MS": [
+   "2026-12-31"
+  ],
+  "QQQM": [
+   "2026-12-31"
+  ],
+  "SOXX": [
+   "2026-12-31"
+  ],
+  "VOO": [
+   "2026-12-31"
+  ],
+  "SPCX": [
+   "2026-12-31"
+  ],
+  "NVDA": [
    "2026-12-31"
   ]
  },
@@ -151,7 +158,7 @@
    "2026-12-28": "ok",
    "2026-12-29": "ok",
    "2026-12-30": "ok",
-   "2026-12-31": "not_yet_open"
+   "2026-12-31": "in_session"
   },
   "available": true,
   "note": "closed=休市；pending=交易日但資料尚未公布；missing=過去交易日卻沒資料；in_session=盤中（K棒未收盤，已排除）"
@@ -160,86 +167,22 @@
   "fetch_prices": {
    "status": "ok",
    "exit_code": 0,
-   "started_at": "2026-12-31T17:01:16+08:00",
-   "finished_at": "2026-12-31T17:06:58+08:00",
-   "seconds": 341.2,
+   "started_at": "2026-12-31T23:13:20+08:00",
+   "finished_at": "2026-12-31T23:15:00+08:00",
+   "seconds": 100.3,
    "output_data_date": "2026-12-31"
   },
   "market_status": {
    "status": "ok",
    "exit_code": 0,
-   "started_at": "2026-12-31T17:06:58+08:00",
-   "finished_at": "2026-12-31T17:07:00+08:00",
-   "seconds": 2.3,
-   "output_data_date": "2026-12-31"
-  },
-  "companies": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-31T17:07:06+08:00",
-   "finished_at": "2026-12-31T17:07:06+08:00",
-   "seconds": 0.2,
-   "output_data_date": "2026-10-19"
-  },
-  "revenue": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-31T17:07:06+08:00",
-   "finished_at": "2026-12-31T17:07:06+08:00",
-   "seconds": 0.4,
-   "output_data_date": "2026-11"
-  },
-  "institutional": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-31T17:07:06+08:00",
-   "finished_at": "2026-12-31T17:08:34+08:00",
-   "seconds": 88.0,
-   "output_data_date": "2026-12-31"
-  },
-  "chips": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-31T17:08:34+08:00",
-   "finished_at": "2026-12-31T17:12:12+08:00",
-   "seconds": 218.0,
-   "output_data_date": "2026-12-30"
-  },
-  "adjust": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-31T17:12:13+08:00",
-   "finished_at": "2026-12-31T17:15:42+08:00",
-   "seconds": 209.8,
-   "output_data_date": "2026-12-31"
-  },
-  "indicators": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-31T17:15:42+08:00",
-   "finished_at": "2026-12-31T17:15:55+08:00",
-   "seconds": 12.4,
-   "output_data_date": "2026-12-31"
-  },
-  "screen": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-31T17:15:55+08:00",
-   "finished_at": "2026-12-31T17:16:05+08:00",
-   "seconds": 9.9,
-   "output_data_date": "2026-12-31"
-  },
-  "paper": {
-   "status": "ok",
-   "exit_code": 0,
-   "started_at": "2026-12-31T17:16:05+08:00",
-   "finished_at": "2026-12-31T17:17:17+08:00",
-   "seconds": 72.1,
+   "started_at": "2026-12-31T23:15:00+08:00",
+   "finished_at": "2026-12-31T23:15:03+08:00",
+   "seconds": 2.4,
    "output_data_date": "2026-12-31"
   }
  },
  "markets": {
-  "generated_at": "2026-12-31T17:06:58+08:00",
+  "generated_at": "2026-12-31T23:15:00+08:00",
   "TWSE": {
    "expected_latest": "2026-12-31",
    "data_latest": "2026-12-31",
@@ -262,7 +205,14 @@
   },
   "tw_calendar": {
    "source": "2026:cache",
-   "xtai_vs_twse_conflicts": [],
+   "xtai_vs_twse_conflicts": [
+    {
+     "date": "2026-10-23",
+     "xtai": false,
+     "twse_schedule": true,
+     "twse_name": null
+    }
+   ],
    "extra_closed": [
     "2026-07-10",
     "2026-10-23"
@@ -280,11 +230,33 @@
    "data_latest": "2026-12-30",
    "data_matches_expected": true,
    "status": "正常",
-   "reason": "紐約時間 2026-12-31（pre_open）；最近已收盤交易日 2026-12-30",
-   "session_state": "pre_open",
+   "reason": "紐約時間 2026-12-31（in_session）；最近已收盤交易日 2026-12-30",
+   "session_state": "in_session",
    "ny_date": "2026-12-31",
    "stale_codes": [],
-   "partial_bars_excluded": {}
+   "partial_bars_excluded": {
+    "GOOG": [
+     "2026-12-31"
+    ],
+    "MS": [
+     "2026-12-31"
+    ],
+    "QQQM": [
+     "2026-12-31"
+    ],
+    "SOXX": [
+     "2026-12-31"
+    ],
+    "VOO": [
+     "2026-12-31"
+    ],
+    "SPCX": [
+     "2026-12-31"
+    ],
+    "NVDA": [
+     "2026-12-31"
+    ]
+   }
   }
  }
 }
