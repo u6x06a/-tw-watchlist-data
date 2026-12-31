@@ -97,11 +97,11 @@
   "收盤在季線（MA60）下"
  ],
  "market_data_status": {
-  "status": "正常",
+  "status": "休市",
   "expected_latest": "2026-12-31",
   "data_matches_expected": true
  },
- "generated_at": "2026-12-31T23:20:43+08:00",
+ "generated_at": "2027-01-01T00:22:52+08:00",
  "params": {
   "bench": "0050",
   "ma_short": 20,

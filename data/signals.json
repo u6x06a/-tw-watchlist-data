@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:20:54+08:00",
+ "generated_at": "2027-01-01T00:22:58+08:00",
  "data_date": "2026-12-31",
  "expected_latest": "2026-12-31",
  "data_stale": false,
@@ -357,7 +357,7 @@
     "ret5_pct": 1.04,
     "bench_ret5_pct": 4.42,
     "industry_ret5_median_pct": 0.0,
-    "revenue_yoy_3m_avg": 42.74
+    "revenue_yoy_3m_avg": 20.97
    },
    "stabilize": {
     "a_shadow_or_above_prev_high": false,

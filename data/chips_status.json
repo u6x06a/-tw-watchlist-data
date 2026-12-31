@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:16:20+08:00",
+ "generated_at": "2027-01-01T00:20:34+08:00",
  "expected_latest_trading_date": "2026-12-31",
  "foreign_holding": {
   "latest_date": {
@@ -39,7 +39,7 @@
    },
    "2026-12-31": {
     "TWSE": "ok:1320",
-    "TPEX": "ok:942"
+    "TPEX": "ok:943"
    }
   }
  },
